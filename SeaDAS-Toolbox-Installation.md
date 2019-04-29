@@ -7,6 +7,6 @@ SeaDAS Toolbox would need two files to be added into SNAP, updates.xml and *.nbm
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Executing <code>mvn clean install -DskipTests=true </code> in the ${SNAP_HOME}/seadas-toolbox directory creates the nbm file, seadas-kit-${version_number}.nbm, in ${SNAP_HOME}/seadas-toolbox/seadas-kit/target/nbm directory
 and the update.xml file in ${SNAP_HOME}/seadas-toolbox/seadas-kit/target/netbeans_site directory.
 ____
-##  Configuration
+####  Configuration
 SeaDAS Toolbox uses seadas.properties file located in $HOME/.snap/etc directory. This file can be copied into that directory or can be created later.
 Property file content
