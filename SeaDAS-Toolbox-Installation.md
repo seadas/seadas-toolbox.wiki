@@ -1,9 +1,14 @@
 This document describes necessary information needed for packaging SeaDAS toolbox for release and other information needed to its successful integration on SNAP.
 
-1. Packaging
-Packaging command
+SeaDAS Toolbox would need two files to be added into SNAP, updates.xml and *.nbm.
 
-2. Configuration
+##  <span style="color:blue">Packaging</span>
+
+### Packaging command
+
+...Executing mvn clean install -DskipTests=true in the ${SNAP_HOME}/seadas-toolbox directory creates the nbm file, seadas-kit-${version_number}.nbm, in ${SNAP_HOME}/seadas-toolbox/seadas-kit/target/nbm directory
+and the update.xml file in ${SNAP_HOME}/seadas-toolbox/seadas-kit/target/netbeans_site directory.
+____
+##  Configuration
 SeaDAS Toolbox uses seadas.properties file located in $HOME/.snap/etc directory. This file can be copied into that directory or can be created later.
 Property file content
-
