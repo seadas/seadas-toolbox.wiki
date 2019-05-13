@@ -9,4 +9,10 @@ and the update.xml file in ${SNAP_HOME}/seadas-toolbox/seadas-kit/target/netbean
 ____
 ####  Configuration
 SeaDAS Toolbox uses seadas.properties file located in $HOME/.snap/etc directory. This file can be copied into that directory or can be created later.
-Property file content
+
+###### Property file content
+| Property  Name      | Default Value           | Explanation  |
+| ------------- |:-------------:| -----:|
+| seadas.ocssw.location      | local      |   installation platform of ocssw: local, remote, or virtualMachine |
+| seadas.ocssw.root      | $HOME/ocssw | install directory. This is only relative when seadas.ocssw.location is "local"|
+| seadas.ocssw.branch | 7.5     |    ocssw git branch number |
