@@ -16,4 +16,11 @@ SeaDAS Toolbox uses seadas.properties file located in $HOME/.snap/etc directory.
 | seadas.ocssw.branch | 7.5     |    ocssw git branch number |
 | seadas.ocssw.location      | local      |   installation platform of ocssw: local, remote, or virtualMachine |
 | seadas.ocssw.root      | $HOME/ocssw | install directory. This is only relative when seadas.ocssw.location is "local"|
+seadas.ocssw.port   |   6400 |   |
+|seadas.ocssw.processInputStreamPort|  6402 |    |
+|seadas.ocssw.processErrorStreamPort|  6403   |     |
+|seadas.ocssw.keepFilesOnServer|  false  |      |
+|seadas.ocssw.sharedDir|   $HOME/seadasOCSSWSharedDir   |         |
+
+
 
