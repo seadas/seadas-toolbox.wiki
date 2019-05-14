@@ -1,4 +1,3 @@
-This document describes necessary information needed for packaging SeaDAS toolbox for release and other information needed to its successful integration on SNAP.
 
 SeaDAS Toolbox would need two files to be added into SNAP, updates.xml and *.nbm.
 
@@ -22,5 +21,9 @@ seadas.ocssw.port   |   6400 |   |
 |seadas.ocssw.keepFilesOnServer|  false  |      |
 |seadas.ocssw.sharedDir|   $HOME/seadasOCSSWSharedDir   |         |
 
+
+#### Install 
+
+Follow the SNAP Plugin [install guide](https://senbox.atlassian.net/wiki/spaces/SNAP/pages/41484298/Install+a+Plugin+.nbm+file+via+Plugin+Manager) to install SeaDAS Toolbox as a plugin in SNAP application. 
 
 
