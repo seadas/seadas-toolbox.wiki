@@ -6,3 +6,6 @@ https://stackoverflow.com/questions/27686524/netbeans-plattform-branding-doesnt-
 Tutorial for creating a branding module:
 https://platform.netbeans.org/tutorials/nbm-wizard.html
 
+http://wiki.netbeans.org/DevFaqVersionNumber
+
+
