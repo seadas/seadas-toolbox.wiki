@@ -1,4 +1,4 @@
-# SeaDAS Windows Installer
+####  SeaDAS Windows Installer
 
 Currently,the following steps are used to create and windows installer for SeaDAS
 1. Create an installer jar file using IZPack on linux.
