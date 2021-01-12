@@ -6,3 +6,8 @@ Currently,the following steps are used to create and windows installer for SeaDA
 3. Use Inno Setup to create a windows installer from the SeaDAS application
 
 Inno Setup script will be saved in the github in the documentation.
+
+##### Creating Digital Signature 
+
+Adding a digital signature for the install file on the windows will eliminate the "unknown developer" message during installation. The following article explains the steps to generate self-signed certificates:
+[Creating self signed certificates with makecert.exe for development](https://blog.jayway.com/2014/09/03/creating-self-signed-certificates-with-makecert-exe-for-development/) 
