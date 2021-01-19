@@ -32,8 +32,7 @@ In this documentation the following generic notation is used:
 
 #### To download SeaDAS:
 1. Download the latest Windows installer file `seadas_{version}_linux_installer.exe` from https://seadas.gsfc.nasa.gov/downloads.  
-
-* For example: `seadas_8.0.0_linux_installer.exe`.
+  * For example: `seadas_8.0.0_linux_installer.exe`.
 
 
 #### To install SeaDAS:
@@ -76,8 +75,7 @@ In this documentation the following generic notation is used:
 
 #### To download SeaDAS:
 1. Download the latest Windows installer file `seadas_{version}_mac_installer.exe` from https://seadas.gsfc.nasa.gov/downloads.  
-
-* For example: `seadas_8.0.0_mac_installer.exe`.
+  * For example: `seadas_8.0.0_mac_installer.exe`.
 
 
 #### To install SeaDAS:
