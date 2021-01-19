@@ -4,7 +4,7 @@ In this documentation the following generic notation is used:
 * `{version}` = the SeaDAS Platform version number.
   *  For example: `8.0.0`.
 * `{SEADAS_HOME}` = the full directory path where SeaDAS is installed.
-  * For example `/Users/pierssellers/Applications/seadas-8.0.0`.
+  * For example: `/Users/pierssellers/Applications/seadas-8.0.0`.
  
 ***
 ### For Windows Users
@@ -41,6 +41,8 @@ In this documentation the following generic notation is used:
 1. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_{version}_linux_installer.sh 
+* For example: `sh seadas_8.0.0_linux_installer.sh`
+
 2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
 
 #### To run SeaDAS from a clickable Desktop browser window:
