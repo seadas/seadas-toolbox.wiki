@@ -4,7 +4,7 @@ In this documentation the following generic notation is used:
 * `{version}` = the SeaDAS Platform version number.
   *  For example: `8.0.0`.
 * `{SEADAS_HOME}` = the directory path SeaDAS is installed.
-  * For example `/Users/pierssellers/Applications`.
+  * For example `/Users/pierssellers/Applications/seadas-8.0.0`.
  
 ***
 ### For Windows Users
