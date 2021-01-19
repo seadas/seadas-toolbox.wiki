@@ -13,5 +13,5 @@ Inno Setup script will be saved in the github in the documentation.
 Adding a digital signature for the install file on the windows will eliminate the "unknown developer" message during installation. The following article explains the steps to generate self-signed certificates:
 [Creating self signed certificates with makecert.exe for development](https://blog.jayway.com/2014/09/03/creating-self-signed-certificates-with-makecert-exe-for-development/) 
 
-#######Note
+####### Note
 Self-signed digital signature does not work. Need to purchase a commercial one.
