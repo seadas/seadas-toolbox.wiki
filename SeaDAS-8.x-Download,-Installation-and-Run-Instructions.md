@@ -35,20 +35,20 @@ Instructions for the download, installation and run of SeaDAS 8.x Platform.  The
 1. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_<version>_linux_installer.sh 
-2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as {SEADAS_HOME}).
+2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as `{SEADAS_HOME}`).
 
 #### To run SeaDAS by clickable Desktop icons:
 
-1. Click on the file: {SEADAS_HOME}/bin/seadas.desktop
+1. Click on the file: `{SEADAS_HOME}/bin/seadas.desktop`
 
 * (Optional) Add the SeaDAS icon launcher to your Linux Desktop Task Bar.  Within the file browser window, click and drag the "seadas.desktop" file onto your task bar.  Now the task bar contains a link to your seadas launcher and you can launch seadas directly from the task bar.
 
 #### To run SeaDAS from within a terminal window (at the command line):
 
-* Once SeaDAS is installed, you can launch SeaDAS from the {SEADAS_HOME}/bin directory by executing the "seadas" script from within a terminal window:
+* Once SeaDAS is installed, you can launch SeaDAS from the `{SEADAS_HOME}/bin directory` by executing the `seadas` script from within a terminal window:
 
         $sh seadas
-* (Optional) You can add {SEADAS_HOME}/bin to your path to allow easy launching of SeaDAS, e.g. add the following to your .bashrc (replacing {SEADAS_HOME} with the actual director path):
+* (Optional) You can add `{SEADAS_HOME}/bin` to your path to allow easy launching of SeaDAS, e.g. add the following to your .bashrc (replacing {SEADAS_HOME} with the actual director path):
 
         $ export PATH={SEADAS_HOME}/bin:$PATH
 
@@ -68,7 +68,7 @@ Instructions for the download, installation and run of SeaDAS 8.x Platform.  The
 2. The Mac installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_<version>_mac_installer.sh 
-3. Once the installer window launches, follow the instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as {SEADAS_HOME}).
+3. Once the installer window launches, follow the instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as `{SEADAS_HOME}`).
 
 #### To run SeaDAS by clickable Desktop icons:
 
@@ -81,7 +81,7 @@ Instructions for the download, installation and run of SeaDAS 8.x Platform.  The
  
          $ {SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
 
-* For convenience you can add an alias to your system environment.  Just add the following line to the launcher login file (~/.profile):
+* For convenience you can add an alias to your system environment.  Just add the following line to the launcher login file (`~/.profile`):
 
          alias gpt={SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
 
