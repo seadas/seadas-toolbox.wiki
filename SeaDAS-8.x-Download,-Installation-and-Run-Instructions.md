@@ -1,3 +1,5 @@
+Instructions for the download, installation and run of SeaDAS 8.x Platform.  These instructions are platform specific.  For instructions on subsequent installation of the OCSSW science processors click here.  link TBD
+
 ***
 ### For Windows Users
 
