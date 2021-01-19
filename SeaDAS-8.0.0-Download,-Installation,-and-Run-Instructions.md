@@ -1,6 +1,6 @@
 ### For Windows Users
 
-1. Download the Windows installer file seadas_8.0.0_windows_installer.exe.
+1. Download the Windows installer file: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.0.0/seadas_8.0.0_windows_installer.exe.
 2. Navigate to the downloaded file location and double click on the installer icon.
 3. Once the installer window launches, follow the prompted instructions to complete the installation.
 4. The installer will create a desktop icon for launching the SeaDAS application. 
@@ -8,7 +8,7 @@
 
 ### For Linux Users
 
-1. Download the Linux installer file seadas_8.0.0_linux_installer.sh.
+1. Download the Linux installer file: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.0.0/seadas_8.0.0_linux_installer.sh.
 
 #### To install SeaDAS:
 
@@ -34,7 +34,9 @@
   
 ### For Mac Users
 
-1. Download the Mac installer file seadas_8.0.0_mac_installer.sh.
+#### To download SeaDAS:
+
+1. Download the Mac installer file: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.0.0/seadas_8.0.0_mac_installer.sh.
 
 #### To install SeaDAS:
 
