@@ -21,3 +21,13 @@
         $ export PATH=$SEADAS_HOME/bin:$PATH
  
   
+### SeaDAS Mac Installer Instruction
+
+1. Download the Mac installer file seadas_8.0.0_mac_installer.sh.
+2. The Mac installer is a shell script. It can be executed as the following:
+
+        $ sh seadas_<version>_mac_installer.sh 
+3. Once the installer window launches, follow the instruction the complete the installation. The installer will ask for SeaDAS installation location. This location will be referred as SEADAS_HOME.
+4. To launch SeaDAS, navigate to $SEADAS_HOME/bin and click on the "seadas.app" icon.
+
+Enjoy!
