@@ -9,6 +9,9 @@
 ### For Linux Users
 
 1. Download the Linux installer file seadas_8.0.0_linux_installer.sh.
+
+#### To install SeaDAS:
+
 2. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_<version>_linux_installer.sh 
@@ -18,7 +21,7 @@
 
 * (Optional) Add the SeaDAS icon launcher to your Linux Desktop Task Bar (see: https://oceancolor.gsfc.nasa.gov/forum/oceancolor/topic_show.pl?tid=6544)
 
-#### To run from within a terminal window (at the command line):
+#### To run SeaDAS from within a terminal window (at the command line):
 
 * Once SeaDAS is installed, you can launch SeaDAS from the {SEADAS_HOME}/bin directory by executing the "seadas" script from within a terminal window:
 
@@ -32,6 +35,9 @@
 ### For Mac Users
 
 1. Download the Mac installer file seadas_8.0.0_mac_installer.sh.
+
+#### To install SeaDAS:
+
 2. The Mac installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_<version>_mac_installer.sh 
@@ -42,7 +48,7 @@
 * To launch SeaDAS, navigate to {SEADAS_HOME}/bin and click on the "seadas.app" icon.
 * (Optional) Add the SeaDAS icon launcher to your Mac screen dock:  Once SeaDAS is open, its icon will appear in your Mac screen Dock.  To add SeaDAS to the dock, right click on the icon and select "Keep in Dock".
 
-#### To run from within a terminal window (at the command line):
+#### To run SeaDAS from within a terminal window (at the command line):
 
 * From within a terminal window, execute the following command line:
  
