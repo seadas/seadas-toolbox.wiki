@@ -49,9 +49,11 @@
          $ {SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
 
 * For convenience you can add an alias to your system environment.  Just add the following line to the launcher login file (~/.profile):
+
          alias gpt={SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
 
 Once you have added the seadas alias then you can just execute the following command line statement:
+
          $ seadas
 
 
