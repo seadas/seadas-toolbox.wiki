@@ -44,10 +44,10 @@ In this documentation the following generic notation is used:
 2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
 
 #### To run SeaDAS by clickable Desktop icons:
-
 1. Click on the file: `{SEADAS_HOME}/bin/seadas.desktop`
-   #### To add SeaDAS icon to Desktop Task Bar:
- * Add the SeaDAS icon launcher to your Linux Desktop Task Bar.  Within the file browser window, click and drag the "seadas.desktop" file onto your task bar.  Now the task bar contains a link to your seadas launcher and you can launch seadas directly from the task bar.
+
+#### To run SeaDAS by adding icon to your Desktop task bar:
+1. Within the file browser window, click and drag the file `{SEADAS_HOME}/bin/seadas.desktop` onto your task bar.  Now the task bar contains a link to your seadas launcher and you can launch seadas directly from the task bar.
 
 #### To run SeaDAS from within a terminal window (at the command line):
 
