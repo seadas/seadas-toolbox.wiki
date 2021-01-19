@@ -1,4 +1,4 @@
-The SeaDAS development team is pleased to announce the release of SeaDAS 8.0.0 (Beta) which contains the SeaDAS Toolbox 1.0.0.  This is a significant modification over SeaDAS 7.5.3 regarding the core components and inner framework of the GUI.  To get started see: [SeaDAS 8.0.0 Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/Instructions-for-SeaDAS-Installers)
+The SeaDAS development team is pleased to announce the release of SeaDAS 8.0.0 (Beta) which contains the SeaDAS Toolbox 1.0.0.  This is a significant modification over SeaDAS 7.5.3 regarding the core components and inner framework of the GUI.  To get started see: [SeaDAS 8.x Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/Instructions-for-SeaDAS-Installers)
 
 
 ### General Overview:
