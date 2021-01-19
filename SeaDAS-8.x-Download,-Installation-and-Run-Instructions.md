@@ -54,19 +54,19 @@ In this documentation the following generic notation is used:
 #### To run SeaDAS from within a terminal window (at the command line):
 1. Once SeaDAS is installed, you can launch SeaDAS by executing the `seadas` script from within a terminal window:
 
-        $sh {SEADAS_HOME}/bin/seadas
+        $ sh {SEADAS_HOME}/bin/seadas
 * **Shortcut Option 1**: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your login file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
 
         $ export PATH={SEADAS_HOME}/bin:$PATH
   * You can then run seadas with the following command line:
 
-        $sh seadas
+        $ sh seadas
 * **Shortcut Option 2**: Add an alias to `{SEADAS_HOME}/bin` in your system environment.  Add the following line to your login file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
 
         alias seadas={SEADAS_HOME}/bin/seadas
   * You can then run seadas with the following command line:
 
-        $sh seadas
+        $ sh seadas
 
 
 
@@ -104,13 +104,13 @@ In this documentation the following generic notation is used:
         $ export PATH={SEADAS_HOME}/bin:$PATH
   * You can then run seadas with the following command line:
 
-        $seadas
+        $ seadas
 * **Shortcut Option 2**: Add an alias to `{SEADAS_HOME}/bin` in your system environment.  Add the following line to your login file `~/. profile` (replacing `{SEADAS_HOME}` with the actual directory path):
 
         alias seadas={SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
   * You can then run seadas with the following command line:
 
-        $seadas
+        $ seadas
 
 
 
