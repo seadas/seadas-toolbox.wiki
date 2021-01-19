@@ -82,10 +82,12 @@ In this documentation the following generic notation is used:
 
 #### To install SeaDAS:
 
-2. The Mac installer is a shell script. It can be executed in a terminal window with the following command line statement:
+1. The Mac installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_{version}_mac_installer.sh 
-3. Once the installer window launches, follow the instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
+    * For example: `$ sh seadas_8.0.0_mac_installer.sh`
+
+2. Once the installer window launches, follow the instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
 
 #### To run SeaDAS from a clickable Desktop browser window:
 
