@@ -61,17 +61,13 @@ In this documentation the following generic notation is used:
   * You can then run seadas with the following command line:
 
         $sh seadas
-* **Shortcut Option 1**: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
+* **Shortcut Option 2**: Add an alias to your system environment.  Add the following line to your file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
 
-        $ export PATH={SEADAS_HOME}/bin:$PATH
+        alias seadas={SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
   * You can then run seadas with the following command line:
 
         $sh seadas
-* ** Shortcut Option 2**: Add an alias to your system environment.  Add the following line to your file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
 
-         alias seadas={SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
-  * You can then run seadas with the following command line:
-         $ sh seadas
 
 
   
