@@ -14,12 +14,11 @@
         $ sh seadas_<version>_linux_installer.sh 
 3. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as {SEADAS_HOME}).
 
-  ####  To run SeaDAS by clickable Desktop icons
+#### To run SeaDAS by clickable Desktop icons:
 
 * (Optional) Add the SeaDAS icon launcher to your Linux Desktop Task Bar (see: https://oceancolor.gsfc.nasa.gov/forum/oceancolor/topic_show.pl?tid=6544)
 
-
-  ####   To run from within a terminal window
+#### To run from within a terminal window (at the command line):
 
 * Once SeaDAS is installed, you can launch SeaDAS from the {SEADAS_HOME}/bin directory by executing the "seadas" script from within a terminal window:
 
