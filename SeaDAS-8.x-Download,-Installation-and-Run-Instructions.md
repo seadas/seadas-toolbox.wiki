@@ -50,8 +50,7 @@ In this documentation the following generic notation is used:
 1. Within the file browser window, click and drag the file `{SEADAS_HOME}/bin/seadas.desktop` onto your task bar.  Now the task bar contains a link to your seadas launcher and you can launch seadas directly from the task bar.
 
 #### To run SeaDAS from within a terminal window (at the command line):
-
-* Once SeaDAS is installed, you can launch SeaDAS from the `{SEADAS_HOME}/bin directory` by executing the `seadas` script from within a terminal window:
+1. Once SeaDAS is installed, you can launch SeaDAS from the `{SEADAS_HOME}/bin directory` by executing the `seadas` script from within a terminal window:
 
         $sh seadas
 * (Optional) You can add `{SEADAS_HOME}/bin` to your path to allow easy launching of SeaDAS, e.g. add the following to your .bashrc (replacing {SEADAS_HOME} with the actual director path):
@@ -78,14 +77,14 @@ In this documentation the following generic notation is used:
 
 #### To run SeaDAS from a clickable Desktop browser window:
 
-1. To launch SeaDAS, navigate to {SEADAS_HOME}/bin and click on the "`seadas.app`" icon.
+1. Click on the file: `{SEADAS_HOME}/bin/seadas.app`
 
 #### To run SeaDAS from your Desktop task bar:
 1. Add the SeaDAS icon launcher to your Mac screen dock:  Once SeaDAS is open, its icon will appear in your Mac screen Dock.  To add SeaDAS to the dock, right click on the icon and select "Keep in Dock".
 
 #### To run SeaDAS from within a terminal window (at the command line):
 
-* From within a terminal window, execute the following command line:
+1. From within a terminal window, execute the following command line:
  
          $ {SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
 
