@@ -57,7 +57,7 @@ In this documentation the following generic notation is used:
         $ sh {SEADAS_HOME}/bin/seadas
 * **Shortcut Option 1**: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your login file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
 
-        $ export PATH={SEADAS_HOME}/bin:$PATH
+        export PATH={SEADAS_HOME}/bin:$PATH
   * You can then run seadas with the following command line:
 
         $ sh seadas
@@ -101,7 +101,7 @@ In this documentation the following generic notation is used:
          $ {SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
 * **Shortcut Option 1**: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your login file `~/. profile` (replacing `{SEADAS_HOME}` with the actual directory path):
 
-        $ export PATH={SEADAS_HOME}/bin:$PATH
+        export PATH={SEADAS_HOME}/bin:$PATH
   * You can then run seadas with the following command line:
 
         $ seadas
