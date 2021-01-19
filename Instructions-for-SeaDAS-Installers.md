@@ -16,7 +16,7 @@
 4. Once installed, you can launch SeaDAS from $SEADAS_HOME/bin directory by executing the "seadas" script:
         $sh seadas
 
-  You can $SEADASHOME/bin to your path to allow easy launching of SeaDAS, e.g. add the following to your .bashrc:
+  You can $SEADAS_HOME/bin to your path to allow easy launching of SeaDAS, e.g. add the following to your .bashrc:
 
         $ export PATH=$SEADAS_HOME/bin:$PATH
  
