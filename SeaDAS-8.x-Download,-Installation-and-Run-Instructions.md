@@ -72,7 +72,7 @@ Instructions for the download, installation and run of SeaDAS 8.x Platform.  The
 
 #### To run SeaDAS by clickable Desktop icons:
 
-* To launch SeaDAS, navigate to {SEADAS_HOME}/bin and click on the "seadas.app" icon.
+1. To launch SeaDAS, navigate to {SEADAS_HOME}/bin and click on the "`seadas.app`" icon.
 * (Optional) Add the SeaDAS icon launcher to your Mac screen dock:  Once SeaDAS is open, its icon will appear in your Mac screen Dock.  To add SeaDAS to the dock, right click on the icon and select "Keep in Dock".
 
 #### To run SeaDAS from within a terminal window (at the command line):
