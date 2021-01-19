@@ -1,5 +1,9 @@
 Instructions for the download, installation and run of SeaDAS 8.x Platform.  These instructions are platform specific.  For instructions on subsequent installation of the OCSSW science processors click here.  link TBD
 
+In this documentation the following generic notation is used:
+`{version}` = the SeaDAS Platform version number (for instance: 8.0.0).
+`{SEADAS_HOME}` = the directory path SeaDAS is installed.
+ 
 ***
 ### For Windows Users
 
@@ -34,7 +38,7 @@ Instructions for the download, installation and run of SeaDAS 8.x Platform.  The
 
 1. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
-        $ sh seadas_<version>_linux_installer.sh 
+        $ sh seadas_{version}_linux_installer.sh 
 2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as `{SEADAS_HOME}`).
 
 #### To run SeaDAS by clickable Desktop icons:
@@ -67,7 +71,7 @@ Instructions for the download, installation and run of SeaDAS 8.x Platform.  The
 
 2. The Mac installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
-        $ sh seadas_<version>_mac_installer.sh 
+        $ sh seadas_{version}_mac_installer.sh 
 3. Once the installer window launches, follow the instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as `{SEADAS_HOME}`).
 
 #### To run SeaDAS by clickable Desktop icons:
