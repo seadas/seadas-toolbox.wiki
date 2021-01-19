@@ -1,4 +1,4 @@
-### SeaDAS Windows Installer Instruction
+### For Windows Users
 
 1. Download the Windows installer file seadas_8.0.0_windows_installer.exe.
 2. Navigate to the downloaded file location and double click on the installer icon.
@@ -6,7 +6,7 @@
 4. The installer will create a desktop icon for launching the SeaDAS application. 
 
 
-### SeaDAS Linux Installer Instruction
+### For Linux Users
 
 1. Download the Linux installer file seadas_8.0.0_linux_installer.sh.
 2. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
@@ -30,7 +30,7 @@
 
 
   
-### SeaDAS Mac Installer Instruction
+### For Mac Users
 
 1. Download the Mac installer file seadas_8.0.0_mac_installer.sh.
 2. The Mac installer is a shell script. It can be executed in a terminal window with the following command line statement:
