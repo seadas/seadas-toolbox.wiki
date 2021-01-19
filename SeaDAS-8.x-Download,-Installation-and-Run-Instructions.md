@@ -59,7 +59,7 @@ In this documentation the following generic notation is used:
 
         $ export PATH={SEADAS_HOME}/bin:$PATH
 
-* You can then run seadas with the following command line:
+        * You can then run seadas with the following command line:
 
         $sh seadas
 
@@ -69,7 +69,7 @@ In this documentation the following generic notation is used:
 
 * Once you have added the `seadas` alias then you can just execute the following command line statement:
 
-         $ seadas
+         $ sh seadas
 
 
   
