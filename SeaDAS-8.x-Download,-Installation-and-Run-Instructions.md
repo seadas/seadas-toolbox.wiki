@@ -58,8 +58,7 @@ In this documentation the following generic notation is used:
 * Shortcut Option 1: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
 
         $ export PATH={SEADAS_HOME}/bin:$PATH
-
-        * You can then run seadas with the following command line:
+  * You can then run seadas with the following command line:
 
         $sh seadas
 
