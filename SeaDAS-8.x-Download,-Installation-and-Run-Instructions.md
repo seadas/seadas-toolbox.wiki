@@ -1,3 +1,4 @@
+***
 ### For Windows Users
 
 #### To download SeaDAS:
@@ -19,7 +20,6 @@
 
 
 ***
-
 ### For Linux Users
 
 #### To download SeaDAS:
@@ -52,6 +52,7 @@
 
 
   
+***
 ### For Mac Users
 
 #### To download SeaDAS:
