@@ -55,13 +55,13 @@ In this documentation the following generic notation is used:
 1. Once SeaDAS is installed, you can launch SeaDAS by executing the `seadas` script from within a terminal window:
 
         $sh {SEADAS_HOME}/bin/seadas
-* **Shortcut Option 1**: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
+* **Shortcut Option 1**: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your login file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
 
         $ export PATH={SEADAS_HOME}/bin:$PATH
   * You can then run seadas with the following command line:
 
         $sh seadas
-* **Shortcut Option 2**: Add an alias to `{SEADAS_HOME}/bin` in your system environment.  Add the following line to your file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
+* **Shortcut Option 2**: Add an alias to `{SEADAS_HOME}/bin` in your system environment.  Add the following line to your login file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
 
         alias seadas={SEADAS_HOME}/bin/seadas
   * You can then run seadas with the following command line:
@@ -99,14 +99,19 @@ In this documentation the following generic notation is used:
 1. From within a terminal window, execute the following command line:
  
          $ {SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
+* **Shortcut Option 1**: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your login file `~/. profile` (replacing `{SEADAS_HOME}` with the actual directory path):
 
-* For convenience you can add an alias to your system environment.  Just add the following line to the launcher login file (`~/.profile`):
+        $ export PATH={SEADAS_HOME}/bin:$PATH
+  * You can then run seadas with the following command line:
 
-         alias seadas={SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
+        $seadas
+* **Shortcut Option 2**: Add an alias to `{SEADAS_HOME}/bin` in your system environment.  Add the following line to your login file `~/. profile` (replacing `{SEADAS_HOME}` with the actual directory path):
 
-* Once you have added the `seadas` alias then you can just execute the following command line statement:
+        alias seadas={SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
+  * You can then run seadas with the following command line:
 
-         $ seadas
+        $seadas
+
 
 
 
