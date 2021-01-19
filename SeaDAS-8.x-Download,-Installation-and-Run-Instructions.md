@@ -41,7 +41,7 @@ In this documentation the following generic notation is used:
 1. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_{version}_linux_installer.sh 
-  * For example: `$ sh seadas_8.0.0_linux_installer.sh`
+    * For example: `$ sh seadas_8.0.0_linux_installer.sh`
 
 2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
 
@@ -52,12 +52,24 @@ In this documentation the following generic notation is used:
 1. Within the file browser window, click and drag the file `{SEADAS_HOME}/bin/seadas.desktop` onto your task bar.  Now the task bar contains a link to your seadas launcher and you can launch seadas directly from the task bar.
 
 #### To run SeaDAS from within a terminal window (at the command line):
-1. Once SeaDAS is installed, you can launch SeaDAS from the `{SEADAS_HOME}/bin directory` by executing the `seadas` script from within a terminal window:
+1. Once SeaDAS is installed, you can launch SeaDAS by executing the `seadas` script from within a terminal window:
 
-        $sh seadas
-* (Optional) You can add `{SEADAS_HOME}/bin` to your path to allow easy launching of SeaDAS, e.g. add the following to your .bashrc (replacing {SEADAS_HOME} with the actual director path):
+        $sh {SEADAS_HOME}/bin/seadas
+* Shortcut Option 1: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
 
         $ export PATH={SEADAS_HOME}/bin:$PATH
+
+* You can then run seadas with the following command line:
+
+        $sh seadas
+
+* Shortcut Option 2: Add an alias to your system environment.  Add the following line to your file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
+
+         alias seadas={SEADAS_HOME}/bin/seadas.app/Contents/MacOS/seadas
+
+* Once you have added the `seadas` alias then you can just execute the following command line statement:
+
+         $ seadas
 
 
   
