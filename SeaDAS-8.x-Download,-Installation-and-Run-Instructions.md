@@ -17,6 +17,7 @@
 1. Click on the SeaDAS application icon
 
 
+
 ### For Linux Users
 
 #### To download SeaDAS:
