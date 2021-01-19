@@ -41,7 +41,7 @@ In this documentation the following generic notation is used:
 1. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_{version}_linux_installer.sh 
-2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask for where you wish the SeaDAS installation location to be (`{SEADAS_HOME}`).
+2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: (`{SEADAS_HOME}`).
 
 #### To run SeaDAS by clickable Desktop icons:
 
@@ -74,7 +74,7 @@ In this documentation the following generic notation is used:
 2. The Mac installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_{version}_mac_installer.sh 
-3. Once the installer window launches, follow the instructions to complete the installation. The installer will ask for where you wish the SeaDAS installation location to be (`{SEADAS_HOME}`).
+3. Once the installer window launches, follow the instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: (`{SEADAS_HOME}`).
 
 #### To run SeaDAS by clickable Desktop icons:
 
