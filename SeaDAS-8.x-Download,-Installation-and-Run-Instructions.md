@@ -43,10 +43,10 @@ In this documentation the following generic notation is used:
         $ sh seadas_{version}_linux_installer.sh 
 2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
 
-#### To run SeaDAS by clickable Desktop icons:
+#### To run SeaDAS from a clickable Desktop browser window:
 1. Click on the file: `{SEADAS_HOME}/bin/seadas.desktop`
 
-#### To run SeaDAS by adding icon to your Desktop task bar:
+#### To run SeaDAS from your Desktop task bar:
 1. Within the file browser window, click and drag the file `{SEADAS_HOME}/bin/seadas.desktop` onto your task bar.  Now the task bar contains a link to your seadas launcher and you can launch seadas directly from the task bar.
 
 #### To run SeaDAS from within a terminal window (at the command line):
@@ -76,10 +76,12 @@ In this documentation the following generic notation is used:
         $ sh seadas_{version}_mac_installer.sh 
 3. Once the installer window launches, follow the instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
 
-#### To run SeaDAS by clickable Desktop icons:
+#### To run SeaDAS from a clickable Desktop browser window:
 
 1. To launch SeaDAS, navigate to {SEADAS_HOME}/bin and click on the "`seadas.app`" icon.
-* (Optional) Add the SeaDAS icon launcher to your Mac screen dock:  Once SeaDAS is open, its icon will appear in your Mac screen Dock.  To add SeaDAS to the dock, right click on the icon and select "Keep in Dock".
+
+#### To run SeaDAS from your Desktop task bar:
+1. Add the SeaDAS icon launcher to your Mac screen dock:  Once SeaDAS is open, its icon will appear in your Mac screen Dock.  To add SeaDAS to the dock, right click on the icon and select "Keep in Dock".
 
 #### To run SeaDAS from within a terminal window (at the command line):
 
