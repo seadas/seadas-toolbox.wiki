@@ -1,6 +1,11 @@
 ### For Windows Users
 
-1. Download the Windows installer file: seadas_{version}_windows_installer.exe.
+#### To download SeaDAS:
+1. Download the latest Windows installer file "seadas_{version}_windows_installer.exe" from https://seadas.gsfc.nasa.gov/downloads/.
+
+
+#### To install SeaDAS:
+
 2. Navigate to the downloaded file location and double click on the installer icon.
 3. Once the installer window launches, follow the prompted instructions to complete the installation.
 4. The installer will create a desktop icon for launching the SeaDAS application. 
