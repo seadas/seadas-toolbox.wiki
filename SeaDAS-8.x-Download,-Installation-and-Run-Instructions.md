@@ -8,25 +8,35 @@
 
 #### To install SeaDAS:
 
-2. Navigate to the downloaded file location and double click on the installer icon.
-3. Once the installer window launches, follow the prompted instructions to complete the installation.
-4. The installer will create a desktop icon for launching the SeaDAS application. 
+1. Navigate to the downloaded file location and double click on the installer icon.
+2. Once the installer window launches, follow the prompted instructions to complete the installation.
+3. The installer will create a desktop icon for launching the SeaDAS application. 
+
+#### To run SeaDAS:
+
+1. Click on the SeaDAS application icon
 
 
 ### For Linux Users
 
-1. Download the Linux installer file: seadas_{version}_linux_installer.sh.
+#### To download SeaDAS:
+1. Download the latest Windows installer file `seadas_{version}_linux_installer.exe` from https://seadas.gsfc.nasa.gov/downloads.  
+
+* For example: `seadas_8.0.0_linux_installer.exe`.
+
 
 #### To install SeaDAS:
 
-2. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
+1. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_<version>_linux_installer.sh 
-3. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as {SEADAS_HOME}).
+2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as {SEADAS_HOME}).
 
 #### To run SeaDAS by clickable Desktop icons:
 
-* (Optional) Add the SeaDAS icon launcher to your Linux Desktop Task Bar (see: https://oceancolor.gsfc.nasa.gov/forum/oceancolor/topic_show.pl?tid=6544)
+1. Click on the file: {SEADAS_HOME}/bin/seadas.desktop
+
+* (Optional) Add the SeaDAS icon launcher to your Linux Desktop Task Bar.  Within the file browser window, click and drag the "seadas.desktop" file onto your task bar.  Now the task bar contains a link to your seadas launcher and you can launch seadas directly from the task bar.
 
 #### To run SeaDAS from within a terminal window (at the command line):
 
@@ -42,8 +52,10 @@
 ### For Mac Users
 
 #### To download SeaDAS:
+1. Download the latest Windows installer file `seadas_{version}_mac_installer.exe` from https://seadas.gsfc.nasa.gov/downloads.  
 
-1. Download the Mac installer file: seadas_{version}_mac_installer.sh.
+* For example: `seadas_8.0.0_mac_installer.exe`.
+
 
 #### To install SeaDAS:
 
