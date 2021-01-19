@@ -14,18 +14,18 @@
         $ sh seadas_<version>_linux_installer.sh 
 3. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask for the SeaDAS installation location (denoted here as {SEADAS_HOME}).
 
-#### To run from terminal window
+#### To run from within a terminal window
 
-4. Once SeaDAS is installed, you can launch SeaDAS from {SEADAS_HOME}/bin directory by executing the "seadas" script from within a terminal window:
+* Once SeaDAS is installed, you can launch SeaDAS from the {SEADAS_HOME}/bin directory by executing the "seadas" script from within a terminal window:
 
         $sh seadas
-5. (Optional) You can add {SEADAS_HOME}/bin to your path to allow easy launching of SeaDAS, e.g. add the following to your .bashrc (replacing {SEADAS_HOME} with the actual director path):
+* (Optional) You can add {SEADAS_HOME}/bin to your path to allow easy launching of SeaDAS, e.g. add the following to your .bashrc (replacing {SEADAS_HOME} with the actual director path):
 
         $ export PATH={SEADAS_HOME}/bin:$PATH
 
-#### To run from by clicking icons
+#### To run SeaDAS by clickable Desktop icons
 
-6. (Optional) Add the SeaDAS icon launcher to your Mac Desktop Task Bar (see: https://oceancolor.gsfc.nasa.gov/forum/oceancolor/topic_show.pl?tid=6544)
+* (Optional) Add the SeaDAS icon launcher to your Mac Desktop Task Bar (see: https://oceancolor.gsfc.nasa.gov/forum/oceancolor/topic_show.pl?tid=6544)
   
 ### SeaDAS Mac Installer Instruction
 
