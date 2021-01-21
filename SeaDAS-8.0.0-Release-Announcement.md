@@ -12,7 +12,7 @@ The SeaDAS 8 platform (an extension of the ESA SNAP platform) serves as an appli
 * Toolbar Arrangement: Arrangement of the toolbars slightly differs from SNAP.  
 * A few tools only available in the menu system have been added to the toolbars. (Not implemented in SNAP)
 * SNAP 8.0.1 release notes: https://senbox.atlassian.net/browse/SNAP-1351?filter=-4&jql=project%20%3D%20SNAP%20AND%20fixVersion%20%3D%208.0.0
-* SeaDAS Platform 8.0.0: release notes: https://github.com/seadas/seadas-toolbox/blob/master/docs/release-notes/seadas-platform/8.0.0.md
+* SeaDAS Platform 8.0.0: release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-platform/8.0.0
 
 
 ### SeaDAS Toolbox:
@@ -21,7 +21,7 @@ The SeaDAS 8 platform (an extension of the ESA SNAP platform) serves as an appli
 * Bathymetry GUI Tool
 * Watermask GUI Tool
 * Contour Lines GUI Tool
-* SeaDAS Toolbox 1.0.0 release notes: https://github.com/seadas/seadas-toolbox/blob/master/docs/release-notes/seadas-toolbox/1.0.0.md
+* SeaDAS Toolbox 1.0.0 release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-toolbox/8.0.0
 
 
 ### SeaDAS Toolbox installation guide for SNAP users
