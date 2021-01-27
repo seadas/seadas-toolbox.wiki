@@ -15,3 +15,10 @@ Adding a digital signature for the install file on the windows will eliminate th
 
 ###### NOTE
 Self-signed digital signature does not work. Need to purchase a commercial one.
+
+####  SeaDAS Linux Installer
+
+SeaDAS Linux installer is created using the makeself tool.
+
+####  SeaDAS Mac Installer
+
