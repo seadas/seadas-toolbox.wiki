@@ -32,6 +32,7 @@ https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
 
 ### Known Platform Issues
 * Module update system not yet implemented (for new releases you will need to manually download software from website)
+* Virtual Memory allocation custom settings not yet implemented.  
 * Color Bar layer not yet implemented
 
 
