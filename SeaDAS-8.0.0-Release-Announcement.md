@@ -7,7 +7,7 @@ The SeaDAS 8 platform (an extension of the ESA SNAP platform) serves as an appli
 
 ### SeaDAS Platform
 * Version 8.0.0 (Beta) – (extends from SNAP 8.0.1)
-* Graticules (Map Gridlines)Tool: major revision.  (Implemented in SNAP 8.0.0)
+* Graticules (Map Gridlines) Tool: major revision.  (Implemented in SNAP 8.0.0)
 * Color Manipulation Tool: major revision.  (Not yet implemented in SNAP)
 * Toolbar Arrangement: Arrangement of the toolbars slightly differs from SNAP.  
 * A few tools only available in the menu system have been added to the toolbars. (Not implemented in SNAP)
@@ -33,7 +33,7 @@ https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
 ### Known Platform Issues
 * Module update system not yet implemented (for new releases you will need to manually download software from website)
 * Virtual Memory allocation custom settings not yet implemented.  
-* Color Bar layer not yet implemented
+* Color Bar layer not yet implemented.
 
 
 ### Legacy Software Notes
