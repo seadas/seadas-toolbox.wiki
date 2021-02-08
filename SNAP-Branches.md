@@ -40,12 +40,25 @@ Some Help mods:
 
 ***
 
-# Sample of branch merging for SeaDAS 8.0.1
+# Sample of possible branch merging for SeaDAS 8.0.1
 
 ### snap-engine:
-* git checkout tags/8.0.2 -b SEADAS-8.0.2
+1. Make branch from SNAP tag
+* git pull
+* git checkout tags/8.0.3 -b SNAP-8.0.3
+2. Update Color Manipulation branch
+* git checkout SNAP-8.0.3
+* git checkout -b "SEADAS-008f-SNAP-8.0.3-seadas-defaults"
 * git merge SEADAS-008f-SNAP-8.0.2-seadas-defaults
+3. Update Branding branch
+* git checkout SNAP-8.0.3
+* git checkout -b "SEADAS-Branding-SNAP-8.0.3"
 * git merge SEADAS-Branding-SNAP-8.0.2
+4. Create SEADAS branch and merge all branches
+* git checkout SNAP-8.0.3
+* git checkout -b "SEADAS-8.0.1"
+* git merge SEADAS-Branding-SNAP-8.0.3
+* git merge SEADAS-008f-SNAP-8.0.3-seadas-defaults
 
 ### snap-desktop:
 * git checkout tags/8.0.2 -b SEADAS-8.0.2
