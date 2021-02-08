@@ -54,6 +54,10 @@ Some Help mods:
 * git checkout SNAP-8.0.3
 * git checkout -b "SEADAS-008f-SNAP-8.0.3-seadas-defaults"
 * git merge SEADAS-008f-SNAP-8.0.2-seadas-defaults
+3b. Update Color Manipulation branch (SNAP Version)
+* git checkout SNAP-8.0.3
+* git checkout -b "SEADAS-008f-SNAP-8.0.3"
+* git merge SEADAS-008f-SNAP-8.0.2
 4. Create SEADAS branch and merge all branches
 * git checkout SNAP-8.0.3
 * git checkout -b "SEADAS-8.0.1"
