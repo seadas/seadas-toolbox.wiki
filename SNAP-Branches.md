@@ -1,0 +1,36 @@
+  
+snap-engine:
+
+Color Bar Layer
+SEADAS-003-SNAP-8.0.2
+
+Color Manipulation:
+  SEADAS-008f-SNAP-8.0.2
+  SEADAS-008f-SNAP-8.0.2-seadas-defaults
+
+SeaDAS Branding:
+  SEADAS-Branding-SNAP-8.0.2
+
+Help changes:
+  SEADAS-help-001-SNAP-8.0.2
+
+
+snap-desktop:
+
+Color Bar Layer:
+  SEADAS-003-SNAP-8.0.2
+
+Tool Bar Icon Shortcuts:
+  SEADAS-004-SNAP-8.0.2
+
+Color Manipulation:
+  SEADAS-008f-SNAP-8.0.2
+
+SeaDAS Branding:
+  SEADAS-Branding-SNAP-8.0.2
+
+SeaDAS Default layout and numerical values/settings:
+  SEADAS-PackageDefaults-SNAP-8.0.2
+
+Some Help mods:
+  SEADAS-help-001-SNAP-8.0.2
