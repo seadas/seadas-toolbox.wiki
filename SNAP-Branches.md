@@ -2,11 +2,11 @@
 # snap-engine:
 
 Color Bar Layer:
-SEADAS-003-SNAP-8.0.2
+* SEADAS-003-SNAP-8.0.2
 
 Color Manipulation:
-* 1.   SEADAS-008f-SNAP-8.0.2
-* 1.   SEADAS-008f-SNAP-8.0.2-seadas-defaults
+*   SEADAS-008f-SNAP-8.0.2
+*   SEADAS-008f-SNAP-8.0.2-seadas-defaults
 
 SeaDAS Branding:
 >   SEADAS-Branding-SNAP-8.0.2
