@@ -1,5 +1,6 @@
+# SNAP Branches 
   
-# snap-engine:
+### snap-engine:
 
 Color Bar Layer:
 * SEADAS-003-SNAP-8.0.2
@@ -15,7 +16,7 @@ Help changes:
 *  SEADAS-help-001-SNAP-8.0.2
 
 
-# snap-desktop:
+### snap-desktop:
 
 Color Bar Layer:
 *  SEADAS-003-SNAP-8.0.2
@@ -39,14 +40,14 @@ Some Help mods:
 
 ***
 
-## Sample of branch merging for SeaDAS 8.0.1
+# Sample of branch merging for SeaDAS 8.0.1
 
-# snap-engine:
+### snap-engine:
 * git checkout tags/8.0.2 -b SEADAS-8.0.2
 * git merge SEADAS-008f-SNAP-8.0.2-seadas-defaults
 * git merge SEADAS-Branding-SNAP-8.0.2
 
-# snap-desktop:
+### snap-desktop:
 * git checkout tags/8.0.2 -b SEADAS-8.0.2
 * git merge SEADAS-004-SNAP-8.0.2
 * git merge SEADAS-008f-SNAP-8.0.2
