@@ -26,12 +26,12 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 
 
 ## Details: SeaDAS Platform (Version 8.1.0):
->Extends from ESA's SNAP 8.0.3.  Since SeaDAS 8.0.0, the following has been added which is additionally not in SNAP 8.0.3:
+>Extends from ESA's SNAP 8.0.3.  Since SeaDAS 8.0.0, the following has been added which is not in SNAP 8.0.3:
 * Color Bar Layer: color bar can now be added to a scene view as a raster layer (includes preferences page)
 * Bug fix: MERRA2 can now be visualized
 
 ## Details: SeaDAS Toolbox (Version: 1.1.0):
->Modifications since SeaDAS Toolbox version 1.1.0
+>Modifications since SeaDAS Toolbox version 1.0.0
 * Added full support for Hawkeye
 * Added processing support for SGLI
 * Bug fix: NASA OBDAAC distributed MERIS (R4) files now supported
