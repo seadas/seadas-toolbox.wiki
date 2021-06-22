@@ -8,7 +8,7 @@ Key Changes:
 * Bug fix: NASA OBDAAC distributed MERIS (R4) files now supported
 * Bug fix: PACE L1B files can now be visualized
 * Bug fix: MERRA2 can now be visualized
-* Color Bar can now be added the scene image as a raster layer (includes preferences page)
+* Color Bar Layer: color bar can now be added to a scene view as a raster layer (includes preferences page)
 
 
 Known Issues:
