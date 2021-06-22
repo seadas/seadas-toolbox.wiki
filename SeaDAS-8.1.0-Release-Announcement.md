@@ -1,25 +1,39 @@
-The SeaDAS development team is pleased to announce the release of SeaDAS 8.0.0 (Beta) which contains SeaDAS Toolbox (version 1.0.0) and Sentinel-3 Toolbox (version 8.0.0). This is a significant modification over SeaDAS 7.5.3 regarding the core components and inner framework of the GUI. To get started see: SeaDAS 8.x Download, Installation, and Run Instructions
-General Overview:
+The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0 which contains SeaDAS Toolbox (version 1.1.0) and Sentinel-3 Toolbox (extends from version 8.0.3). 
+
+Key Changes:
+* Support for Hawkeye
+* Support for PACE
+* Support for OBDAAC distributed OLCI files
+* Support for OBDAAC distributed MERIS extract files
+
+
+
+
+General SeaDAS Overview:
 
 The SeaDAS 8 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Sentinel-3 Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Sentinel-3 Toolbox.
 SeaDAS Platform
 
-    Version 8.0.0 (Beta) – (extends from SNAP 8.0.1)
-    Graticules (Map Gridlines) Tool: major revision. (Implemented in SNAP 8.0.0)
-    Color Manipulation Tool: major revision. (Not yet implemented in SNAP)
+
+_Note: this is a significant modification over SeaDAS 7.5.3 regarding the core components and inner framework of the GUI. To get started see: SeaDAS 8.x Download, Installation, and Run Instructions_
+
+    Version 8.1.0 (Beta) – (extends from SNAP 8.0.3)
+    Graticules (Map Gridlines) Tool: major revision. (Implemented in SNAP 8.0.3)
+    Color Manipulation Tool: major revision. (Estimated to be implemented in SNAP 9.0.0)
     Toolbar Arrangement: Arrangement of the toolbars slightly differs from SNAP.
     A few tools only available in the menu system have been added to the toolbars. (Not implemented in SNAP)
-    SNAP 8.0.1 release notes: https://senbox.atlassian.net/browse/SNAP-1351?filter=-4&jql=project%20%3D%20SNAP%20AND%20fixVersion%20%3D%208.0.0
-    SeaDAS Platform 8.0.0: release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-platform/8.0.0
+    SNAP 8.0.3 release notes: https://senbox.atlassian.net/browse/SNAP-1351?filter=-4&jql=project%20%3D%20SNAP%20AND%20fixVersion%20%3D%208.0.0
+    SeaDAS Platform 8.1.0: release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-platform/8.1.0
 
 SeaDAS Toolbox:
 
-    Version: 1.0.0
-    GUI access to all OCSSW programs
-    Bathymetry GUI Tool
-    Watermask GUI Tool
-    Contour Lines GUI Tool
+    Version: 1.1.0
+    List modifications
+
+
+
     SeaDAS Toolbox 1.0.0 release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-toolbox/1.0.0
+
 
 SeaDAS Toolbox installation guide for SNAP users
 
