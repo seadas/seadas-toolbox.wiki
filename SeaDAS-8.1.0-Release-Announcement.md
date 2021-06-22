@@ -10,6 +10,13 @@ Key Changes:
 * Bug fix: MERRA2 can now be visualized
 * Color Bar Layer
 
+Known Issues:
+* geolocate_hawkeye GUI sometimes will have 2 geofile textfield input entries
+* l2gen GUI will not support near infrared bands of rhot or rhos
+* Color Bar Layer help pages not yet fully written
+
+
+
 SeaDAS Toolbox:
     Version: 1.1.0
     List modifications
