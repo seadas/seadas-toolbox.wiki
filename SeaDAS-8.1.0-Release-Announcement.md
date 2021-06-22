@@ -1,4 +1,4 @@
-The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0 which contains SeaDAS Toolbox (version 1.1.0) and Sentinel-3 Toolbox (extends from version 8.0.3). 
+The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0 which contains SeaDAS Toolbox (version 1.1.0) and Sentinel-3 Toolbox (version 8.0.3 - a modified version of ESA's S3TBX 8.0.3). 
 
 Summary of Key Changes:
 * Added full support for Hawkeye
