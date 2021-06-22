@@ -26,7 +26,7 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 
 
 ***
-# Release Details
+## Release Details (by Component)
 ***
 
 ## SeaDAS Platform (Version 8.1.0):
