@@ -20,13 +20,13 @@ Known Issues:
 
 Itemized Changes by Platform and Toolboxes
 
-SeaDAS Platform:
+>1. SeaDAS Platform:
 Version 8.1.0
 Since 8.0.0 the following has been added:
 * Color Bar Layer help pages not yet fully written
 * Bug fix: MERRA2 can now be visualized
 
-SeaDAS Toolbox:
+>2. SeaDAS Toolbox:
 Version: 1.1.0
 * Added full support for Hawkeye
 * Added processing support for SGLI
