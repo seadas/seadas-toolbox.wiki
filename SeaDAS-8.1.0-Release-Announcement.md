@@ -35,8 +35,8 @@ SeaDAS Toolbox 1.1.0 release notes: https://seadas.gsfc.nasa.gov/help/release-no
 
 
 3. Sentinel-3 Toolbox (S3TBX):
-Version: 8.0.3 (extends from ESA's S3TBX 8.0.3)
-The following have been added to NASA's version of S3TBX which are not in ESA's S3TBX 8.0.3.  But these modifications are expected to be in ESA's S3TBX 9.0.0.
+Version: 8.0.3 > (extends from ESA's S3TBX 8.0.3)
+>The following have been added to NASA's version of S3TBX which are not in ESA's S3TBX 8.0.3.  But these modifications are expected to be in ESA's S3TBX 9.0.0.
 * Added visualization support for Hawkeye
 * Added visualization support for generic 3D bands
 * Bug fix: NASA OBDAAC distributed OLCI extract files can now be visualized in GUI
