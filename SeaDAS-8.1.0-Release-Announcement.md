@@ -46,16 +46,15 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 * Bug fix: PACE L1B files can now be visualized in GUI
 
 
+## SeaDAS Toolbox installation guide for SNAP users
+Please follow the guidelines in the following link to access and install the SeaDAS Toolbox. https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
+
+
 ## General SeaDAS Overview:
 
 The SeaDAS 8 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Sentinel-3 Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Sentinel-3 Toolbox.
 SeaDAS Platform
 >_Note: SeaDAS 8 and onward is a significant modification over SeaDAS 7.5.3 regarding the core components and inner framework of the GUI. To get started see: SeaDAS 8.x Download, Installation, and Run Instructions_
-
-
-
-## SeaDAS Toolbox installation guide for SNAP users
-Please follow the guidelines in the following link to access and install the SeaDAS Toolbox. https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
 
 ## Legacy Software Notes
 
