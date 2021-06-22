@@ -20,6 +20,7 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 * geolocate_hawkeye GUI sometimes will have 2 geofile textfield input entries
 * l2gen GUI will not support near infrared bands of rhot or rhos
 * Color Bar Layer help pages not yet fully written
+* Virtual memory allocation custom settings not yet implemented.
 
 
 
@@ -59,15 +60,9 @@ SeaDAS Platform
 
 
 ## SeaDAS Toolbox installation guide for SNAP users
-
 Please follow the guidelines in the following link to access and install the SeaDAS Toolbox. https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
-Known Platform Issues
-
-    Module update system not yet implemented (for new releases you will need to manually download software from website)
-    Virtual Memory allocation custom settings not yet implemented.
-    Color Bar layer not yet implemented.
 
 ## Legacy Software Notes
 
-    SeaDAS 7 series contained the NASA OBPG processors and the GUI is a variant of the BEAM software. This series culminated in version 7.5.3 and will no longer be revised. It won't use the latest NASA processors.
-    SeaDAS 6 series was based on IDL and is no longer supported.
+* SeaDAS 7 series contained the NASA OBPG processors and the GUI is a variant of the BEAM software. This series culminated in version 7.5.3 and will no longer be revised. It won't use the latest NASA processors.
+* SeaDAS 6 series was based on IDL and is no longer supported.
