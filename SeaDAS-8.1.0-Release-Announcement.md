@@ -18,16 +18,16 @@ Known Issues:
 * Color Bar Layer help pages not yet fully written
 
 
-# Itemized Changes by Platform and Toolboxes
+
 
 ***
 
-## 1. SeaDAS Platform (Version 8.1.0):
+## SeaDAS Platform (Version 8.1.0):
 >Extends from ESA's SNAP 8.0.3.  Since SeaDAS 8.0.0, the following has been added which is additionally not in SNAP 8.0.3:
 * Color Bar Layer help pages not yet fully written
 * Bug fix: MERRA2 can now be visualized
 
-2. SeaDAS Toolbox (Version: 1.1.0):
+## SeaDAS Toolbox (Version: 1.1.0):
 >Modifications since SeaDAS Toolbox version 1.1.0
 * Added full support for Hawkeye
 * Added processing support for SGLI
@@ -35,7 +35,7 @@ Known Issues:
 
 
 
-3. Sentinel-3 Toolbox S3TBX (Version 8.0.3):
+## Sentinel-3 Toolbox S3TBX (Version 8.0.3):
 > Extends from ESA's S3TBX Version 8.0.3.  The following have been added to NASA's version of S3TBX which are not in ESA's S3TBX 8.0.3.  But these modifications are expected to be in ESA's S3TBX 9.0.0.
 * Added visualization support for Hawkeye
 * Added visualization support for generic 3D bands
