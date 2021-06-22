@@ -29,7 +29,7 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 * Color Bar Layer: color bar can now be added to a scene view as a raster layer (includes preferences page)
 * Bug fix: MERRA2 can now be visualized
 
-## SeaDAS Toolbox (Version: 1.1.0):
+## Details: SeaDAS Toolbox (Version: 1.1.0):
 >Modifications since SeaDAS Toolbox version 1.1.0
 * Added full support for Hawkeye
 * Added processing support for SGLI
@@ -37,7 +37,7 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 
 
 
-## Sentinel-3 Toolbox S3TBX (Version 8.0.3):
+## Details: Sentinel-3 Toolbox S3TBX (Version 8.0.3):
 > Extends from ESA's S3TBX Version 8.0.3.  The following have been added to NASA's version of S3TBX which are not in ESA's S3TBX 8.0.3.  But these modifications are expected to be in ESA's S3TBX 9.0.0.
 * Added visualization support for Hawkeye
 * Added visualization support for generic 3D bands
