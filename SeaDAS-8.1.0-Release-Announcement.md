@@ -1,5 +1,5 @@
-The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0. 
->These release notes depict the changes since the previous release SeaDAS 8.0.0
+The SeaDAS development team is pleased to announce the SeaDAS 8.1.0 release.
+>These release notes depict the primary changes which have occurred since the previous SeaDAS 8.0.0 release.
 
 ## SeaDAS 8.1.0 Versioning
 * SeaDAS Platform 8.1.0 (a modification of ESA SNAP 8.0.3)
