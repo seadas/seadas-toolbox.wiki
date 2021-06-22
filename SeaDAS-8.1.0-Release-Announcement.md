@@ -30,7 +30,7 @@ Itemized Changes by Platform and Toolboxes
 * Added full support for Hawkeye
 * Added processing support for SGLI
 * Bug fix: NASA OBDAAC distributed MERIS (R4) files now supported
-SeaDAS Toolbox 1.1.0 release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-toolbox/1.1.0
+
 
 
 3. Sentinel-3 Toolbox S3TBX (Version 8.0.3):
@@ -55,16 +55,7 @@ The SeaDAS 8 platform (an extension of the ESA SNAP platform) serves as an appli
 SeaDAS Platform
 
 
-_Note: this is a significant modification over SeaDAS 7.5.3 regarding the core components and inner framework of the GUI. To get started see: SeaDAS 8.x Download, Installation, and Run Instructions_
-
-    Version 8.1.0 (Beta) – (extends from SNAP 8.0.3)
-    Graticules (Map Gridlines) Tool: major revision. (Implemented in SNAP 8.0.3)
-    Color Manipulation Tool: major revision. (Estimated to be implemented in SNAP 9.0.0)
-    Toolbar Arrangement: Arrangement of the toolbars slightly differs from SNAP.
-    A few tools only available in the menu system have been added to the toolbars. (Not implemented in SNAP)
-    SNAP 8.0.3 release notes: https://senbox.atlassian.net/browse/SNAP-1351?filter=-4&jql=project%20%3D%20SNAP%20AND%20fixVersion%20%3D%208.0.0
-    SeaDAS Platform 8.1.0: release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-platform/8.1.0
-
+_Note: SeaDAS 8 and onward is a significant modification over SeaDAS 7.5.3 regarding the core components and inner framework of the GUI. To get started see: SeaDAS 8.x Download, Installation, and Run Instructions_
 
 
 
