@@ -1,6 +1,6 @@
 The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0 which contains SeaDAS Toolbox (version 1.1.0) and Sentinel-3 Toolbox (extends from version 8.0.3). 
 
-Key Changes:
+Summary of Key Changes:
 * Added full support for Hawkeye
 * Added processing support for SGLI
 * Added visualization support for generic 3D bands
@@ -18,20 +18,31 @@ Known Issues:
 * Color Bar Layer help pages not yet fully written
 
 
+Itemized Changes by Platform and Toolboxes
 
+SeaDAS Platform:
+Version 8.1.0
+Since 8.0.0 the following has been added:
+* Color Bar Layer help pages not yet fully written
+* Bug fix: MERRA2 can now be visualized
 
 SeaDAS Toolbox:
-    Version: 1.1.0
-    List modifications
+Version: 1.1.0
+* Added full support for Hawkeye
+* Added processing support for SGLI
+* Bug fix: NASA OBDAAC distributed MERIS (R4) files now supported
 
-
-
-    SeaDAS Toolbox 1.0.0 release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-toolbox/1.0.0
+SeaDAS Toolbox 1.0.0 release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-toolbox/1.0.0
 
 
 Sentinel-3 Toolbox (S3TBX):
-    Version: 8.0.3 (extends from ESA:S3TBX 8.0.3)
-
+Version: 8.0.3 (extends from ESA's S3TBX 8.0.3)
+The following have been added to NASA's version of S3TBX which are not in ESA's S3TBX 8.0.3.  But these modifications are expected to be in ESA's S3TBX 9.0.0.
+* Added visualization support for Hawkeye
+* Added visualization support for generic 3D bands
+* Bug fix: NASA OBDAAC distributed OLCI extract files can now be visualized in GUI
+* Bug fix: NASA OBDAAC distributed MERIS (R4) files can now be visualized in GUI
+* Bug fix: PACE L1B files can now be visualized in GUI
 
 
 
