@@ -12,9 +12,11 @@ Key Changes:
 
 
 Known Issues:
+* gpt command line processing not yet supported
 * geolocate_hawkeye GUI sometimes will have 2 geofile textfield input entries
 * l2gen GUI will not support near infrared bands of rhot or rhos
 * Color Bar Layer help pages not yet fully written
+
 
 
 
