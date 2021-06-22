@@ -8,7 +8,8 @@ Key Changes:
 * Bug fix: NASA OBDAAC distributed MERIS (R4) files now supported
 * Bug fix: PACE L1B files can now be visualized
 * Bug fix: MERRA2 can now be visualized
-* Color Bar Layer
+* Color Bar can now be added the scene image as a raster layer (includes preferences page)
+
 
 Known Issues:
 * geolocate_hawkeye GUI sometimes will have 2 geofile textfield input entries
