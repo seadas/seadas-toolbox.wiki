@@ -2,9 +2,9 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 >These release notes depict the changes since the previous release SeaDAS 8.0.0
 
 ## Versioning
-* SeaDAS Platform 8.1.0 is based on ESA SNAP 8.0.3
+* SeaDAS Platform 8.1.0 is a modification of ESA SNAP 8.0.3
 * SeaDAS Toolbox 1.1.0
-* Sentinel-3 Toolbox 8.0.3 is based on ESA S3TBX 8.0.3
+* Sentinel-3 Toolbox 8.0.3 is a modification of ESA S3TBX 8.0.3
 
 ## Release Summary 
 * New: Added full support for Hawkeye
