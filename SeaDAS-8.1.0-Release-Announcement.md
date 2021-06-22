@@ -7,7 +7,6 @@ Key Changes:
 * Support for NASA OBDAAC distributed MERIS extract files
 
 SeaDAS Toolbox:
-
     Version: 1.1.0
     List modifications
 
