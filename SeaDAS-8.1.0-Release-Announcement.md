@@ -5,7 +5,7 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 * SeaDAS Toolbox 1.1.0
 * Sentinel-3 Toolbox 8.0.3 is based on ESA S3TBX 8.0.3
 
-## SeaDAS 8.1.0 Release Summary 
+## Release Summary 
 * New: Added full support for Hawkeye
 * New: Added processing support for SGLI
 * New: Added visualization support for generic 3D bands
@@ -15,7 +15,7 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 * Bug fix: PACE L1B files can now be visualized
 * Bug fix: MERRA2 can now be visualized
 
-## SeaDAS 8.1.0 Known Issues:
+## Known Issues:
 * gpt command line processing not yet supported
 * geolocate_hawkeye GUI sometimes will have 2 geofile textfield input entries
 * l2gen GUI will not support near infrared bands of some products (i.e. rhot, rhos, ...)
@@ -26,8 +26,8 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 
 
 ***
-
-
+# Release Details
+***
 
 ## SeaDAS Platform (Version 8.1.0):
 >Extends from ESA's SNAP 8.0.3.  Since SeaDAS 8.0.0, the following has been added which is additionally not in SNAP 8.0.3:
