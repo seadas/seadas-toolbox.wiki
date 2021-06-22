@@ -10,7 +10,7 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 * New: Added full support for Hawkeye
 * New: Added full processing support for SGLI
 * New: Added GUI visualization support for generic 3D bands
-* New: Color Bar Layer Tool: color bar can now be added to a scene view as a raster layer
+* New: Color Bar Layer Tool: color bar can be added to a scene view as a raster layer
 * Bug fix: NASA OB.DAAC distributed OLCI extract files now supported
 * Bug fix: NASA OB.DAAC distributed MERIS (R4) files now supported
 * Bug fix: PACE L1B files can now be visualized
