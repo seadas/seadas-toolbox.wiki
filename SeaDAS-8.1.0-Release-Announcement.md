@@ -26,6 +26,7 @@ Itemized Changes by Platform and Toolboxes
 * Bug fix: MERRA2 can now be visualized
 
 2. SeaDAS Toolbox (Version: 1.1.0):
+>Modifications since SeaDAS Toolbox version 1.1.0
 * Added full support for Hawkeye
 * Added processing support for SGLI
 * Bug fix: NASA OBDAAC distributed MERIS (R4) files now supported
