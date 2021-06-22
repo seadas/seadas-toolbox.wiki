@@ -18,9 +18,9 @@ Known Issues:
 * Color Bar Layer help pages not yet fully written
 
 
-Itemized Changes by Platform and Toolboxes
+# Itemized Changes by Platform and Toolboxes
 
-1. SeaDAS Platform (Version 8.1.0):
+## 1. SeaDAS Platform (Version 8.1.0):
 >Extends from ESA's SNAP 8.0.3.  Since SeaDAS 8.0.0, the following has been added which is additionally not in SNAP 8.0.3:
 * Color Bar Layer help pages not yet fully written
 * Bug fix: MERRA2 can now be visualized
