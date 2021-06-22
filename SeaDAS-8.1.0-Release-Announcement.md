@@ -5,6 +5,7 @@ Key Changes:
 * Support for PACE
 * Support for NASA OBDAAC distributed OLCI files
 * Support for NASA OBDAAC distributed MERIS extract files
+* Color Bar Layer
 
 SeaDAS Toolbox:
     Version: 1.1.0
