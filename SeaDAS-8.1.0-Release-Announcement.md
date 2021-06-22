@@ -31,8 +31,7 @@ Version: 1.1.0
 * Added full support for Hawkeye
 * Added processing support for SGLI
 * Bug fix: NASA OBDAAC distributed MERIS (R4) files now supported
-
-SeaDAS Toolbox 1.0.0 release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-toolbox/1.0.0
+SeaDAS Toolbox 1.1.0 release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-toolbox/1.1.0
 
 
 3. Sentinel-3 Toolbox (S3TBX):
