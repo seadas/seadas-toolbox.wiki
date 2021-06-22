@@ -1,6 +1,6 @@
 The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0. 
 
-## Versioning Overview
+## Versioning
 * SeaDAS Platform 8.1.0 is based on ESA SNAP 8.0.3
 * SeaDAS Toolbox 1.1.0
 * Sentinel-3 Toolbox 8.0.3 is based on ESA S3TBX 8.0.3
