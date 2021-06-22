@@ -3,8 +3,27 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0 w
 Key Changes:
 * Support for Hawkeye
 * Support for PACE
-* Support for OBDAAC distributed OLCI files
-* Support for OBDAAC distributed MERIS extract files
+* Support for NASA OBDAAC distributed OLCI files
+* Support for NASA OBDAAC distributed MERIS extract files
+
+SeaDAS Toolbox:
+
+    Version: 1.1.0
+    List modifications
+
+
+
+    SeaDAS Toolbox 1.0.0 release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-toolbox/1.0.0
+
+
+Sentinel-3 Toolbox (S3TBX):
+    Version: 8.0.3 (extends from ESA:S3TBX 8.0.3)
+
+
+
+
+
+
 
 
 
@@ -25,14 +44,7 @@ _Note: this is a significant modification over SeaDAS 7.5.3 regarding the core c
     SNAP 8.0.3 release notes: https://senbox.atlassian.net/browse/SNAP-1351?filter=-4&jql=project%20%3D%20SNAP%20AND%20fixVersion%20%3D%208.0.0
     SeaDAS Platform 8.1.0: release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-platform/8.1.0
 
-SeaDAS Toolbox:
 
-    Version: 1.1.0
-    List modifications
-
-
-
-    SeaDAS Toolbox 1.0.0 release notes: https://seadas.gsfc.nasa.gov/help/release-notes/seadas-toolbox/1.0.0
 
 
 SeaDAS Toolbox installation guide for SNAP users
