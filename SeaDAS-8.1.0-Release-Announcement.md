@@ -24,12 +24,7 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 
 
 
-
-***
-## Release Details (by Component)
-***
-
-## SeaDAS Platform (Version 8.1.0):
+## Details: SeaDAS Platform (Version 8.1.0):
 >Extends from ESA's SNAP 8.0.3.  Since SeaDAS 8.0.0, the following has been added which is additionally not in SNAP 8.0.3:
 * Color Bar Layer: color bar can now be added to a scene view as a raster layer (includes preferences page)
 * Bug fix: MERRA2 can now be visualized
