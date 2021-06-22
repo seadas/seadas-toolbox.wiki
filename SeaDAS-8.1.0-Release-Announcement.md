@@ -18,7 +18,7 @@ The SeaDAS development team is pleased to announce the release of SeaDAS 8.1.0.
 ## SeaDAS 8.1.0 Known Issues:
 * gpt command line processing not yet supported
 * geolocate_hawkeye GUI sometimes will have 2 geofile textfield input entries
-* l2gen GUI will not support near infrared bands of rhot or rhos
+* l2gen GUI will not support near infrared bands of some products (i.e. rhot, rhos, ...)
 * Color Bar Layer help pages not yet fully written
 * Virtual memory allocation custom settings not yet implemented.
 
