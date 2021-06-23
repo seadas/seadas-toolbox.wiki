@@ -35,10 +35,10 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.1.0 release.
 
 ## Details: SeaDAS Toolbox (Version: 1.1.0):
 >Modifications since SeaDAS Toolbox version 1.0.0
-* Added full support for Hawkeye
-* Added processing support for SGLI
+* New: Added full support for Hawkeye
+* New: Added processing support for SGLI
+* New: Added SeaDAS remote OCSSW processing support on Windows, Linux, and Mac
 * Bug fix: NASA OBDAAC distributed MERIS (R4) files now supported
-
 
 
 ## Details: Sentinel-3 Toolbox S3TBX (Version 8.0.3):
