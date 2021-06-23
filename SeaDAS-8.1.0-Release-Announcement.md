@@ -1,4 +1,4 @@
-The SeaDAS development team is pleased to announce the SeaDAS 8.1.0 release.
+The SeaDAS development team is pleased to announce the SeaDAS 8.1.0 release. To get started see: SeaDAS 8.x Download, Installation, and Run Instructions
 >These release notes depict the primary changes which have occurred since the previous SeaDAS 8.0.0 release.
 
 ## SeaDAS 8.1.0 Versioning
