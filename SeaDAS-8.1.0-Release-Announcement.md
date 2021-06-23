@@ -46,7 +46,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.1.0 release.
 * Bug fix: NASA OBDAAC distributed OLCI extract files can now be visualized in GUI
 * Bug fix: NASA OBDAAC distributed MERIS (R4) files can now be visualized in GUI
 * Bug fix: PACE L1B files can now be visualized in GUI
-
+> Release notes for ESA S3TBX 8.0.3, 8.0.2, 8.0.1, 8.0.0: https://senbox.atlassian.net/browse/SIIITBX-379?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20in%20(8.0.0%2C%208.0.1%2C%208.0.2%2C%208.0.3)
 
 ## SeaDAS Toolbox installation guide for SNAP users
 Please follow the guidelines in the following link to access and install the SeaDAS Toolbox. https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
