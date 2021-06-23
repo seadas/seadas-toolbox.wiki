@@ -9,6 +9,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.1.0 release.
 ## SeaDAS 8.1.0 Release Summary 
 * New: Added full support for Hawkeye
 * New: Added full processing support for SGLI
+* New: Added SeaDAS remote OCSSW processing support on Windows, Linux, and Mac
 * New: Added GUI visualization support for generic 3D bands
 * New: Color Bar Layer Tool: color bar can be added to a scene view as a raster layer, color bar has more user options, and a preference page has been added for the color bar layer.
 * Bug fix: NASA OB.DAAC distributed OLCI extract files now supported
