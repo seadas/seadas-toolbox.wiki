@@ -2,16 +2,16 @@ Instructions for the download, installation and run of SeaDAS 8.x.  These instru
 
 In this documentation the following generic notation is used:
 * `{version}` = the SeaDAS Platform version number.
-  *  For example: `8.0.0`.
+  *  For example: `8.1.0`.
 * `{SEADAS_HOME}` = the full directory path where SeaDAS is installed.
-  * For example: `/Users/pierssellers/Applications/seadas-8.0.0`.
+  * For example: `/Users/pierssellers/Applications/seadas-8.1.0`.
  
 ***
 ### For Windows Users
 
 #### To download SeaDAS:
 1. Download the latest Windows installer file `seadas_{version}_windows_installer.exe` from https://seadas.gsfc.nasa.gov/downloads.  
-    * For example: `seadas_8.0.0_windows_installer.exe`.
+    * For example: `seadas_8.1.0_windows_installer.exe`.
 
 
 #### To install SeaDAS:
@@ -31,7 +31,7 @@ In this documentation the following generic notation is used:
 
 #### To download SeaDAS:
 1. Download the latest Windows installer file `seadas_{version}_linux_installer.sh` from https://seadas.gsfc.nasa.gov/downloads.  
-    * For example: `seadas_8.0.0_linux_installer.sh`.
+    * For example: `seadas_8.1.0_linux_installer.sh`.
 
 
 #### To install SeaDAS:
@@ -39,7 +39,7 @@ In this documentation the following generic notation is used:
 1. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_{version}_linux_installer.sh 
-    * For example: `$ sh seadas_8.0.0_linux_installer.sh`
+    * For example: `$ sh seadas_8.1.0_linux_installer.sh`
 
 2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
 
@@ -74,7 +74,7 @@ In this documentation the following generic notation is used:
 
 #### To download SeaDAS:
 1. Download the latest Windows installer file `seadas_{version}_mac_installer.sh` from https://seadas.gsfc.nasa.gov/downloads.  
-    * For example: `seadas_8.0.0_mac_installer.sh`.
+    * For example: `seadas_8.1.0_mac_installer.sh`.
 
 
 #### To install SeaDAS:
@@ -82,7 +82,7 @@ In this documentation the following generic notation is used:
 1. The Mac installer is a shell script. It can be executed in a terminal window with the following command line statement:
 
         $ sh seadas_{version}_mac_installer.sh 
-    * For example: `$ sh seadas_8.0.0_mac_installer.sh`
+    * For example: `$ sh seadas_8.1.0_mac_installer.sh`
 
 2. Once the installer window launches, follow the instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
 
