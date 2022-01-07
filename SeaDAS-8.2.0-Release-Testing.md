@@ -2,3 +2,7 @@
 2. test gpt on mac and windows
 3. make installer for windows
 4. update windows client-server instruction
+
+
+
+VERSION.txt is 8.0.9 and needs to be 8.2.0
