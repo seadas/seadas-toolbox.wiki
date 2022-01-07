@@ -6,4 +6,4 @@
 
 
 ISSUE:
-VERSION.txt is 8.0.9 and needs to be 8.2.0
+VERSION.txt is 8.0.9 and needs to be 8.2.0   -- FIXED
