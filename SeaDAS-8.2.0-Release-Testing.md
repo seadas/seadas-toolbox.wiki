@@ -5,17 +5,17 @@
 
 
 
-ISSUE:
+ISSUE 1:
 VERSION.txt is 8.0.9 and needs to be 8.2.0   -- FIXED
 
-ISSUE: In application home/etc directory add snap.properties file and remove seadas.properties
+ISSUE 2: In application home/etc directory add snap.properties file and remove seadas.properties
 
 
-ISSUE: About SeaDAS GUI show SNAP image instead of SeaDAS image.
+ISSUE 3: About SeaDAS GUI show SNAP image instead of SeaDAS image.
 
 
 
-ISSUE:
+ISSUE 4:
 Change this line in snap.properties to:
 
 seadas.release.notes.url=https://seadas.gsfc.nasa.gov/release-notes
