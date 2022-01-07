@@ -14,7 +14,8 @@ ISSUE: In application home/etc directory add snap.properties file and remove sea
 ISSUE: About SeaDAS GUI show SNAP image instead of SeaDAS image.
 
 
+
 ISSUE:
 Change this line in snap.properties to:
- /n
+
 seadas.release.notes.url=https://seadas.gsfc.nasa.gov/release-notes
