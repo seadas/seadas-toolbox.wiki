@@ -7,3 +7,5 @@
 
 ISSUE:
 VERSION.txt is 8.0.9 and needs to be 8.2.0   -- FIXED
+
+In application home/ect directory add snap.properties file and remove seadas.properties
