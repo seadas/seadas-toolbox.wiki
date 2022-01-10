@@ -23,7 +23,7 @@ seadas.release.notes.url=https://seadas.gsfc.nasa.gov/release-notes
 
 ISSUE 5: Fix GUI sizing of mapgen and related GUIs by slightly boosting size.
 
-ISSUE 6: Update System Info GUI to reflect the use of snap.properties and not seadas.properties.  Add snap.conf file to list of files checked.  Here a list of the configuration parameters:
+ISSUE 6: Update System Info GUI to reflect the use of snap.properties and not seadas.properties.  Add snap.conf file to list of files checked.  Here an example list of the configuration parameters:
 
 Configuration: /Users/dknowles/seadas-dev/dev1/snap-desktop/snap-application/target/snap/etc/snap.properties
 VM Configuration: /Users/dknowles/seadas-dev/dev1/snap-desktop/snap-application/target/snap/etc/snap.conf
