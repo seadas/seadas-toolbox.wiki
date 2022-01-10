@@ -22,3 +22,5 @@ seadas.release.notes.url=https://seadas.gsfc.nasa.gov/release-notes
 
 
 ISSUE 5: Fix GUI sizing of mapgen and related GUIs by slightly boosting size.
+
+ISSUE 6: Update System Info GUI to reflect the use of snap.properties and not seadas.properties.  Make sure it include the gpt and other files added this release.
