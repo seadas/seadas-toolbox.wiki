@@ -21,7 +21,7 @@ Change this line in snap.properties to:
 seadas.release.notes.url=https://seadas.gsfc.nasa.gov/release-notes
 
 
-ISSUE 5 *FIXED*: Fix GUI sizing of mapgen and related GUIs by slightly boosting size.
+ISSUE 5 FIXED*: Fix GUI sizing of mapgen and related GUIs by slightly boosting size.
 
 ISSUE 6: Update System Info GUI to reflect the use of snap.properties and not seadas.properties.  Add snap.conf file to list of files checked.  Here an example list of the configuration parameters:
 
