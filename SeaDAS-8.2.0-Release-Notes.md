@@ -1,4 +1,4 @@
-The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To get started see: [SeaDAS 8.x Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.x-Download,-Installation-and-Run-Instructions)
+The SeaDAS development team is pleased to announce the SeaDAS Platform 8.2.0 (SeaDAS Toolbox 1.2.0) release.  To get started see: [SeaDAS 8.x Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.x-Download,-Installation-and-Run-Instructions)
 
 >These release notes depict the primary changes which have occurred since the previous SeaDAS 8.1.0 release.
 
