@@ -38,7 +38,7 @@ Statistics Tool does not contain the functionality of SeaDAS 7.5.3
 >Extends from ESA SNAP 8.0.9.  Since SeaDAS 8.1.0 (which extended from ESA SNAP 8.0.3), the following has been added which is not in ESA SNAP 8.0.9:
 * Color Bar Layer: color bar can now be added to a scene view as a raster layer (includes preferences page)
 * Bug fix: MERRA2 can now be visualized
->Release notes for ESA SNAP 8.0.3, SNAP 8.0.2: https://senbox.atlassian.net/browse/SNAP-1385?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.2%2C%208.0.3)
+>Release notes for ESA SNAP 8.0.4 - SNAP 8.0.9:  https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9)
 
 
 ## Details: SeaDAS Toolbox (Version: 1.2.0):
