@@ -22,10 +22,6 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 
-## SeaDAS Platform 8.2.0 Known Issues:
-* gpt command line entries require full file path
-* Statistics Tool does not contain the functionality of SeaDAS 7.5.3
-
 
 
 
@@ -40,11 +36,10 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Bug fix: multilevel_processor can now read list input files.
 * Modification: multilevel_processor GUI layout and functionality revised
 
-## SeaDAS Toolbox 1.2.0 Known Issues:
-* 
 
 
-## Details: Sentinel-3 Toolbox S3TBX (Version 8.0.4):
+
+## Sentinel-3 Toolbox S3TBX (Version 8.0.4):
 > Extends from ESA S3TBX Version 8.0.4.  The following have been added to NASA's version of S3TBX which are not in ESA S3TBX 8.0.4.  But these modifications are expected to be in ESA S3TBX 9.0.0.
 * New: LANDSAT OLI collection 2 data now supported
 
@@ -53,6 +48,14 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 ## SeaDAS Toolbox installation guide for SNAP users
 Please follow the guidelines in the following link to access and install the SeaDAS Toolbox. https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
 
+
+
+## SeaDAS Platform 8.2.0 Known Issues:
+* gpt command line entries require full file path
+* Statistics Tool does not contain the functionality of SeaDAS 7.5.3
+
+## SeaDAS Toolbox 1.2.0 Known Issues:
+* 
 
 
 
