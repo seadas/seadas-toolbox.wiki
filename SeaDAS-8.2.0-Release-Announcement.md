@@ -5,7 +5,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 ## SeaDAS 8.2.0 Versioning
 * SeaDAS Platform 8.2.0 (a modification of ESA SNAP 8.0.9)
 * SeaDAS Toolbox 1.2.0
-* Sentinel-3 Toolbox 8.0.9 (a modification of ESA S3TBX 8.0.9)
+* Sentinel-3 Toolbox 8.0.4 (a modification of ESA S3TBX 8.0.4)
 
 ## SeaDAS 8.2.0 Release Summary 
 * New: gpt (graph processing tool) now supported
@@ -17,17 +17,20 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Modification: LANDSAT OLI collection 2 now supported
 * bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
 * bug fix: l2gen GUI shortcut for visible now includes the correct wavelengths
-
 * Modification: System Information GUI modified and cleanup up
 * New: Color Bar Layer help page added
 * bug fix: Virtual memory allocation can now be set
 * Modification: collocation tool modification of variable names
+* Modification: multilevel_processor script major revision
+* Bug fix: multilevel_processor can now read list input files.
+* Modification: multilevel_processor GUI layout and functionality revised
 
 
 
 
 ## SeaDAS 8.2.0 Known Issues:
-
+gpt command line entries require full file path
+Statistics Tool does not contain the functionality of SeaDAS 7.5.3
 
 
 
@@ -40,19 +43,12 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 ## Details: SeaDAS Toolbox (Version: 1.2.0):
 >Modifications since SeaDAS Toolbox version 1.1.0
-* New: Added full support for Hawkeye
-* New: Added processing support for SGLI
-* New: Added SeaDAS remote OCSSW processing support on Windows, Linux, and Mac
-* Bug fix: NASA OBDAAC distributed MERIS (R4) files now supported
 
 
-## Details: Sentinel-3 Toolbox S3TBX (Version 8.0.9):
-> Extends from ESA S3TBX Version 8.0.9.  The following have been added to NASA's version of S3TBX which are not in ESA S3TBX 8.0.9.  But these modifications are expected to be in ESA S3TBX 9.0.0.
-* Added visualization support for Hawkeye
-* Added visualization support for generic 3D bands
-* Bug fix: NASA OBDAAC distributed OLCI extract files can now be visualized in GUI
-* Bug fix: NASA OBDAAC distributed MERIS (R4) files can now be visualized in GUI
-* Bug fix: PACE L1B files can now be visualized in GUI
+
+## Details: Sentinel-3 Toolbox S3TBX (Version 8.0.4):
+> Extends from ESA S3TBX Version 8.0.4.  The following have been added to NASA's version of S3TBX which are not in ESA S3TBX 8.0.4.  But these modifications are expected to be in ESA S3TBX 9.0.0.
+
 > Release notes for ESA S3TBX 8.0.3, S3TBX 8.0.2: https://senbox.atlassian.net/browse/SIIITBX-379?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20in%20(8.0.2%2C%208.0.3)
 
 ## SeaDAS Toolbox installation guide for SNAP users
