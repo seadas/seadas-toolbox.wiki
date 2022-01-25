@@ -29,7 +29,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 ## SeaDAS 8.2.0 Known Issues:
-gpt command line entries require full file path
+* gpt command line entries require full file path
 Statistics Tool does not contain the functionality of SeaDAS 7.5.3
 
 
