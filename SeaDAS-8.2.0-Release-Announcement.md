@@ -7,24 +7,18 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * SeaDAS Toolbox 1.2.0
 * Sentinel-3 Toolbox 8.0.4 (a modification of ESA S3TBX 8.0.4)
 
-## SeaDAS 8.2.0 Release Summary 
+
+## SeaDAS Platform (Version 8.2.0):
+>Extends from ESA SNAP 8.0.9.  Since SeaDAS 8.1.0 (which extended from ESA SNAP 8.0.3), the following has been added which is not in ESA SNAP 8.0.9:
 * New: gpt (graph processing tool) now supported
-* New: OCSSW tags are monitored for new releases
-* New: SeaDAS Toolbox preferences page added
 * Modification: Color Bar Layer has preferences modifications and minor functionality fixes
 * Modification: Configuration initialization file "snap.properties" now implemented
 * Modification: Color Manipulation Tool has preferences added to initialization file "snap.properties"
 * Modification: LANDSAT OLI collection 2 now supported
-* bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
-* bug fix: l2gen GUI shortcut for visible now includes the correct wavelengths
-* Modification: System Information GUI modified and cleanup up
 * New: Color Bar Layer help page added
 * bug fix: Virtual memory allocation can now be set
 * Modification: collocation tool modification of variable names
-* Modification: multilevel_processor script major revision
-* Bug fix: multilevel_processor can now read list input files.
-* Modification: multilevel_processor GUI layout and functionality revised
-
+>Release notes for ESA SNAP 8.0.4 - SNAP 8.0.9:  https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9)
 
 
 
@@ -34,16 +28,17 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 
-## Details: SeaDAS Platform (Version 8.2.0):
->Extends from ESA SNAP 8.0.9.  Since SeaDAS 8.1.0 (which extended from ESA SNAP 8.0.3), the following has been added which is not in ESA SNAP 8.0.9:
-* Color Bar Layer: color bar can now be added to a scene view as a raster layer (includes preferences page)
-* Bug fix: MERRA2 can now be visualized
->Release notes for ESA SNAP 8.0.4 - SNAP 8.0.9:  https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9)
-
 
 ## Details: SeaDAS Toolbox (Version: 1.2.0):
 >Modifications since SeaDAS Toolbox version 1.1.0
-
+* New: OCSSW tags are monitored for new releases
+* New: SeaDAS Toolbox preferences page added
+* bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
+* bug fix: l2gen GUI shortcut for visible now includes the correct wavelengths
+* Modification: System Information GUI modified and cleanup up
+* Modification: multilevel_processor script major revision
+* Bug fix: multilevel_processor can now read list input files.
+* Modification: multilevel_processor GUI layout and functionality revised
 
 
 ## Details: Sentinel-3 Toolbox S3TBX (Version 8.0.4):
@@ -54,6 +49,9 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 ## SeaDAS Toolbox installation guide for SNAP users
 Please follow the guidelines in the following link to access and install the SeaDAS Toolbox. https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
+
+
+
 
 
 ## General SeaDAS Overview:
