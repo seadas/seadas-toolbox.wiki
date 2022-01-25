@@ -2,7 +2,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 >These release notes depict the primary changes which have occurred since the previous SeaDAS 8.1.0 release.
 
-## SeaDAS Versioning
+## Versioning
 * SeaDAS Platform 8.2.0 (a modification of ESA SNAP 8.0.9)
 * SeaDAS Toolbox 1.2.0
 * Sentinel-3 Toolbox 8.0.4 (a modification of ESA S3TBX 8.0.4)
