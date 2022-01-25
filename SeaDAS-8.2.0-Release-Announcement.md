@@ -8,7 +8,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Sentinel-3 Toolbox 8.0.4 (a modification of ESA S3TBX 8.0.4)
 
 
-## SeaDAS Platform 8.2.0:
+## SeaDAS Platform 8.2.0
 >Extends from ESA SNAP 8.0.9.  Since SeaDAS 8.1.0 (which extended from ESA SNAP 8.0.3), the following has been added which is not in ESA SNAP 8.0.9:
 * New: gpt (graph processing tool) now supported
 * New: Color Bar Layer help page added
@@ -24,7 +24,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 
-## SeaDAS Toolbox 1.2.0:
+## SeaDAS Toolbox 1.2.0
 >Modifications since SeaDAS Toolbox version 1.1.0
 * New: OCSSW tags are monitored for new releases
 * New: SeaDAS Toolbox preferences page added
