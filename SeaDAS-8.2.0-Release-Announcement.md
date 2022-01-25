@@ -39,18 +39,18 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 
-## Sentinel-3 Toolbox S3TBX 8.0.4:
+## Sentinel-3 Toolbox S3TBX 8.0.4
 > Extends from ESA S3TBX Version 8.0.4.  The following have been added to NASA's version of S3TBX which are not in ESA S3TBX 8.0.4.  But these modifications are expected to be in ESA S3TBX 9.0.0.
 * Modification: LANDSAT OLI collection 2 now supported
 
 > Release notes for ESA S3TBX 8.0.4: https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.2
 
 
-## SeaDAS Platform 8.2.0 Known Issues:
+## SeaDAS Platform 8.2.0 Known Issues
 * gpt command line entries require full file path
 * Statistics Tool does not contain the functionality of SeaDAS 7.5.3
 
-## SeaDAS Toolbox 1.2.0 Known Issues:
+## SeaDAS Toolbox 1.2.0 Known Issues
 * 
 
 
@@ -61,7 +61,7 @@ Please follow the guidelines in the following link to access and install the Sea
 
 
 
-## General SeaDAS Overview:
+## General SeaDAS Overview
 
 The SeaDAS 8 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Sentinel-3 Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Sentinel-3 Toolbox.
 SeaDAS Platform
