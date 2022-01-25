@@ -39,7 +39,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 
-## Sentinel-3 Toolbox S3TBX (Version 8.0.4):
+## Sentinel-3 Toolbox S3TBX 8.0.4:
 > Extends from ESA S3TBX Version 8.0.4.  The following have been added to NASA's version of S3TBX which are not in ESA S3TBX 8.0.4.  But these modifications are expected to be in ESA S3TBX 9.0.0.
 * New: LANDSAT OLI collection 2 data now supported
 
