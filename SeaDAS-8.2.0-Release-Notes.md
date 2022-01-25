@@ -52,7 +52,8 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Statistics Tool does not contain the functionality of SeaDAS 7.5.3
 
 ## SeaDAS Toolbox 1.2.0 Known Issues
-* 
+* Coastline, Land and Water mask tool operator not available at gpt command line
+* Bathymetry tool operator not available in gpt
 
 
 ## SeaDAS Toolbox installation guide for SNAP users
