@@ -45,7 +45,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 > Extends from ESA S3TBX Version 8.0.4.  The following have been added to NASA's version of S3TBX which are not in ESA S3TBX 8.0.4.  But these modifications are expected to be in ESA S3TBX 9.0.0.
 * Modification: LANDSAT OLI collection 2 now supported
 
-> Release notes for ESA S3TBX 8.0.4: https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.2
+> View [release notes](https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.2) for ESA S3TBX 8.0.4
 
 
 ## SeaDAS Platform 8.2.0 Known Issues
