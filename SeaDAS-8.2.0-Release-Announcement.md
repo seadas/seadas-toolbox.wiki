@@ -8,22 +8,26 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Sentinel-3 Toolbox 8.0.9 (a modification of ESA S3TBX 8.0.9)
 
 ## SeaDAS 8.2.0 Release Summary 
-* New: Added full support for Hawkeye
-* New: Added full processing support for SGLI
-* New: Added SeaDAS remote OCSSW processing support on Windows, Linux, and Mac
-* New: Added GUI visualization support for generic 3D bands
-* New: Color Bar Layer Tool: color bar can be added to a scene view as a raster layer, color bar has more user options, and a preference page has been added for the color bar layer.
-* Bug fix: NASA OB.DAAC distributed OLCI extract files now supported
-* Bug fix: NASA OB.DAAC distributed MERIS (R4) files now supported
-* Bug fix: PACE L1B files can now be visualized
-* Bug fix: MERRA2 can now be visualized
+* New: gpt (graph processing tool) now supported
+* New: OCSSW tags are monitored for new releases
+* New: SeaDAS Toolbox preferences page added
+* Modification: Color Bar Layer has preferences modifications and minor functionality fixes
+* Modification: Configuration initialization file "snap.properties" now implemented
+* Modification: Color Manipulation Tool has preferences added to initialization file "snap.properties"
+* Modification: LANDSAT OLI collection 2 now supported
+* bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
+* bug fix: l2gen GUI shortcut for visible now includes the correct wavelengths
+
+* Modification: System Information GUI modified and cleanup up
+* New: Color Bar Layer help page added
+* bug fix: Virtual memory allocation can now be set
+* Modification: collocation tool modification of variable names
+
+
+
 
 ## SeaDAS 8.2.0 Known Issues:
-* gpt command line processing not yet supported
-* geolocate_hawkeye GUI sometimes has 2 geofile textfield input entries
-* l2gen GUI does not support near infrared bands of some products (i.e. rhot, rhos, ...)
-* Color Bar Layer help pages not yet written (current help page is not for color bar)
-* Virtual memory allocation custom settings not yet implemented.
+
 
 
 
