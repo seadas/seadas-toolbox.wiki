@@ -16,7 +16,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Modification: Configuration initialization file "snap.properties" now implemented
 * Modification: Color Manipulation Tool has preferences added to initialization file "snap.properties"
 * Modification: collocation tool modification of variable names
-* bug fix: Virtual memory allocation can now be set
+* Bug fix: Virtual memory allocation can now be set
 >Release notes for ESA SNAP 8.0.4 - SNAP 8.0.9:  https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9)
 
 
