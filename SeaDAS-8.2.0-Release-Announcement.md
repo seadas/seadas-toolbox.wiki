@@ -28,11 +28,11 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 >Modifications since SeaDAS Toolbox version 1.1.0
 * New: OCSSW tags are monitored for new releases
 * New: SeaDAS Toolbox preferences page added
-* Modification: System Information GUI modified and cleanup up
+* New: l2gen GUI shortcuts can be enabled/disabled in preferences
+* Modification: System Information GUI modified and cleaned up
 * Modification: multilevel_processor script major revision
 * Modification: multilevel_processor GUI layout and functionality revised
 * Bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
-* Bug fix: l2gen GUI shortcut for visible now includes the correct wavelengths
 * Bug fix: multilevel_processor can now read list input files.
 
 
