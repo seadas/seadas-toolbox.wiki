@@ -57,8 +57,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 ## SeaDAS Toolbox installation guide for SNAP users
-Please follow the guidelines in the following link to access and install the SeaDAS Toolbox. https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
-
+Please follow these [guidelines](https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/) to access and install the SeaDAS Toolbox
 
 
 
