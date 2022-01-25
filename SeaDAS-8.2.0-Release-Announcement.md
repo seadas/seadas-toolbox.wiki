@@ -45,10 +45,6 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 > Release notes for ESA S3TBX 8.0.4: https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.2
 
-## SeaDAS Toolbox installation guide for SNAP users
-Please follow the guidelines in the following link to access and install the SeaDAS Toolbox. https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
-
-
 
 ## SeaDAS Platform 8.2.0 Known Issues:
 * gpt command line entries require full file path
@@ -56,6 +52,11 @@ Please follow the guidelines in the following link to access and install the Sea
 
 ## SeaDAS Toolbox 1.2.0 Known Issues:
 * 
+
+
+## SeaDAS Toolbox installation guide for SNAP users
+Please follow the guidelines in the following link to access and install the SeaDAS Toolbox. https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
+
 
 
 
