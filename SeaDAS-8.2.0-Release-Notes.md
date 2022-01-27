@@ -30,7 +30,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * New: SeaDAS Toolbox preferences page added
 * Modification: System Information GUI modified and cleaned up
 
-### OCSSW
+#### OCSSW
 * New: OCSSW tags are monitored for new releases
 * New: l2gen GUI shortcuts can be enabled/disabled in preferences
 * New: mapgen processer (replaces l1mapgen and l2mapgen)
