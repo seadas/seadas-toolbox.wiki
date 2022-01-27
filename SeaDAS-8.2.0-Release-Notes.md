@@ -37,7 +37,10 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Removal: processors l1mapgen, l2mapgen and smigen removed from multilevel_processor
 * Bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
 * Bug fix: multilevel_processor can now read list input files.
-
+* Bug fix: reads meris L2 files with bad nav lines
+* Bug fix: reads PACE data correctly (Not flipping east west)
+* Bug fix: reads a special type of Hawkeye L1A file
+* Bug fix: reads HICO L1B files
 
 
 
