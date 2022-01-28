@@ -27,21 +27,23 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 ## SeaDAS Toolbox 1.2.0
+#### General
 * New: SeaDAS Toolbox preferences page added
 * Modification: System Information GUI modified and cleaned up
 
-#### SeaDAS-OCSSW
+#### SeaDAS-OCSSW GUI
 * New: OCSSW tags are monitored for new releases
 * New: l2gen GUI shortcuts can be enabled/disabled in preferences
 * New: mapgen processer (replaces l1mapgen and l2mapgen)
-* Modification: multilevel_processor script major revision
 * Modification: multilevel_processor GUI layout and functionality revised
 * Removal: processors l1mapgen, l2mapgen and smigen removed from multilevel_processor
 * Bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
+
+
+#### SeaDAS-OCSSW Command Line
+* New: mapgen processer (replaces l1mapgen and l2mapgen)
+* Modification: multilevel_processor script major revision
 * Bug fix: multilevel_processor can now read list input files.
-
-
-
 
 
 ## Sentinel-3 Toolbox S3TBX 8.0.4
