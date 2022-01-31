@@ -7,7 +7,7 @@
 * Sentinel-3 Toolbox 8.0.4 - a modification of ESA S3TBX 8.0.4 [(view ESA S3TBX release notes)](https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.2)
 
 
-
+>These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.1.0).
 
 
 
