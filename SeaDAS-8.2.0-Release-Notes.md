@@ -40,7 +40,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 ## SeaDAS Platform 8.2.0
->Extends from ESA SNAP 8.0.9: [view release notes](https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9)) 
+>Extends from ESA SNAP 8.0.9: [(view release notes)](https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9)) 
 
 * New: gpt (graph processing tool) now supported
 * New: Color Bar Layer help page added
