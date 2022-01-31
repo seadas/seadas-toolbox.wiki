@@ -49,7 +49,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Modification: Color Manipulation Tool has preferences added to initialization file "snap.properties"
 * Modification: collocation tool modification of variable names
 * Bug fix: Virtual memory allocation can now be set
->View [release notes](https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9)) for ESA SNAP 8.0.4 - SNAP 8.0.9
+
 
 #### Known Issues
 * gpt (graph processing tool) command line entries require full file path
