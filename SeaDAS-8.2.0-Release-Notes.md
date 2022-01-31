@@ -44,7 +44,10 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Modification: multilevel_processor GUI layout and functionality revised
 * Bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
 
-
+#### Known Issues
+* Coastline, Land and Water mask tool operator not available at gpt command line
+* Bathymetry tool operator not available in gpt
+* Extractor GUI doesn't allow user to specify a custom ofile name
 
 
 
