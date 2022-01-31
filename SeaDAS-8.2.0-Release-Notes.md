@@ -58,7 +58,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 
 ## Sentinel-3 Toolbox S3TBX 8.0.4
-> Extends from ESA S3TBX Version 8.0.4. [view S3TBX 8.0.4 release notes](https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.2) 
+> Extends from ESA S3TBX Version 8.0.4: [(view S3TBX 8.0.4 release notes)](https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.2) 
 * Modification: LANDSAT OLI collection 2 now supported
 * Bug fix: reads meris L2 files with bad nav lines
 * Bug fix: reads PACE data correctly (Not flipping east west)
