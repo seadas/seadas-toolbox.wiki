@@ -72,7 +72,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * Bug fix: reads HICO L1B files
 
 #### Known Issues
-None reported
+* ---
 
 
 ## SeaDAS Toolbox installation guide for SNAP users
