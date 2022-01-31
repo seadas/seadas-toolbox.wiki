@@ -75,7 +75,7 @@
 ## Getting Started with SeaDAS
 To get started see: [SeaDAS 8.x Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.x-Download,-Installation-and-Run-Instructions)
 
-## SeaDAS Toolbox installation guide for SNAP users
+## SNAP Users: Installing SeaDAS Toolbox
 Please follow these [guidelines](https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/) to access and install the SeaDAS Toolbox
 
 
