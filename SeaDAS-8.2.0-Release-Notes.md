@@ -50,7 +50,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 * New: Color Bar Layer help page added
 * Modification: Color Bar Layer has preferences modifications and minor functionality fixes
 * Modification: Color Manipulation Tool has preferences added to initialization file "snap.properties"
-* Modification: collocation tool modification of variable names
+* Modification: Collocation tool modification of variable names
 
 
 
