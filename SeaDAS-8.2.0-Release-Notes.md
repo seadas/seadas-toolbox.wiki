@@ -66,6 +66,7 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 ## SeaDAS Toolbox 1.2.0 Known Issues
 * Coastline, Land and Water mask tool operator not available at gpt command line
 * Bathymetry tool operator not available in gpt
+* Extractor GUI doesn't allow user to specify a custom ofile name
 
 
 ## SeaDAS Toolbox installation guide for SNAP users
