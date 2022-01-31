@@ -42,13 +42,17 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 ## SeaDAS Platform 8.2.0
 >Modification of ESA SNAP 8.0.9: [(view SNAP 8.0.9 release notes)](https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9)) 
 
+#### General
 * New: gpt (graph processing tool) now supported
+* Modification: Configuration initialization file "snap.properties" now implemented
+* Bug fix: Virtual memory allocation can now be set
+
+#### Tools
 * New: Color Bar Layer help page added
 * Modification: Color Bar Layer has preferences modifications and minor functionality fixes
-* Modification: Configuration initialization file "snap.properties" now implemented
 * Modification: Color Manipulation Tool has preferences added to initialization file "snap.properties"
 * Modification: collocation tool modification of variable names
-* Bug fix: Virtual memory allocation can now be set
+
 
 
 #### Known Issues
@@ -59,12 +63,15 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 
 ## Sentinel-3 Toolbox S3TBX 8.0.4
 > Extends from ESA S3TBX Version 8.0.4: [(view S3TBX 8.0.4 release notes)](https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.2) 
+
+#### File Readers
 * Modification: LANDSAT OLI collection 2 now supported
 * Bug fix: reads meris L2 files with bad nav lines
 * Bug fix: reads PACE data correctly (Not flipping east west)
 * Bug fix: reads a special type of Hawkeye L1A file
 * Bug fix: reads HICO L1B files
 
+#### Known Issues
 
 
 
