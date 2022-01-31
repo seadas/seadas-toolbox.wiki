@@ -1,5 +1,3 @@
-The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To get started see: [SeaDAS 8.x Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.x-Download,-Installation-and-Run-Instructions)
-
 >These release notes depict the primary changes which have occurred since the previous SeaDAS 8.1.0 release.
 
 ## Versioning
@@ -72,6 +70,9 @@ The SeaDAS development team is pleased to announce the SeaDAS 8.2.0 release.  To
 #### Known Issues
 * none 
 
+
+## Getting Started with SeaDAS
+To get started see: [SeaDAS 8.x Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.x-Download,-Installation-and-Run-Instructions)
 
 ## SeaDAS Toolbox installation guide for SNAP users
 Please follow these [guidelines](https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/) to access and install the SeaDAS Toolbox
