@@ -40,8 +40,20 @@ Java is not installed on your Ubuntu 20.04 system, according to the following ou
 
 `sudo apt install openjdk-8-jre-headless   # version 8u312-b07-0ubuntu1~20.04`
 
- 
+We may install openjdk-16-jre-headless from the list by running the following command: 
 
-`$ sudo apt-get install openjdk-8-jdk`
- 
+`$ sudo apt install openjdk-16-jre-headless`
+
+Let's check the Java version when the installation is finished:
+`java -version'
+
+It should display the following output:
+
+`openjdk version "16.0.1" 2021-04-20`
+
+`OpenJDK Runtime Environment (build 16.0.1+9-Ubuntu-120.04)`
+
+`OpenJDK 64-Bit Server VM (build 16.0.1+9-Ubuntu-120.04, mixed mode, sharing)`
+
+
 The OCSSW server has been tested with OpenJDK Java versions 8, 10, and 16, and it should work with future releases as well.  
