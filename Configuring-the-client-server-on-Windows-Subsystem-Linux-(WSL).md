@@ -56,4 +56,25 @@ It should display the following output:
 `OpenJDK 64-Bit Server VM (build 16.0.1+9-Ubuntu-120.04, mixed mode, sharing)`
 
 
-The OCSSW server has been tested with OpenJDK Java versions 8, 10, and 16, and it should work with future releases as well.  
+The OCSSW server has been tested with OpenJDK Java versions 8, 10, and 16, and it should work with future releases as well. 
+
+## Set up Python
+
+Python 3.8.2 is preinstalled in Ubuntu 20.04 LTS, which meets the python requirement for operating ocssw server.
+
+
+There isn't a 'default' python interpreter because it depends on which file /usr/bin/python points to. To change this to python, use the `ln` command to update the link; in our case, we want it to point to python 3.8.2.
+
+sudo ln -sfn /usr/bin/python3 /usr/bin/python
+
+You can also make it your alias in your.bashrc file; to do so, enter /.bashrc in your preferred editor and add the following line.
+
+alias python="python3" 
+
+## Install `git`
+
+To install git, use the following command:
+
+`$ sudo apt install git`
+
+
