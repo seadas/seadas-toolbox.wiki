@@ -18,9 +18,6 @@ Run the following commands to install Java:
 
 `$ sudo apt update `
 
-`$ sudo apt-get install openjdk-##-jdk`
-
-
- `Please replace ## with the Java version number, for example, 8 ` 
-  `The OCSSW server has been tested with OpenJDK Java versions 8, 10, and 16, and it `
-   `should work with future releases as well. ` 
+`$ sudo apt-get install openjdk-8-jdk`
+ 
+The OCSSW server has been tested with OpenJDK Java versions 8, 10, and 16, and it should work with future releases as well.  
