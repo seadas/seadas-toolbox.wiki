@@ -4,3 +4,18 @@
 3. Once in a PowerShell window, run the following command to install WSL:
      
         `wsl --install -d Ubuntu-16.04`
+
+       During installation, the system will prompt you for a username and password. Please keep them in mind as you will need them later to 
+       configure your system as a super user.
+
+4. The WSL is now in your system. When you type "WSL" into the search bar, it will appear in the Administration Window. When you execute the "WSL" app, it will open a "WSL" window.
+5. Your home directory is located at **`/mnt/c/Users/$YOUR_USER_NAME`**
+
+## Set up Java
+Run the following commands to install Java:
+
+`$ sudo add-apt-repository ppa:webupd8team/java`
+
+$ sudo apt update 
+$ sudo apt install oracle-java##-installer
+$ sudo apt install oracle-java##-set-default
