@@ -12,11 +12,35 @@
 5. Your home directory is located at **`/mnt/c/Users/$YOUR_USER_NAME`**
 
 ## Set up Java
-Run the following commands to install Java:
 
-`$ sudo add-apt-repository ppa:webupd8team/java`
+Using the default version that comes with the Ubuntu operating system is the simplest approach to install Java on Ubuntu 20.04.
+
+To begin, use the following command to update the software repository:
 
 `$ sudo apt update `
+
+Following that, you should check to see if Java is installed or not. Execute the following command:
+
+`$ java -version`
+
+Java is not installed on your Ubuntu 20.04 system, according to the following output:
+
+`Command 'java' not found, but can be installed with:`
+
+
+`sudo apt install openjdk-11-jre-headless  # version 11.0.13+8-0ubuntu1~20.04, or`
+
+`sudo apt install default-jre              # version 2:1.11-72`
+
+`sudo apt install openjdk-13-jre-headless  # version 13.0.7+5-0ubuntu1~20.04`
+
+`sudo apt install openjdk-16-jre-headless  # version 16.0.1+9-1~20.04`
+
+`sudo apt install openjdk-17-jre-headless  # version 17.0.1+12-1~20.04`
+
+`sudo apt install openjdk-8-jre-headless   # version 8u312-b07-0ubuntu1~20.04`
+
+ 
 
 `$ sudo apt-get install openjdk-8-jdk`
  
