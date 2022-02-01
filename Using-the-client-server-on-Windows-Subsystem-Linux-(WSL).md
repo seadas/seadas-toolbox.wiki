@@ -5,8 +5,8 @@
      
         `wsl --install -d Ubuntu-16.04`
 
-       During installation, the system will prompt you for a username and password. Please keep them in mind as you will need them later to 
-       configure your system as a super user.
+       During installation, the system will prompt you for a username and password. 
+       Please keep them in mind as you will need them later to configure your system as a super user.
 
 4. The WSL is now in your system. When you type "WSL" into the search bar, it will appear in the Administration Window. When you execute the "WSL" app, it will open a "WSL" window.
 5. Your home directory is located at **`/mnt/c/Users/$YOUR_USER_NAME`**
