@@ -17,7 +17,7 @@ or
 Currently,the following steps are used to create and windows installer for SeaDAS
 1. Create an installer jar file using IZPack on linux for windows.
 2. Create a launch4j installer that uses embedded jre.
-2. Install it on windows
+2. Install it on windows. Change script name from seadas64 to seadas.
 3. Use Inno Setup to create a windows installer from the SeaDAS application
 
 Inno Setup script will be saved in the github in the documentation.
