@@ -9,7 +9,7 @@
        Please keep them in mind as you will need them later to configure your system as a super user.
 
 4. The WSL is now in your system. When you type "WSL" into the search bar, it will appear in the Administration Window. When you execute the "WSL" app, it will open a "WSL" window.
-5. Your home directory is located at **`/mnt/c/Users/$YOUR_USER_NAME`**
+5. _**`/home/$YOUR_USER_NAME_IN_WSL`**_ is your WSL home directory. In WSL, navigate to _**`/mnt/c/Users/$YOUR_WINDOWS_USER_NAME`**_ to access your Windows home directory.
 
 ## Set up Java
 
