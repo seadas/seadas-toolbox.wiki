@@ -32,6 +32,7 @@
 * Bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
 
 #### Known Issues
+* Some OCSSW GUI fields for file/directory are not enabled.
 * Coastline, Land and Water mask tool operator not available at gpt command line
 * Bathymetry tool operator not available in gpt
 * Extractor GUI doesn't allow user to specify a custom ofile name
