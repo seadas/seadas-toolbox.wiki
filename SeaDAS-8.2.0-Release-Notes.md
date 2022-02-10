@@ -4,7 +4,7 @@
 * Release Date: Feb 4, 2022
 * SeaDAS Toolbox 1.2.0
 * SeaDAS Platform 8.2.0 - a modification of ESA SNAP 8.0.9 [(view ESA SNAP release notes)](https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9))
-* Sentinel-3 Toolbox 8.0.4 - a modification of ESA S3TBX 8.0.4 [(view ESA S3TBX release notes)](https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.2)
+* Sentinel-3 Toolbox 8.0.5 - a modification of ESA S3TBX 8.0.5 [(view ESA S3TBX release notes)](https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.5)
 
 
 
@@ -32,10 +32,8 @@
 * Bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
 
 #### Known Issues
-* Some OCSSW GUI fields for file/directory are not enabled.
 * Coastline, Land and Water mask tool operator not available at gpt command line
 * Bathymetry tool operator not available in gpt
-* Extractor GUI doesn't allow user to specify a custom ofile name
 
 
 
@@ -48,9 +46,11 @@
 
 #### Tools
 * New: Color Bar Layer help page added
+* New: adding color palettes from SeaDAS 7.5.3
 * Modification: Color Bar Layer has preferences modifications and minor functionality fixes
 * Modification: Color Manipulation Tool has preferences added to initialization file "snap.properties"
 * Modification: Collocation tool modification of variable names
+
 
 
 
@@ -60,7 +60,7 @@
 
 
 
-## Sentinel-3 Toolbox S3TBX 8.0.4
+## Sentinel-3 Toolbox S3TBX 8.0.5
 
 #### File Readers
 * Modification: LANDSAT OLI collection 2 now supported
