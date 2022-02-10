@@ -46,7 +46,7 @@
 
 #### Tools
 * New: Color Bar Layer help page added
-* New: adding color palettes from SeaDAS 7.5.3
+* New: added color palettes from SeaDAS 7.5.3
 * Modification: Color Bar Layer has preferences modifications and minor functionality fixes
 * Modification: Color Manipulation Tool has preferences added to initialization file "snap.properties"
 * Modification: Collocation tool modification of variable names
