@@ -63,7 +63,7 @@
 ## Sentinel-3 Toolbox S3TBX 8.0.5
 
 #### File Readers
-* Modification: LANDSAT collection 2 now supported
+* Modification: LANDSAT collection 2 data now supported
 * Bug fix: reads meris L2 files with bad nav lines
 * Bug fix: reads PACE data correctly (Not flipping east west)
 * Bug fix: reads a special type of Hawkeye L1A file
