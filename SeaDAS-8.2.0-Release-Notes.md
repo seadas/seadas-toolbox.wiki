@@ -4,7 +4,7 @@
 * Release Date: Feb 14, 2022
 * SeaDAS Toolbox 1.2.0
 * SeaDAS Platform 8.2.0 - a modification of ESA SNAP 8.0.9 [(view ESA SNAP release notes)](https://senbox.atlassian.net/browse/SNAP-1489?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(8.0.4%2C%208.0.5%2C%208.0.6%2C%208.0.7%2C%208.0.8%2C%208.0.9))
-* Sentinel-3 Toolbox 8.0.5 - a modification of ESA S3TBX 8.0.5 [(view ESA S3TBX release notes)](https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.5)
+* Sentinel-3 Toolbox 8.0.6 - a modification of ESA S3TBX 8.0.6 [(view ESA S3TBX release notes)](https://senbox.atlassian.net/browse/SIIITBX-377?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20%3D%208.0.6)
 
 
 
@@ -52,18 +52,17 @@
 * Modification: Collocation tool modification of variable names
 
 
-
-
 #### Known Issues
 * gpt (graph processing tool) command line entries require full file path
 * Statistics Tool does not contain the functionality of SeaDAS 7.5.3
 
 
 
-## Sentinel-3 Toolbox S3TBX 8.0.5
+## Sentinel-3 Toolbox S3TBX 8.0.6
 
 #### File Readers
-* Modification: LANDSAT collection 2 data now supported
+* New: LANDSAT 9 files can be displayed
+* New: LANDSAT collection 2 data now supported 
 * Bug fix: reads meris L2 files with bad nav lines
 * Bug fix: reads PACE data correctly (Not flipping east west)
 * Bug fix: reads a special type of Hawkeye L1A file
