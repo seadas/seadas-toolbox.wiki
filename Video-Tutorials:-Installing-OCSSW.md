@@ -8,7 +8,7 @@
 
 
 
-# Example 1:  
+# Example 1: Install processors only - no specific missions  
 ### GUI command
 <img width="604" alt="Screen Shot 2022-03-02 at 10 42 44 AM" src="https://user-images.githubusercontent.com/825620/156395806-c65a0358-bc25-419d-b8b9-43b34280866d.png">
 
@@ -18,16 +18,21 @@
 
 
 
-# Example 2:  
+# Example 2 - Install processors and specific missions  
 ### GUI command
 <img width="603" alt="Screen Shot 2022-03-02 at 10 47 27 AM" src="https://user-images.githubusercontent.com/825620/156396803-42cfafbb-7264-4a35-be98-b49daa5613bb.png">
 
 ### Command Line
 ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --hawkeye --modisa --seawifs --viirsn --viirsj1
 
+#### The following is the same as above but with multiple command line runs
+./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --modisa
+./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --hawkeye --seawifs
+./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas  --viirsn --viirsj1 
 
 
-# Example 2:  
+
+# Example 3 (:  
 ### GUI command
 <img width="604" alt="Screen Shot 2022-03-02 at 10 19 11 AM" src="https://user-images.githubusercontent.com/825620/156390971-553d2935-187e-42bd-9951-9dacc24f81fe.png">
 
