@@ -36,14 +36,6 @@ Note if "install_ocssw" not in environment path then give relative or full path:
 
 
 # --seadas (bundle group)
-Installs the following bundles
-* --bin    (bin_macosx_intel, lib_macosx_intel)          
-* --opt    (opt_macosx_intel)
-* --root
-* --common
-* --ocrvc
-* --luts    (common)
-
 This command:
 
         install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas
