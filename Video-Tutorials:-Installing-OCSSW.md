@@ -17,9 +17,54 @@
 
         install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas
 
+
+        Installing (1 of 6) - bin_macosx_intel
+        Installing (2 of 6) - lib_macosx_intel
+        Installing (3 of 6) - opt_macosx_intel
+        Installing (4 of 6) - root
+        Installing (5 of 6) - common
+        Installing (6 of 6) - ocrvc
+        Installing lut - common
+        Done
+
+
+
 Note if "install_ocssw" not in environment path then give relative or full path:
 
         ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas
+
+
+
+# --seadas (bundle group)
+Installs the following bundles
+* --bin    (bin_macosx_intel, lib_macosx_intel)          
+* --opt    (opt_macosx_intel)
+* --root
+* --common
+* --ocrvc
+* --luts    (common)
+
+This command:
+
+        install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas
+
+
+is the same as running the following commands
+
+        install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --bin
+        install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --opt
+        install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --root
+        install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --common
+        install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --ocrvc
+        install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --luts
+
+or is the same as running this single command:
+
+        install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --bin --opt --root --common --ocrvc --luts
+
+
+
+
 
 
 
@@ -69,21 +114,6 @@ size is number of characters in the file.
 
 
 
-./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas
 
-Installing (1 of 6) - bin_macosx_intel
-Installing (2 of 6) - lib_macosx_intel
-Installing (3 of 6) - opt_macosx_intel
-Installing (4 of 6) - root
-Installing (5 of 6) - common
-Installing (6 of 6) - ocrvc
-Installing lut - common
 
---seadas (bundle group):
---bin    (bin_macosx_intel, lib_macosx_intel)          
---opt    (opt_macosx_intel)
---root
---common
---ocrvc
---luts    (common)
 
