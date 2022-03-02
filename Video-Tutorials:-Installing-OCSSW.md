@@ -50,7 +50,7 @@ is the same as running the following commands
         install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --ocrvc
         install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --luts
 
-or is the same as running this single command:
+and is the same as running this single command:
 
         install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --bin --opt --root --common --ocrvc --luts
 
