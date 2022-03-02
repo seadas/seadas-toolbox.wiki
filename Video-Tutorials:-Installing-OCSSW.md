@@ -4,7 +4,21 @@ Installers
 
 What is ocrvc acronym?
 What does "Clean Install" do?   Deletes files and redownloads?
+Do modis have to be installed for other missions to work?
 
+
+# Example 1:  
+### GUI command
+<img width="604" alt="Screen Shot 2022-03-02 at 10 19 11 AM" src="https://user-images.githubusercontent.com/825620/156390971-553d2935-187e-42bd-9951-9dacc24f81fe.png">
+
+
+### Command Line
+rm -rf $OCSSWROOT/*
+
+./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --modisa --src --viirsdem
+
+
+# Notes
 
 
 manifest.json
@@ -42,13 +56,3 @@ Installing lut - common
 --ocrvc
 --luts    (common)
 
-
-# Example 1:  
-### GUI command
-<img width="604" alt="Screen Shot 2022-03-02 at 10 19 11 AM" src="https://user-images.githubusercontent.com/825620/156390971-553d2935-187e-42bd-9951-9dacc24f81fe.png">
-
-
-### Command Line
-rm -rf $OCSSWROOT/*
-
-./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --modisa --src --viirsdem
