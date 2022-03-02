@@ -1,7 +1,6 @@
 
 
-Installers
-
+# Questions:
 * What is ocrvc acronym?
 * What does "Clean Install" do?   Deletes files and redownloads?
 * Do modis have to be installed for other missions to work?
