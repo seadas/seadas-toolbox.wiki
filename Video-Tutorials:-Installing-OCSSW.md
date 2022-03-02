@@ -1,8 +1,8 @@
 
 
 # Questions:
-* What is ocrvc acronym?
-* What does "Clean Install" do?   Deletes files and redownloads?
+* What is ocrvc acronym?  
+* What does "Clean Install" do?   Deletes files and redownloads?  
 * Do modis have to be installed for other missions to work?
 
 
@@ -14,7 +14,13 @@
 
 
 ### Command Line
-./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas
+
+        install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas
+
+Note if "install_ocssw" not in environment path then give relative or full path:
+
+        ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas
+
 
 
 
@@ -23,14 +29,12 @@
 <img width="603" alt="Screen Shot 2022-03-02 at 10 47 27 AM" src="https://user-images.githubusercontent.com/825620/156396803-42cfafbb-7264-4a35-be98-b49daa5613bb.png">
 
 ### Command Line
-./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --hawkeye --modisa --seawifs --viirsn --viirsj1
+        ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --hawkeye --modisa --seawifs --viirsn --viirsj1
 
 #### The following is the same as above but with multiple command line runs
-./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --modisa
-
-./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --hawkeye --seawifs
-
-./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas  --viirsn --viirsj1 
+        ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --modisa
+        ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --hawkeye --seawifs
+        ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas  --viirsn --viirsj1 
 
 
 
@@ -42,7 +46,7 @@
 ### Command Line
 rm -rf $OCSSWROOT/*
 
-./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --modisa --src --viirsdem
+        ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --modisa --src --viirsdem
 
 
 # Notes
