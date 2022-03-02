@@ -27,12 +27,14 @@
 
 #### The following is the same as above but with multiple command line runs
 ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --modisa
+
 ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas --hawkeye --seawifs
+
 ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas  --viirsn --viirsj1 
 
 
 
-# Example 3 (:  
+# Example 3:  
 ### GUI command
 <img width="604" alt="Screen Shot 2022-03-02 at 10 19 11 AM" src="https://user-images.githubusercontent.com/825620/156390971-553d2935-187e-42bd-9951-9dacc24f81fe.png">
 
