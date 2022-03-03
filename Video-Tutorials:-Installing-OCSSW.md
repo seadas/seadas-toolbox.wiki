@@ -4,6 +4,13 @@
 * What is ocrvc acronym?  
 * What does "Clean Install" do?   Deletes files and redownloads?  
 * Does modis have to be installed for other missions to work?
+* install_ocssw --tag V2022.0 --installed_tag. (requires --tag) ?  
+* install_ocssw --tag T2022.3 --status (does it do something undesired if installed tag=V2022.0)
+If installed tag is T2022.3 then previous command seems to alter a few things (bin_macosx_intel and lib_macosx_intel)
+
+* install_ocssw --tag V2022.0 (does nothing?)
+
+
 
 
 
