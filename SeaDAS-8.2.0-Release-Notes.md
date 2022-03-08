@@ -53,6 +53,7 @@
 
 
 #### Known Issues
+* Virtual memory cannot be pre-configured.  To increase memory go to Preferences > Performance and click okay  
 * gpt (graph processing tool) command line entries require full file path
 * Statistics Tool does not contain the functionality of SeaDAS 7.5.3
 
