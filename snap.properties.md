@@ -1,4 +1,5 @@
 `####################################################################################`
+
 `# Configuration for the SNAP Engine`
 
 `# All properties described here can also be passed to the VM as system`
