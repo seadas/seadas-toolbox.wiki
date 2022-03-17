@@ -25,4 +25,7 @@ https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_linux64_
 
 
 ## Release History
+
+* Add entry for 8.2.0
+
 https://seadas.gsfc.nasa.gov/history/
