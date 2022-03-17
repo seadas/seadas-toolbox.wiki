@@ -55,7 +55,7 @@ https://seadas.gsfc.nasa.gov/history/
 
         SeaDAS 8.2.0 
         March 17, 2020
-        SeaDAS 8.2.0 adds ... Several bug fixes were completed and modifications of ESA SNAP (to version 8.0.9) and ESA S3TBX (to version 8.0.6) were put in place to improve the SeaDAS Platform and the Sentinel-3 Toolbox.
+        SeaDAS 8.2.0 adds Mapgen Tool, major revision to multilevel_processors, fixes L2gen GUI bugs, adds memory configuration capabilities, and other bug fixes.  Uses modifications of ESA SNAP (to version 8.0.9) and ESA S3TBX (to version 8.0.6).
 
 
 ## Announcements
