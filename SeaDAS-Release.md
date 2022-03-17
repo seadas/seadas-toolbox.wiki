@@ -46,3 +46,21 @@ https://seadas.gsfc.nasa.gov/history/
 * Add to announcements page (which probably should be a listing of all announcements including releases, new video tutorials, conferences, etc.
 
 https://seadas.gsfc.nasa.gov/announcement/
+
+## Help Pages
+
+* Update with 8.2.0 Help
+
+https://seadas.gsfc.nasa.gov/help/
+
+
+## Update Center
+
+* Update with 8.2.0 nbm files
+
+https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/seadas-toolbox/updates.xml.gz
+https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap/updates.xml.gz
+https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-toolboxes/updates.xml.gz
+https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-supported-plugins/updates.xml.gz
+https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-community-plugins/updates.xml.gz
+
