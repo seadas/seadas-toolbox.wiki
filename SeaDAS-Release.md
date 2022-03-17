@@ -36,11 +36,13 @@ https://seadas.gsfc.nasa.gov/release-notes/
 
 ## Release History
 
-* Add entry for 8.2.0
+* Add entry for SeaDAS 8.2.0
 
 https://seadas.gsfc.nasa.gov/history/
 
 
-## Announcement
+## Announcements
 
 * Add to announcements page (which probably should be a listing of all announcements including releases, new video tutorials, conferences, etc.
+
+https://seadas.gsfc.nasa.gov/announcement/
