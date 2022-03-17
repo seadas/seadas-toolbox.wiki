@@ -27,6 +27,13 @@ https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_linux64_
 <img width="718" alt="install_ocssw" src="https://user-images.githubusercontent.com/825620/158837482-f2076309-524a-458b-8e11-3bc4ae543c79.png">
 
 
+## Update Main SeaDAS Page
+
+https://seadas.gsfc.nasa.gov
+
+        The latest version of SeaDAS is 8.2.0, which contains SeaDAS Toolbox (version 1.2.0) and Sentinel-3 Toolbox (version 8.0.6).
+
+
 ## Release Notes
 
 * Update
