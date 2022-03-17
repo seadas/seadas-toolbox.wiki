@@ -18,19 +18,22 @@
 * New: SeaDAS Toolbox preferences page added
 * Modification: System Information GUI modified and cleaned up
 
-#### SeaDAS-OCSSW 
+
+#### SeaDAS-OCSSW (both command line and GUI)
 * New: mapgen processer (replaces l1mapgen and l2mapgen)
 * Modification: multilevel_processor script major revision
 * Bug fix: multilevel_processor can now read list input files.
-* New/Removal: next_level_name is replaced by get_output_name, which uses the new naming convention
 * Removal: processors l1mapgen, l2mapgen and smigen removed from multilevel_processor
 
-#### SeaDAS-OCSSW GUI
+#### SeaDAS-OCSSW (command line)
+* New/Removal: next_level_name is replaced by get_output_name, which uses the new naming convention
+
+#### SeaDAS-OCSSW (GUI)
 * New: OCSSW tags are monitored for new releases
 * New: l2gen GUI shortcuts can be enabled/disabled in preferences
-* New: mapgen processer
-* Modification: multilevel_processor GUI layout and functionality revised
 * Bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
+
+
 
 #### Known Issues
 * Coastline, Land and Water mask tool operator not available at gpt command line
