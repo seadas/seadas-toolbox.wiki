@@ -58,13 +58,6 @@ https://seadas.gsfc.nasa.gov/history/
         SeaDAS 8.2.0 adds Mapgen Tool, major revision to multilevel_processor, fixes L2gen GUI bugs, fixes file directory fields in the OCSSW GUIs, adds memory configuration capabilities, and other bug fixes.  Uses modifications of ESA SNAP (version 8.0.9) and ESA S3TBX (version 8.0.6).
 
 
-## Announcements
-
-* Add to announcements page (which probably should be a listing of all announcements including releases, new video tutorials, conferences, etc.
-
-https://seadas.gsfc.nasa.gov/announcement/
-
-
 
 ## Help Pages
 
@@ -83,3 +76,10 @@ https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-toolboxes/updat
 https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-supported-plugins/updates.xml.gz
 https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-community-plugins/updates.xml.gz
 
+
+
+## Announcements
+
+* Add to announcements page (which probably should be a listing of all announcements including releases, new video tutorials, conferences, etc.
+
+https://seadas.gsfc.nasa.gov/announcement/
