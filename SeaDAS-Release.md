@@ -22,3 +22,7 @@ https://seadas.gsfc.nasa.gov/downloads/
 https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_windows64_installer.exe
 https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_mac_installer.sh
 https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_linux64_installer.sh
+
+
+## Release History
+https://seadas.gsfc.nasa.gov/history/
