@@ -22,7 +22,7 @@
 #### SeaDAS-OCSSW (command line and GUI)
 * New: mapgen processer (replaces l1mapgen and l2mapgen)
 * Modification: multilevel_processor script major revision
-* Bug fix: multilevel_processor can now read list input files.
+* Bug fix: multilevel_processor can now read a text file list of multiple input files.
 * Removal: processors l1mapgen, l2mapgen and smigen removed from multilevel_processor
 
 #### SeaDAS-OCSSW (command line)
