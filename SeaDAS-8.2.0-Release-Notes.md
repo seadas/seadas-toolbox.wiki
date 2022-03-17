@@ -22,6 +22,7 @@
 * New: mapgen processer (replaces l1mapgen and l2mapgen)
 * Modification: multilevel_processor script major revision
 * Bug fix: multilevel_processor can now read list input files.
+* New/Removal: next_level_name is replaced by get_output_name, which uses the new naming convention
 * Removal: processors l1mapgen, l2mapgen and smigen removed from multilevel_processor
 
 #### SeaDAS-OCSSW GUI
