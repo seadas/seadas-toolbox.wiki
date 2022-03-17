@@ -13,7 +13,7 @@ https://seadas.gsfc.nasa.gov/downloads/VERSION.txt
         8.2.0
 
 
-## Installers
+## SeaDAS Platform Installers
 
 * Upload installers
 
@@ -83,3 +83,10 @@ https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-community-plugi
 * Add to announcements page (which probably should be a listing of all announcements including releases, new video tutorials, conferences, etc.
 
 https://seadas.gsfc.nasa.gov/announcement/
+
+
+## SeaDAS Toolbox Plugin
+
+Update plugin to SeaDAS Toolbox 1.2.0
+
+https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
