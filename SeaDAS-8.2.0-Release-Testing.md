@@ -30,3 +30,5 @@ VM Configuration: /Users/dknowles/seadas-dev/dev1/snap-desktop/snap-application/
 VM GPT Configuration: /Users/dknowles/seadas-dev/dev1/snap-desktop/snap-application/target/snap/bin/gpt.vmoptions
 Runtime Configuration: .seadas8/etc/snap.properties. (don't show warning if not exist)
 Runtime Configuration: .seadas8/etc/seadas.properties.  (don't show warning if not exist)
+
+Release Mar 17 2022
