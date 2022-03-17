@@ -19,16 +19,16 @@
 * Modification: System Information GUI modified and cleaned up
 
 
-#### SeaDAS-OCSSW (both command line and GUI)
+#### SeaDAS-OCSSW (command line and GUI)
 * New: mapgen processer (replaces l1mapgen and l2mapgen)
 * Modification: multilevel_processor script major revision
 * Bug fix: multilevel_processor can now read list input files.
 * Removal: processors l1mapgen, l2mapgen and smigen removed from multilevel_processor
 
-#### SeaDAS-OCSSW (command line)
+#### SeaDAS-OCSSW (command line only)
 * New/Removal: next_level_name is replaced by get_output_name, which uses the new naming convention
 
-#### SeaDAS-OCSSW (GUI)
+#### SeaDAS-OCSSW (GUI only)
 * New: OCSSW tags are monitored for new releases
 * New: l2gen GUI shortcuts can be enabled/disabled in preferences
 * Bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
