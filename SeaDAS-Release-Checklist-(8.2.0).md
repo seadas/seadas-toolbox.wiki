@@ -95,6 +95,8 @@ https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
 
 ## Creating the GIT Repository Tags
 
+Note edit the correct date when release occurs
+
 *  snap-engine and snap-desktop
 branch SEADAS-8.2.0-SNAP-8.0.9
         
