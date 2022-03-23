@@ -15,16 +15,16 @@ https://seadas.gsfc.nasa.gov/downloads/VERSION.txt
 
 ## SeaDAS Platform Installers
 
-* Upload installers
+### Upload installers
 
-https://seadas.gsfc.nasa.gov/downloads/
+* https://seadas.gsfc.nasa.gov/downloads/
 
-https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_windows64_installer.exe
-https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_mac_installer.sh
-https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_linux64_installer.sh
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_windows64_installer.exe
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_mac_installer.sh
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.2.0/seadas_8.2.0_linux64_installer.sh
 
 
-* Update ocssw images
+### Update ocssw images
 
 <img width="607" alt="config_ocssw" src="https://user-images.githubusercontent.com/825620/158837459-c4cda25f-5c8a-4693-b32c-3fadbd79173b.png">
 <img width="718" alt="install_ocssw" src="https://user-images.githubusercontent.com/825620/158837482-f2076309-524a-458b-8e11-3bc4ae543c79.png">
@@ -68,13 +68,13 @@ https://seadas.gsfc.nasa.gov/help/
 
 ## Update Center
 
-* Update with 8.2.0 nbm files
+### Update with 8.2.0 nbm files
 
-https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/seadas-toolbox/updates.xml.gz
-https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap/updates.xml.gz
-https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-toolboxes/updates.xml.gz
-https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-supported-plugins/updates.xml.gz
-https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-community-plugins/updates.xml.gz
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/seadas-toolbox/updates.xml.gz
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap/updates.xml.gz
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-toolboxes/updates.xml.gz
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-supported-plugins/updates.xml.gz
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-community-plugins/updates.xml.gz
 
 
 
@@ -95,11 +95,14 @@ https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
 
 ## Creating the GIT Repository Tags
 
-https://github.com/seadas/seadas-toolbox/releases/tag/1.2.0
-https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-8.2.0
-https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-8.2.0
-https://github.com/senbox-org/s3tbx/releases/tag/SEADAS-8.2.0
+### Tag links
+* https://github.com/seadas/seadas-toolbox/releases/tag/1.2.0 
+* https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-8.2.0 
+* https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-8.2.0 
+* https://github.com/senbox-org/s3tbx/releases/tag/SEADAS-8.2.0 
 
+
+### Tag commands
 
 *  snap-engine and snap-desktop
 branch SEADAS-8.2.0-SNAP-8.0.9
