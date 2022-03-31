@@ -1,5 +1,7 @@
 
-## Versioning (TBD)
+THIS FILE IS TBD AND NOT UP TO DATE
+
+## Versioning
 
 
 * Set remote SeaDAS Toolbox version
