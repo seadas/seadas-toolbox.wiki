@@ -92,3 +92,9 @@ Some Help mods:
 * git merge SEADAS-004-SNAP-8.0.2
 * git merge SEADAS-008f-SNAP-8.0.2
 
+## Git Tags
+1. Update local repository with new tags
+git fetch --tags
+2. Checkout out tag
+git checkout tags/9.0.0 -b 9.0.0-tag
+
