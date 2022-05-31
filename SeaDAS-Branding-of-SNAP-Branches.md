@@ -2,19 +2,19 @@
   
 
 ## snap-engine
-*1  SEADAS-Branding-9.0.0
+1  SEADAS-Branding-9.0.0
 
 4  SEADAS-ColorManip-Preferences-9.0.0
-5  SEADAS-COLORBAR-LEGEND-9.0.0
+*5  SEADAS-COLORBAR-LEGEND-9.0.0
 6  SEADAS-Reproject-9.0.0
 
 ## snap-desktop
-*1  SEADAS-Branding-9.0.0
+1  SEADAS-Branding-9.0.0
 2  SEADAS-LAYOUT-NAMING-9.0.0
 3  SEADAS-TOOLBAR_ICONS-9.0.0
 4  SEADAS-ColorManip-9.0.0
 4  SEADAS-ColorManip-Preferences-9.0.0
-5  SEADAS-COLORBAR-LEGEND-9.0.0
+*5  SEADAS-COLORBAR-LEGEND-9.0.0
 6  SEADAS-Reproject-9.0.0
 
 
