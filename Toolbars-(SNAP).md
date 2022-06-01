@@ -12,3 +12,8 @@
 ## Masks  (SeaDAS Toolbox)
 * Bathymetry
 * Coastline
+
+## Undo/Redo
+* Undo
+* Redo
+
