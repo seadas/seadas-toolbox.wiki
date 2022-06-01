@@ -16,3 +16,17 @@
 ## Undo/Redo
 * Undo
 * Redo
+
+## Ground Control Points
+* GCP Placing Tool
+* GCP Manager
+
+## Info
+* Information
+
+Miscellaneous
+* Geometry (Toggle)
+* GCP (Toggle)
+...
+
+
