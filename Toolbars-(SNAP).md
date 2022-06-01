@@ -58,6 +58,34 @@
 * Distance Between 2 Points
 * Magic Wand
 
+## Tool Windows
+* Colour Manipulation
+* Layer Manager
+* Mask Manager
+* GCP Manager
+* Pin Manager
+* Quicklooks
+* Spectrum View
+* World Map
+* WorldWind Analysis View
+
+## Window Arrangement
+* Tile Horizontally
+* Tile Vertically
+* Tile Evenly
+* Tile Single
+
+## Performance
+* Garbage Collection
+* Profile the Application
+
+
+
+
+
+
+
+
 
 
 
