@@ -1,4 +1,4 @@
-# SNAP Toolbars
+# SeaDAS Toolbars
 
 ## Files
 * Open Product
