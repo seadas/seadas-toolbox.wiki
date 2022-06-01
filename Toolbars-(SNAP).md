@@ -28,13 +28,13 @@
 * Statistics
 
 ## Overlay
-No-Data (Toggle)
-Geometry (Toggle)
-Graticule (Create/Toggle)
-Pins (Toggle)
-GCP (Toggle)
-World Map (Toggle)
-Contours (Create) - (SeaDAS Toolbox)
+* No-Data (Toggle)
+* Geometry (Toggle)
+* Graticule (Create/Toggle)
+* Pins (Toggle)
+* GCP (Toggle)
+* World Map (Toggle)
+* Contours (Create) - (SeaDAS Toolbox)
 
 ## Processing
 * Graph Builder
@@ -44,6 +44,21 @@ Contours (Create) - (SeaDAS Toolbox)
 * Quick Search
 
 ## Tools
+* Selection Tool
+* Panning Tool
+* Zooming Tool
+* Pin Placing Tool
+* GCP Placing Tool
+* Line Drawing Tool
+* Polyline Drawing Tool
+* Rectangle Drawing Tool
+* Polygon Drawing Tool
+* Ellipse Drawing Tool
+* New Vector Data Container
+* Distance Between 2 Points
+* Magic Wand
+
+
 
 
 
