@@ -12,7 +12,7 @@
 ## Ground Control Points
 * GCP Placing Tool
 * GCP Manager
-*** GCP (Toggle)**
+* GCP (Toggle) -----
 
 ## Info
 * Information
@@ -51,7 +51,7 @@
 * Selection Tool
 * Zooming Tool
 
-**## GPT Processing**
+## GPT Processing -----
 * Graph Builder
 * Batch Processing
 
@@ -63,7 +63,7 @@
 * Rectangle Drawing Tool
 * Ellipse Drawing Tool
 * Polygon Drawing Tool
-*** Geometry (Toggle)**
+* Geometry (Toggle) -----
 
 ## Geometry Lines
 * Line Drawing Tool
@@ -72,7 +72,7 @@
 ## Pins
 * Pin Manager
 * Pin Placing Tool
-*** Pins (Toggle)**
+* Pins (Toggle) -----
 
 ## Quick Search
 * Quick Search Tool
