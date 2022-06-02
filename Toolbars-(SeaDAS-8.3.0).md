@@ -12,14 +12,12 @@
 ## Ground Control Points
 * GCP Placing Tool
 * GCP Manager
+* GCP (Toggle)
 
 ## Info
 * Information
 
 ## Miscellaneous
-* Geometry (Toggle)
-* GCP (Toggle)
-* Pins (Toggle)
 * Determine distance between 2 points
 * Magic Wand
 * Metadata Plot
@@ -65,6 +63,7 @@
 * Rectangle Drawing Tool
 * Ellipse Drawing Tool
 * Polygon Drawing Tool
+* Geometry (Toggle)
 
 ## Geometry Lines
 * Line Drawing Tool
@@ -73,6 +72,7 @@
 ## Pins
 * Pin Manager
 * Pin Placing Tool
+* Pins (Toggle)
 
 ## Quick Search
 * Quick Search Tool
