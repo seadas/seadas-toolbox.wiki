@@ -1,3 +1,25 @@
+#
+
+## snap-engine
+
+1. Make a base branch on 9.0.0 (with commit before SNAP 9.0.0 versioning:
+
+a. git checkout 9.0.0 -b 9.0.0-tag
+
+b. git log
+
+c. git checkout c0be089e407585f71a279e803c2b49c4b7d6ea82 -b SEADAS-master-9.0.0
+
+
+2.  Make a branch for seadas version:
+`git checkout SEADAS-master-9.0.0 -b SEADAS-8.3.0-SNAP-9.0.0-SNAPSHOT`
+
+3. Merge all branches:
+git merge SEADAS-Branding-9.0.0
+git merge SEADAS-COLORBAR-LEGEND-9.0.0
+
+
+
 # SNAP Branches Overview
   
 
