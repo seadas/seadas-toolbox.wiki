@@ -44,6 +44,7 @@
 * `git merge SEADAS-Reproject-9.0.0`
 * `git merge SEADAS-Statistics-9.0.0`
 * `git merge SEADAS-ToolbarIcons-9.0.0`
+* `SEADAS-VectorImport-GreyedOut-9.0.0`
 
 ## snap-desktop: Merge to latest version
 * `git checkout 9.0.1 -b 9.0.1-tag`
@@ -63,6 +64,7 @@
 * `git merge SEADAS-HawkeyeL1aFix-9.0.0`
 * `git merge SEADAS-L2QualityMasks-9.0.0`
 * `git merge SEADAS-NSIDC-9.0.0`
+* `git merge SEADAS-PACE-L1C-L1B-V8-9.0.0`
 
 ## s3tbx: Merge to latest version
 * `git checkout 9.0.1 -b 9.0.1-tag`
