@@ -17,6 +17,7 @@
 * `git merge SEADAS-NSIDC-9.0.0`
 * `git merge SEADAS-Reproject-9.0.0`
 * `git merge SEADAS-Statistics-9.0.0`
+* `git merge SEADAS-TimeSeries-9.0.0`
 
 ## snap-engine: Merge to latest version
 * `git checkout 9.0.1 -b 9.0.1-tag`
@@ -44,7 +45,8 @@
 * `git merge SEADAS-Reproject-9.0.0`
 * `git merge SEADAS-Statistics-9.0.0`
 * `git merge SEADAS-ToolbarIcons-9.0.0`
-* `SEADAS-VectorImport-GreyedOut-9.0.0`
+* `git merge SEADAS-VectorImport-GreyedOut-9.0.0`
+* `git merge SEADAS-TimeSeries-9.0.0`
 
 ## snap-desktop: Merge to latest version
 * `git checkout 9.0.1 -b 9.0.1-tag`
