@@ -69,9 +69,9 @@
 * `git merge SEADAS-PACE-L1C-L1B-V8-9.0.0`
 
 ## s3tbx: Merge to latest version
-* `git checkout 9.0.1 -b 9.0.1-tag`
-* `git checkout SEADAS-8.3.0-S3TBX-9.0.0-SNAPSHOT -b SEADAS-8.3.0-S3TBX-9.0.1`
-* `git merge 9.0.1-tag`
+* `git checkout 9.0.2 -b 9.0.2-tag`
+* `git checkout SEADAS-8.3.0-S3TBX-9.0.0-SNAPSHOT -b SEADAS-8.3.0-S3TBX-9.0.2`
+* `git merge 9.0.2-tag`
 
 
 
