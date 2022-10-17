@@ -1,6 +1,25 @@
 
 
-# Questions:
+# Questions/Verifications:
+File size is always 1800 x 5936
+Approximate (nominal) earth surface dimensions of scene (~200km x ~600km;  ~120m x ~120m)
+Platform = SeaHawk
+Sensor = HawkEye
+8 bands ("SeaWiFS" bands)
+Descending orbit.
+
+SeaHawk 1 launched 3 Dec, 2018
+SeaHawk 2 ?
+
+
+https://oceancolor.gsfc.nasa.gov/HawkEyeSampleScenes/KodiakIsland-16April2021.jpg
+Web Image = 1795 x 5928
+
+RGB bands 670,556,488  (SeaWiFS: 670,555,490)
+
+
+
+
 * What is ocrvc acronym?  
 * What does "Clean Install" do?   Deletes files and redownloads?  
 * Does modis have to be installed for other missions to work?
