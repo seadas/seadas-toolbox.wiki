@@ -43,6 +43,7 @@
 * `git merge SEADAS-LayoutNaming-9.0.0`
 * `git merge SEADAS-NSIDC-9.0.0`
 * `git merge SEADAS-Reproject-9.0.0`
+* `git merge SEADAS-RGB-Profiles-9.0.0`
 * `git merge SEADAS-Statistics-9.0.0`
 * `git merge SEADAS-ToolbarIcons-9.0.0`
 * `git merge SEADAS-VectorImport-GreyedOut-9.0.0`
