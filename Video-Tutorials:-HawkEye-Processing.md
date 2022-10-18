@@ -1,8 +1,9 @@
 
 
 # Questions/Verifications:
-File size is always 1800 x 5936
-Approximate (nominal) earth surface dimensions of scene (~200km x ~600km;  ~120m x ~120m)
+File size is always 1800 x 5936 pixels
+Approximate (nominal) earth surface dimensions of scene: ~200km x ~600km; 
+Resolution (Pixel dimensions)  ~120m x ~120m)
 Platform = SeaHawk
 Sensor = HawkEye
 8 bands ("SeaWiFS" bands)
