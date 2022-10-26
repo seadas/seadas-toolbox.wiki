@@ -2,6 +2,70 @@
 
 
 
+## snap-engine: Make a copied branch of latest release tag:
+* `git checkout 9.0.2 -b SEADAS-8.3.0-SNAP-9.0.2`
+
+## snap-engine: Merge All Branches
+* `git merge SEADAS-Branding-9.0.0`
+* `git merge SEADAS-Collocate-9.0.2`
+* `git merge SEADAS-ColorBarLegend-9.0.0`
+* `git merge SEADAS-NSIDC-9.0.0`
+* `git merge SEADAS-Reproject-9.0.0`
+* `git merge SEADAS-Statistics-9.0.0`
+* `git merge SEADAS-TimeSeries-9.0.0`
+
+
+
+# snap-desktop
+
+## snap-engine: Make a copied branch of latest release tag:
+* `git checkout 9.0.2 -b SEADAS-8.3.0-SNAP-9.0.2`
+
+## snap-engine: Merge All Branches
+* `git merge SEADAS-Branding-9.0.0`
+* `git merge SEADAS-Collocate-9.0.2`
+* `git merge SEADAS-ColorBarLegend-9.0.0`
+* `git merge SEADAS-ColorManipPalettes-9.0.0`
+* `git merge SEADAS-ColorManipPreferences-9.0.0`
+* `git merge SEADAS-LayoutNaming-9.0.0`
+* `git merge SEADAS-NSIDC-9.0.0`
+* `git merge SEADAS-Reproject-9.0.0`
+* `git merge SEADAS-RGB-Profiles-9.0.0`
+* `git merge SEADAS-Statistics-9.0.0`
+* `git merge SEADAS-ToolbarIcons-9.0.0`
+* `git merge SEADAS-VectorImport-GreyedOut-9.0.0`
+* `git merge SEADAS-TimeSeries-9.0.0`
+
+
+# s3tbx
+
+## s3tbx: Make Base Branch (with commit before SNAP 9.0.0 versioning:
+
+* `git checkout 9.0.0 -b 9.0.0-tag`
+* `git log`
+* `git checkout c74dd67ebd9a359e7037bbcb63c03add22ab0127 -b SEADAS-master-9.0.0`
+
+## s3tbx: Merge All Branches
+* `git checkout SEADAS-master-9.0.0 -b SEADAS-8.3.0-S3TBX-9.0.0-SNAPSHOT`
+* `git merge SEADAS-HawkeyeL1aFix-9.0.0`
+* `git merge SEADAS-L2QualityMasks-9.0.0`
+* `git merge SEADAS-NSIDC-9.0.0`
+* `git merge SEADAS-PACE-L1C-L1B-V8-9.0.0`
+
+## s3tbx: Merge to latest version
+* `git checkout 9.0.2 -b 9.0.2-tag`
+* `git checkout SEADAS-8.3.0-S3TBX-9.0.0-SNAPSHOT -b SEADAS-8.3.0-S3TBX-9.0.2`
+* `git merge 9.0.2-tag`
+
+
+
+
+# OLDER NOTES
+
+# snap-engine
+
+
+
 ## snap-engine: Make Base Branch (with commit before SNAP 9.0.0 versioning:
 
 * `git checkout 9.0.0 -b 9.0.0-tag`
