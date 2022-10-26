@@ -22,7 +22,7 @@
 * `git checkout 9.0.2 -b SEADAS-8.3.0-SNAP-9.0.2`
 
 ## snap-engine: Merge All Branches
-* `git merge SEADAS-Branding-9.0.0`
+* `git merge SEADAS-Branding-9.0.2`
 * `git merge SEADAS-Collocate-9.0.2`
 * `git merge SEADAS-ColorBarLegend-9.0.0`
 * `git merge SEADAS-ColorManipPalettes-9.0.0`
