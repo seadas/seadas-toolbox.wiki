@@ -12,7 +12,7 @@
 ## snap-engine: Merge All Branches
 * `git checkout SEADAS-master-9.0.0 -b SEADAS-8.3.0-SNAP-9.0.0-SNAPSHOT`
 * `git merge SEADAS-Branding-9.0.0`
-* `git merge SEADAS-Collocate-9.0.0`
+* `git merge SEADAS-Collocate-9.0.2`
 * `git merge SEADAS-ColorBarLegend-9.0.0`
 * `git merge SEADAS-NSIDC-9.0.0`
 * `git merge SEADAS-Reproject-9.0.0`
@@ -36,7 +36,7 @@
 ## snap-desktop: Merge All Branches
 * `git checkout SEADAS-master-9.0.0 -b SEADAS-8.3.0-SNAP-9.0.0-SNAPSHOT`
 * `git merge SEADAS-Branding-9.0.0`
-* `git merge SEADAS-Collocate-9.0.0`
+* `git merge SEADAS-Collocate-9.0.2`
 * `git merge SEADAS-ColorBarLegend-9.0.0`
 * `git merge SEADAS-ColorManipPalettes-9.0.0`
 * `git merge SEADAS-ColorManipPreferences-9.0.0`
