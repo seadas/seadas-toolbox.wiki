@@ -18,10 +18,10 @@
 
 # snap-desktop
 
-## snap-engine: Make a copied branch of latest release tag:
+## snap-desktop: Make a copied branch of latest release tag:
 * `git checkout 9.0.2 -b SEADAS-8.3.0-SNAP-9.0.2`
 
-## snap-engine: Merge All Branches
+## snap-desktop: Merge All Branches
 * `git merge SEADAS-Branding-9.0.2`
 * `git merge SEADAS-Collocate-9.0.2`
 * `git merge SEADAS-ColorBarLegend-9.0.0`
