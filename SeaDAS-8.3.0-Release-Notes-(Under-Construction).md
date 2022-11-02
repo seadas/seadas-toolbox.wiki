@@ -74,13 +74,13 @@
 
 ## Sentinel-3 Toolbox (S3TBX) 9.0.3 
 
-#### File Display/Readers
-* Adds PACE-OCI L1C files
-* Adds SPEXOne files
-* Adds HARP2 L1C files
-* Adds NSIDC files
+* File Display/Readers
+  * Adds PACE-OCI L1C files
+  * Adds SPEXOne files
+  * Adds HARP2 L1C files
+  * Adds NSIDC files
 
-* New: L2 file readers adds in a few quality masks
+* L2 file readers adds in a few quality masks
 
 #### Known Issues
 * none 
