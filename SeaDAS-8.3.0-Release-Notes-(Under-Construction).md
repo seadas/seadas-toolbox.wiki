@@ -25,8 +25,8 @@
 
 
 * L2gen GUI: 
-  * Fixed bug where the "Show Defaults" button wasn't working
-  * Fixed bug where product selector displayed incorrect product names which were missing an underscore in the name.
+  * Bug fix: "Show Defaults" button now works
+  * Bug fix: Product selector now displayed incorrect product names which were missing an underscore in the name.
 
 
 
