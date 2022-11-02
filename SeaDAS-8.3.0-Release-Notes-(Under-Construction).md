@@ -31,9 +31,9 @@
 * New: L2 file readers adds in a few quality masks
 * Bug fix: L2gen GUI now supports the "Show Defaults" button.
 
-* L2gen: L2gen GUI now supports the "Show Defaults" button.
-  * test
-    * test
+* L2gen: 
+  * L2gen GUI now supports the "Show Defaults" button.
+    * Fixed bug where product selector created incorrect product names which were missing an underscore in the name.
 
 
 
