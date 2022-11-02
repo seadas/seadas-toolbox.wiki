@@ -16,7 +16,7 @@
 ## SeaDAS Toolbox 1.3.0
 #### General
 * Menu:
-  * Reorganization of the GUI menu system with all components of SeaDAS Toolbox being placed in one menu location.
+  * Reorganization of the GUI menu system:  all components of SeaDAS Toolbox placed in one menu location.
 
 
 
