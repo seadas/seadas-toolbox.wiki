@@ -29,11 +29,11 @@
 
 #### SeaDAS-OCSSW (GUI)
 * New: L2 file readers adds in a few quality masks
-* Bug fix: L2gen GUI now supports the "Show Defaults" button.
 
-* L2gen: 
-  * L2gen GUI now supports the "Show Defaults" button.
-    * Fixed bug where product selector created incorrect product names which were missing an underscore in the name.
+
+* L2gen GUI: 
+  * Fixed bug where the "Show Defaults" button wasn't working
+  * Fixed bug where product selector displayed incorrect product names which were missing an underscore in the name.
 
 
 
