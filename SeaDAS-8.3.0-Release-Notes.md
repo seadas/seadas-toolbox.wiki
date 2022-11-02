@@ -13,7 +13,7 @@
 
 
 
-## SeaDAS Toolbox 1.2.0
+## SeaDAS Toolbox 1.3.0
 #### General
 * New: SeaDAS Toolbox preferences page added
 * Modification: System Information GUI modified and cleaned up
@@ -41,7 +41,7 @@
 
 
 
-## SeaDAS Platform 8.2.0
+## SeaDAS Platform 8.3.0
 
 #### General
 * New: gpt (graph processing tool) now supported
@@ -62,7 +62,7 @@
 
 
 
-## Sentinel-3 Toolbox (S3TBX) 8.0.6 
+## Sentinel-3 Toolbox (S3TBX) 9.0.3 
 
 #### File Readers
 * New: LANDSAT 9 files can be displayed
