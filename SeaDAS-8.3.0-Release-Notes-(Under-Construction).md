@@ -61,8 +61,9 @@
 
 
 #### Known Issues
-* gpt (graph processing tool) command line entries require full file path
-* Statistics Tool does not contain the functionality of SeaDAS 7.5.3
+* GPT
+  * gpt (graph processing tool) command line entries require full file path
+
 
 
 
