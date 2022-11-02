@@ -1,4 +1,4 @@
->These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.1.0).
+>These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.2.0).
 
 ## Versioning
 * Release Date: ?
