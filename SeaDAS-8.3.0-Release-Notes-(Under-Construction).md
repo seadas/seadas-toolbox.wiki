@@ -32,8 +32,8 @@
 * Bug fix: L2gen GUI now supports the "Show Defaults" button.
 
 * L2gen: L2gen GUI now supports the "Show Defaults" button.
-* > test
-
+  * test
+    * test
 
 
 
