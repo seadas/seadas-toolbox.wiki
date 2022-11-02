@@ -81,7 +81,7 @@
   * Adds HARP2 L1C files
   * Adds NSIDC files
 
-* L2 file readers adds in a few quality masks
+* L2 file reader adds in a few quality masks
 
 #### Known Issues
 * none 
