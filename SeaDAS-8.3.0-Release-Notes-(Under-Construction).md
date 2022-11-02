@@ -46,11 +46,14 @@
 
 #### Tools
 * Statistics Tool: 
-  * major rewrite which add all functionality from SeaDAS 7.5.3.
-* Modification: Reproject Tool: now supports masking and transfer of valid pixel expression.
-* New: Time Series Tool: added (which was avaiable in SeaDAS 7.5.3)
-* New: RGB Image: configuration profiles added for PACE-OCI and HawkEye missions.
-* New: RGB View now available within the toolbars of the GUI.
+  * Major rewrite which adds all functionality previously available in SeaDAS 7.5.3.
+* Reproject Tool: 
+  * Adds support for masking and transfer of valid pixel expression.
+* Time Series Tool: 
+added (which was avaiable in SeaDAS 7.5.3)
+* RGB Image: 
+  * Configuration profiles added for PACE-OCI and HawkEye missions.
+  * RGB toolview now accessible within the toolbars of the main GUI.
 
 
 
