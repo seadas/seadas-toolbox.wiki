@@ -46,9 +46,10 @@
 
 #### Tools
 * Statistics Tool: 
-  * Major rewrite which adds all functionality previously available in SeaDAS 7.5.3.
+  * Adds all functionality previously available in SeaDAS 7.5.3.
 * Reproject Tool: 
-  * Adds support for masking and transfer of valid pixel expression.
+  * Adds support for masking
+  * Adds capability of use and transfer the valid pixel expression.
 * Time Series Tool: 
   * Adds this tool which was previously available in SeaDAS 7.5.3.
 * RGB Image: 
