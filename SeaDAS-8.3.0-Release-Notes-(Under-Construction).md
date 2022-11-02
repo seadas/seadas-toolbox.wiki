@@ -15,23 +15,24 @@
 
 ## SeaDAS Toolbox 1.3.0
 #### General
-* New: SeaDAS Toolbox preferences page added
-* Modification: System Information GUI modified and cleaned up
+
+
 
 
 #### SeaDAS-OCSSW (command line and GUI)
-* New: mapgen processer (replaces l1mapgen and l2mapgen)
-* Modification: multilevel_processor script major revision
-* Bug fix: multilevel_processor can now read a text file list of multiple input files.
-* Removal: processors l1mapgen, l2mapgen and smigen removed from multilevel_processor
+
+
 
 #### SeaDAS-OCSSW (command line)
-* New/Removal: next_level_name is replaced by get_output_name, which uses the new naming convention
+
+
 
 #### SeaDAS-OCSSW (GUI)
-* New: OCSSW tags are monitored for new releases
-* New: l2gen GUI shortcuts can be enabled/disabled in preferences
-* Bug fix: l2gen GUI now supports near infrared bands of some products (i.e. rhot, rhos, ...)
+* New: L2 file readers adds in a few quality masks
+* Bug fix: L2gen GUI now supports the "Show Defaults" button.
+
+
+
 
 
 
@@ -44,16 +45,17 @@
 ## SeaDAS Platform 8.3.0
 
 #### General
-* New: gpt (graph processing tool) now supported
-* Modification: Configuration initialization file "snap.properties" now implemented
-* Bug fix: Virtual memory allocation can now be set
+
+
 
 #### Tools
-* New: Color Bar Layer help page added
-* New: added color palettes from SeaDAS 7.5.3
-* Modification: Color Bar Layer has preferences modifications and minor functionality fixes
-* Modification: Color Manipulation Tool has preferences added to initialization file "snap.properties"
-* Modification: Collocation tool modification of variable names
+* Modification: Statistics Tool: major rewrite which add all functionality from SeaDAS 7.5.3.
+* Modification: Reproject Tool: now supports masking and transfer of valid pixel expression.
+* New: Time Series Tool: added (which was avaiable in SeaDAS 7.5.3)
+* New: RGB Image: configuration profiles added for PACE-OCI and HawkEye missions.
+* New: RGB View now available within the toolbars of the GUI.
+
+
 
 
 #### Known Issues
@@ -65,12 +67,11 @@
 ## Sentinel-3 Toolbox (S3TBX) 9.0.3 
 
 #### File Readers
-* New: LANDSAT 9 files can be displayed
-* New: LANDSAT collection 2 data now supported 
-* Bug fix: reads meris L2 files with bad nav lines
-* Bug fix: reads PACE data correctly (Not flipping east west)
-* Bug fix: reads a special type of Hawkeye L1A file
-* Bug fix: reads HICO L1B files
+* New: PACE-OCI L1C files can be displayed
+* New: SPEXOne files can be displayed
+* New: HARP2 L1C files can be displayed
+* New: NSIDC files can be displayed
+
 
 #### Known Issues
 * none 
