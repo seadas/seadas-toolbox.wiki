@@ -19,15 +19,7 @@
 
 
 
-#### SeaDAS-OCSSW (command line and GUI)
-
-
-
-#### SeaDAS-OCSSW (command line)
-
-
-
-#### SeaDAS-OCSSW (GUI)
+#### SeaDAS-OCSSW
 
 
 
