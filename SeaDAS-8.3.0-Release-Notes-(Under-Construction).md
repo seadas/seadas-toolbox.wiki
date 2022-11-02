@@ -29,11 +29,12 @@
   * Adds MSI_S2A
   * Adds MSI_S2B
 
+
 * L2gen GUI: 
   * Bug fix: "Show Defaults" button now works
   * Bug fix: Product selector now displays correct product names.  Previous version incorrectly displayed some products with a missing underscore in the name.
 
-
+* Tooltips added to many processor GUIs
 
 
 
