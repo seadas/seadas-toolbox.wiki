@@ -11,22 +11,23 @@
   * [View ESA S3TBX release notes](https://senbox.atlassian.net/browse/SIIITBX-429?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20in%20(9.0.0%2C%209.0.1%2C%209.0.2%2C%209.0.3))
 
 
-
-
-
-
-
-
 ## SeaDAS Toolbox 1.3.0
 #### General
 * Menu reorganization:  
   * All SeaDAS Toolbox components are now placed in one menu location.
 
 
-
 #### SeaDAS Processors (OCSSW)
 
+* Processor installation GUI:
+  * Adds MSI_S2A
+  * Adds MSI_S2B
+  * Adds OLCI_S3A
+  * Adds OLCI_S3B
 
+* Processing capabilities:
+  * Adds MSI_S2A
+  * Adds MSI_S2B
 
 * L2gen GUI: 
   * Bug fix: "Show Defaults" button now works
@@ -73,11 +74,11 @@
 
 ## Sentinel-3 Toolbox (S3TBX) 9.0.3 
 
-#### File Readers
-* New: PACE-OCI L1C files can be displayed
-* New: SPEXOne files can be displayed
-* New: HARP2 L1C files can be displayed
-* New: NSIDC files can be displayed
+#### File Display/Readers
+* Adds PACE-OCI L1C files
+* Adds SPEXOne files
+* Adds HARP2 L1C files
+* Adds NSIDC files
 
 * New: L2 file readers adds in a few quality masks
 
