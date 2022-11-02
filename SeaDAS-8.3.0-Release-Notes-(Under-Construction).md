@@ -33,8 +33,9 @@
 
 
 #### Known Issues
-* Coastline, Land and Water mask tool operator not available at gpt command line
-* Bathymetry tool operator not available in gpt
+* GPT:
+  * Coastline, Land and Water mask tool operator not available at gpt command line
+  * Bathymetry tool operator not available in gpt
 
 
 
