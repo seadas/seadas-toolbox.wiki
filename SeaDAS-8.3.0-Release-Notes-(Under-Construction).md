@@ -50,7 +50,7 @@
 * Reproject Tool: 
   * Adds support for masking and transfer of valid pixel expression.
 * Time Series Tool: 
-added (which was avaiable in SeaDAS 7.5.3)
+  * Adds this tool which was previously available in SeaDAS 7.5.3.
 * RGB Image: 
   * Configuration profiles added for PACE-OCI and HawkEye missions.
   * RGB toolview now accessible within the toolbars of the main GUI.
