@@ -49,7 +49,7 @@
   * Adds all functionality previously available in SeaDAS 7.5.3.
 * Reproject Tool: 
   * Adds support for masking
-  * Adds capability of use and transfer the valid pixel expression.
+  * Adds capability to use and transfer the valid pixel expression.
 * Time Series Tool: 
   * Adds this tool which was previously available in SeaDAS 7.5.3.
 * RGB Image: 
