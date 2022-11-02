@@ -28,7 +28,7 @@
 
 
 #### SeaDAS-OCSSW (GUI)
-* New: L2 file readers adds in a few quality masks
+
 
 
 * L2gen GUI: 
@@ -75,6 +75,7 @@
 * New: HARP2 L1C files can be displayed
 * New: NSIDC files can be displayed
 
+* New: L2 file readers adds in a few quality masks
 
 #### Known Issues
 * none 
