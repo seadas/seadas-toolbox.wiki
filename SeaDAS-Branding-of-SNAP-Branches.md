@@ -10,6 +10,7 @@
 * `git merge SEADAS-Collocate-9.0.2`
 * `git merge SEADAS-ColorBarLegend-9.0.0`
 * `git merge SEADAS-ColorManipPreferences-9.0.0`
+* `git merge SEADAS-ColorManipUserSchemes-9.0.0`
 * `git merge SEADAS-NSIDC-9.0.0`
 * `git merge SEADAS-Reproject-9.0.0`
 * `git merge SEADAS-Statistics-9.0.0`
