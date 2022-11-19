@@ -43,7 +43,7 @@
 # s3tbx
 
 ## snap-engine: Make a copied branch of latest release tag:
-* `git checkout 9.0.3 -b SEADAS-8.3.0-S3TBX-9.0.3`
+* `git checkout 9.0.3 -b SEADAS-8.3.0-S3TBX-9.0.3-SNAP-9.0.3`
 
 ## s3tbx: Merge All Branches
 * `git merge SEADAS-HawkeyeL1aFix-9.0.0`
