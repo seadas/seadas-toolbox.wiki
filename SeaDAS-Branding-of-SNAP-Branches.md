@@ -3,7 +3,7 @@
 
 
 ## snap-engine: Make a copied branch of latest release tag:
-* `git checkout 9.0.2 -b SEADAS-8.3.0-SNAP-9.0.2`
+* `git checkout 9.0.3 -b SEADAS-8.3.0-SNAP-9.0.3`
 
 ## snap-engine: Merge All Branches
 * `git merge SEADAS-Branding-9.0.0`
@@ -20,7 +20,7 @@
 # snap-desktop
 
 ## snap-desktop: Make a copied branch of latest release tag:
-* `git checkout 9.0.2 -b SEADAS-8.3.0-SNAP-9.0.2`
+* `git checkout 9.0.3 -b SEADAS-8.3.0-SNAP-9.0.3`
 
 ## snap-desktop: Merge All Branches
 * `git merge SEADAS-Branding-9.0.2`
