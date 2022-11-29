@@ -1,7 +1,7 @@
 
 ## How to run the docker image?
 
-* First, under your $HOME directory, create the two directories "ocssw" and "seadasClientServerShared" if they don't already exist. 
+1.  Under your $HOME directory, create the two directories "ocssw" and "seadasClientServerShared" if they don't already exist. 
 
 For example,
 
@@ -11,7 +11,7 @@ For example,
 
 `> mkdir seadasClientServerShared`
 
-* Execute the following command:
+2.  Execute the following command:
 
 ` docker run -v $HOME/ocssw:/root/ocssw -v $HOME/seadasClientServerShared:/root/seadasClientServerShared -p 6400:6400 -p 6402:6402 -p 6403:6403 -t seadas/ocssw-run:1.0 `
 
