@@ -1,3 +1,13 @@
+
+## How to run the docker image?
+
+docker volume create --name ocssw
+docker volume create --name seadasClientServerShared
+docker run -v ocssw:/root/ocssw -v seadasClientServerShared:/root/seadasClientServerShared -p 6400:6400 -p 6402:6402 -p 6403:6403 -t seadas/ocssw-run:1.0
+
+#
+### How to build docker image from a Dockerfile
+
 ## How to get into a Docker Container?
 
 ### If the container has already exited (maybe due to some error), you can do
@@ -28,6 +38,7 @@ docker rm -vf $(docker ps -aq)
 To delete all the images,
 
 docker rmi -f $(docker images -aq)
+
 Remember, you should remove all the containers before removing all the images from which those containers were created.
 
 Windows - Powershell
