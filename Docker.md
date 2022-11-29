@@ -1,7 +1,7 @@
 
 ## How to run the docker image?
 
-* First create two directories, named "ocssw" and "seadasClientServerShared" respectively, under your $HOME directory.
+* First, under your $HOME directory, create the two directories "ocssw" and "seadasClientServerShared" if they don't already exist. 
 
 For example,
 
