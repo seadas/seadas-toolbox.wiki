@@ -19,14 +19,6 @@ For example,
 
 ` docker run -v $HOME/ocssw:/root/ocssw -v $HOME/seadasClientServerShared:/root/seadasClientServerShared -p 6400:6400 -p 6402:6402 -p 6403:6403 -t seadas/ocssw-run:1.0 `
 
-## How to run the docker image?
-
-`docker volume create --name ocssw`
-
-`docker volume create --name seadasClientServerShared`
-
-`docker run -v ocssw:/root/ocssw -v seadasClientServerShared:/root/seadasClientServerShared -p 6400:6400 -p 6402:6402 -p 6403:6403 -t seadas/ocssw-run:1.0`
-
 #
 ### How to build docker image from a Dockerfile
 
