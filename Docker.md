@@ -1,9 +1,11 @@
 
 ## How to run the docker image?
 
-1. Install docker.
+1. Install Docker Desktop (https://www.docker.com/products/docker-desktop/).
 
-2.  Under your `$HOME` directory, create the `"ocssw"` and `"seadasClientServerShared"` directories if they don't already exist. (NOTE: You can create these directories anywhere that you have full permission to operate. You have to provide the full path later)
+2. Please make sure that you have created a valid [.netrc file](https://oceancolor.gsfc.nasa.gov/data/download_methods/#netrc) in your home directory ($HOME).
+
+3. Under your `$HOME` directory, create the `"ocssw"` and `"seadasClientServerShared"` directories if they don't already exist. (NOTE: You can create these directories anywhere that you have full permission to operate. You have to provide the full path later)
 
 For example,
 
@@ -13,7 +15,9 @@ For example,
 
 `> mkdir seadasClientServerShared`
 
-3.  Execute the following command:
+4.  
+***
+Execute the following command:
 
 ` docker run -v $HOME/ocssw:/root/ocssw -v $HOME/seadasClientServerShared:/root/seadasClientServerShared -p 6400:6400 -p 6402:6402 -p 6403:6403 -t seadas/ocssw-run:1.0 `
 
