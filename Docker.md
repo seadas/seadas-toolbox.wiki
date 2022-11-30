@@ -15,7 +15,7 @@ For example,
 
 `> mkdir seadasClientServerShared`
 
-4.  Make sure Docker Desktop is running, then execute the following command from command line in Windows Power Shell:
+4.  Make sure Docker Desktop is running before running the following command in Windows Power Shell's command line:
 
 ` docker run -v $HOME/ocssw:/root/ocssw -v $HOME/seadasClientServerShared:/root/seadasClientServerShared -p 6400:6400 -p 6402:6402 -p 6403:6403 -t seadas/ocssw-run:1.0 `
 
