@@ -1,7 +1,7 @@
 
 ## How to run the docker image?
 
-1. Install Docker Desktop (https://www.docker.com/products/docker-desktop/).
+1. Install Docker Desktop (https://www.docker.com/products/docker-desktop/). 
 
 2. Please make sure that you have created a valid [.netrc file](https://oceancolor.gsfc.nasa.gov/data/download_methods/#netrc) in your home directory ($HOME).
 
@@ -15,9 +15,7 @@ For example,
 
 `> mkdir seadasClientServerShared`
 
-4.  
-***
-Execute the following command:
+4.  Make sure Docker Desktop is running, then execute the following command from command line in Windows Power Shell:
 
 ` docker run -v $HOME/ocssw:/root/ocssw -v $HOME/seadasClientServerShared:/root/seadasClientServerShared -p 6400:6400 -p 6402:6402 -p 6403:6403 -t seadas/ocssw-run:1.0 `
 
