@@ -1,5 +1,5 @@
 
-## How to run the docker image?
+## How to run the docker image for ocssw and seadas-ocssw server jar file?
 
 1. Install Docker Desktop (https://www.docker.com/products/docker-desktop/). 
 
