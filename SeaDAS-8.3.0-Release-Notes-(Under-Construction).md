@@ -32,7 +32,7 @@
 
 * L2gen GUI: 
   * Bug fix: "Show Defaults" button now works
-  * Bug fix: Product selector now displays correct product names.  Previous version incorrectly displayed some products with a missing underscore in the name.
+  * Bug fix: Product selector now displays correct product names (Previous version incorrectly displayed some products with a missing underscore in the name)
 
 * Tooltips added to many processor GUIs
 
@@ -56,12 +56,12 @@
   * Adds all functionality previously available in SeaDAS 7.5.3.
 * Reproject Tool: 
   * Adds support for masking
-  * Adds capability to use and transfer the valid pixel expression.
+  * Adds capability to use and transfer the valid pixel expression
 * Time Series Tool: 
   * Adds this tool which was previously available in SeaDAS 7.5.3.
 * RGB Image: 
-  * Configuration profiles added for PACE-OCI and HawkEye missions.
-  * RGB toolview now accessible within the toolbars of the main GUI.
+  * Configuration profiles added for PACE-OCI and HawkEye missions
+  * RGB toolview now accessible within the toolbars of the main GUI
 
 
 
@@ -80,8 +80,9 @@
   * Adds SPEXOne files
   * Adds HARP2 L1C files
   * Adds NSIDC files
+  * Better supports and recognizes OCSSW level-3 files
 
-* L2 file reader adds in a few quality masks
+* Level-2 file reader adds in a few quality masks for GUI interface
 
 #### Known Issues
 * none 
