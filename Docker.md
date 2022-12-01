@@ -3,7 +3,7 @@
 
 1. Install Docker Desktop (https://www.docker.com/products/docker-desktop/). 
 
-2. Please make sure that you have created a valid [.netrc file](https://oceancolor.gsfc.nasa.gov/data/download_methods/#netrc) in your home directory ($HOME).
+2. Please make sure that you have created a valid [.netrc file](https://oceancolor.gsfc.nasa.gov/data/download_methods/?tab=download-methods-tab#netrc) in your home directory ($HOME).
 
 3. Under your `$HOME` directory, create the `"ocssw"` and `"seadasClientServerShared"` directories if they don't already exist. (NOTE: You can create these directories anywhere that you have full permission to operate. You have to provide the full path later)
 
