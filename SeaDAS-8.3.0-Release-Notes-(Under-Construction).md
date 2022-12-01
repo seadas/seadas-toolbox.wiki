@@ -1,3 +1,11 @@
+## Release blurb for Software History webpage
+SeaDAS 8.3.0 adds support to the following: PACE-OCI L1C files, SPEXOne files, HARP2 L1C files, NSIDC files, OCSSW level-3 mapped files.  This release adds major revisions to Statistics Tool, masking support to Reproject Tool, restores Time Series Tool (from SeaDAS 7.5.3), fixes L2gen GUI bugs and other minor bugs. This uses a modification of ESA SNAP (version 9.0.3) and ESA S3TBX (version 9.0.3).
+
+
+
+# Release Notes
+
+
 >These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.2.0).
 
 ## Versioning
