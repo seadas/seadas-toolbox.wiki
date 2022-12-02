@@ -27,22 +27,24 @@ SeaDAS 8.3.0 adds support to the following: PACE-OCI L1C files, SPEXOne files, H
 
 #### SeaDAS Processors (OCSSW)
 
-* Processor installation GUI:
-  * Adds MSI_S2A
-  * Adds MSI_S2B
-  * Adds OLCI_S3A
-  * Adds OLCI_S3B
+* Adds GUI processing support for the following missions (sensors):
+    * Adds MSI_S2A
+    * Adds MSI_S2B
+    * Adds OLCI_S3A
+    * Adds OLCI_S3B
 
-* Processing capabilities:
-  * Adds MSI_S2A
-  * Adds MSI_S2B
-
+* Removes AQUARIUS processing support
 
 * L2gen GUI: 
   * Bug fix: "Show Defaults" button now works
   * Bug fix: Product selector now displays correct product names (Previous version incorrectly displayed some products with a missing underscore in the name)
 
+
 * Tooltips added to many processor GUIs
+
+* Bug fix: OCSSW GUI processing now writes to log files in the case where the (~/.seadas8) directory hasn't yet been auto-generated.
+
+ 
 
 
 
