@@ -1,5 +1,5 @@
 ## Release blurb for Software History webpage
-SeaDAS 8.3.0 adds support to the following: PACE-OCI L1C files, SPEXOne files, HARP2 L1C files, NSIDC files, OCSSW level-3 mapped files.  This release adds major revisions to Statistics Tool, masking support to Reproject Tool, restores Time Series Tool (from SeaDAS 7.5.3), uses docker image to facilitate Windows processing, fixes L2gen GUI bugs and other minor bugs.  This uses a modification of ESA SNAP (version 9.0.3) and ESA S3TBX (version 9.0.3).
+SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP2 L1C files, NSIDC files, OCSSW level-3 mapped files), adds major revisions to Statistics Tool, masking support to Reproject Tool, restores Time Series Tool (from SeaDAS 7.5.3), uses docker image to facilitate Windows processing, fixes L2gen GUI bugs and other bugs.  SeaDAS 8.3.0 is now considered to have essentially all the tools/capabilities of it's legacy SeaDAS 7.5.3 (which will no longer be supported).  SeaDAS 8.3.0 uses a modification of ESA SNAP (version 9.0.3) and ESA S3TBX (version 9.0.3).
 
 
 
@@ -59,19 +59,21 @@ SeaDAS 8.3.0 adds support to the following: PACE-OCI L1C files, SPEXOne files, H
 
 #### General
 * Docker image to facilitate Windows processing
+* Put Spectrum View and RGB Image tools into the main default toolbars
 
 #### Tools
 * Statistics Tool (GUI and GPT): 
-  * Adds all functionality previously available in SeaDAS 7.5.3.
+  * Adds all functionality previously available in SeaDAS 7.5.3 (significant modification over SeaDAS 8.2.0 version of this tool)
   * Updated GUI help pages
 * Reproject Tool (GUI and GPT): 
   * Adds support for masking
-  * Adds capability to use and transfer the valid pixel expression
+  * Adds capability to use and transfer the valid pixel expression of the source file
   * Updated GUI help pages
-* Adds Time Series Tool which was previously in SeaDAS 7.5.3 (no new modifications to this tool)
-* RGB Image configuration profiles added for PACE-OCI, HawkEye and VIIRS-JPSS1 missions
-* Put Spectrum View and RGB Image tools into the main default toolbars
-* Added user customizable color scheme band lookup functionality (see updated Color Manipulation GUI help page)
+* Time Series Tool
+  * Adds this tool which was previously in SeaDAS 7.5.3 (no new modifications to this tool)
+* Color Manipulation Tool
+  * RGB Image configuration profiles added for PACE-OCI, HawkEye and VIIRS-JPSS1 missions
+  * Added support for users to create customized color schemes which are auto-applied based on the name of the band/raster (setup involves manual editing of two xml files - see Color Manipulation GUI help page)
 
 
 
@@ -86,14 +88,14 @@ SeaDAS 8.3.0 adds support to the following: PACE-OCI L1C files, SPEXOne files, H
 
 ## Sentinel-3 Toolbox (S3TBX) 9.0.3 - (SeaDAS Modified)
 
-* File Display/Readers
+* File/Sensor Support
   * Adds PACE-OCI L1C files
   * Adds SPEXOne files
   * Adds HARP2 L1C files
   * Adds NSIDC files
-  * Better supports and recognizes OCSSW level-3 files
+  * Adds OCSSW level-3 files (previously these were loaded into SeaDAS as unknown generic files)
 
-* Level-2 file reader adds in a few quality masks for GUI interface
+* Level-2 file reader adds in a few quality masks for GUI interface (previously available in SeaDAS 7.5.3)
 
 * Updated GUI Help "S3TBX About Page" to indicate that this a SeaDAS modified version of S3TBX.  
 
