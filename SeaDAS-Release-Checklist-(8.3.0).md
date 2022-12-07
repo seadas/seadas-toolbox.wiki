@@ -28,7 +28,7 @@ On this page: https://seadas.gsfc.nasa.gov/downloads/ add the following links:
 
 ### Update ocssw images
 
-Upon this page https://seadas.gsfc.nasa.gov/downloads/ with the following images
+Update this page https://seadas.gsfc.nasa.gov/downloads/ with the following images
 
 <img width="649" alt="location" src="https://user-images.githubusercontent.com/825620/206242612-153d2b5d-a5d0-4804-a059-88b29e6a4ed1.png">
 
@@ -38,26 +38,20 @@ Upon this page https://seadas.gsfc.nasa.gov/downloads/ with the following images
 ## Update Main SeaDAS Page
 
 
-https://seadas.gsfc.nasa.gov
+Add following summary announcement to https://seadas.gsfc.nasa.gov 
 
             The latest version of SeaDAS is 8.3.0, which contains SeaDAS Toolbox (version 1.3.0) and Sentinel-3 Toolbox (version 9.0.3).
 
 
 ## Release Notes
 
-* Update
-
-https://seadas.gsfc.nasa.gov/release-notes/
-
-see ...
+Update https://seadas.gsfc.nasa.gov/release-notes/ with the contents of
 https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.0-Release-Notes. (TBD)
 
 
 ## Release History
 
-* Add entry for SeaDAS 8.3.0
-
-https://seadas.gsfc.nasa.gov/history/
+Add following brief announcement to https://seadas.gsfc.nasa.gov/history/
 
         SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP2 L1C files, NSIDC files, OCSSW level-3 mapped files), adds major revisions to Statistics Tool, masking support to Reproject Tool, restores Time Series Tool (from SeaDAS 7.5.3), uses docker image to facilitate Windows processing, fixes L2gen GUI bugs and other bugs. SeaDAS 8.3.0 is now considered to have essentially all the tools/capabilities of it's legacy SeaDAS 7.5.3 (which will no longer be supported). SeaDAS 8.3.0 uses a modification of ESA SNAP (version 9.0.3) and ESA S3TBX (version 9.0.3).
 
