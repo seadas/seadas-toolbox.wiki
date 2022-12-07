@@ -35,7 +35,7 @@ Images TBD
 
 https://seadas.gsfc.nasa.gov
 
-        Text TBD
+            The latest version of SeaDAS is 8.3.0, which contains SeaDAS Toolbox (version 1.3.0) and Sentinel-3 Toolbox (version 9.0.3).
 
 
 ## Release Notes
