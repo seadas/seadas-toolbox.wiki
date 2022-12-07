@@ -4,13 +4,13 @@
 ## Versioning
 
 
-* Set remote SeaDAS Toolbox version
-https://seadas.gsfc.nasa.gov/downloads/SEADAS_TOOLBOX_VERSION.txt
+* Edit this file 
+https://seadas.gsfc.nasa.gov/downloads/SEADAS_TOOLBOX_VERSION.txt (which sets remote SeaDAS Toolbox version):
 
         1.3.0
 
-* Set remote SeaDAS version
-https://seadas.gsfc.nasa.gov/downloads/VERSION.txt
+* Edit this file 
+https://seadas.gsfc.nasa.gov/downloads/VERSION.txt (which sets remote SeaDAS version):
 
         8.3.0
 
@@ -19,16 +19,16 @@ https://seadas.gsfc.nasa.gov/downloads/VERSION.txt
 
 ### Upload installers
 
-* https://seadas.gsfc.nasa.gov/downloads/
+On this page: https://seadas.gsfc.nasa.gov/downloads/ add the following links:
 
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_windows64_installer.exe
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_mac_installer.sh
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_linux64_installer.sh
+1. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_windows64_installer.exe
+2. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_mac_installer.sh
+3. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_linux64_installer.sh
 
 
 ### Update ocssw images
 
-* https://seadas.gsfc.nasa.gov/downloads/
+Upon this page https://seadas.gsfc.nasa.gov/downloads/ with the following images
 
 <img width="649" alt="location" src="https://user-images.githubusercontent.com/825620/206242612-153d2b5d-a5d0-4804-a059-88b29e6a4ed1.png">
 
