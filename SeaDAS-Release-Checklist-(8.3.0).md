@@ -46,7 +46,7 @@ Add following summary announcement to https://seadas.gsfc.nasa.gov
 ## Release Notes
 
 Update https://seadas.gsfc.nasa.gov/release-notes/ with the contents of
-https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.0-Release-Notes. (TBD)
+https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.0-Release-Notes.
 
 
 ## Release History
@@ -91,7 +91,7 @@ https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
 
 
 
-## Creating the GIT Repository Tags (TBD on Versioning)
+## Creating the GIT Repository Tags
 
 ### Tag links
 * https://github.com/seadas/seadas-toolbox/releases/tag/1.3.0 
