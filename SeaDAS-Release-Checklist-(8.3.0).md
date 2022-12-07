@@ -28,10 +28,13 @@ https://seadas.gsfc.nasa.gov/downloads/VERSION.txt
 
 ### Update ocssw images
 
-Images TBD
+<img width="649" alt="location" src="https://user-images.githubusercontent.com/825620/206242612-153d2b5d-a5d0-4804-a059-88b29e6a4ed1.png">
+
+<img width="748" alt="installers" src="https://user-images.githubusercontent.com/825620/206242592-93d361ef-8f10-499b-9fcb-1086eb27432e.png">
 
 
 ## Update Main SeaDAS Page
+
 
 https://seadas.gsfc.nasa.gov
 
