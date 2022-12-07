@@ -12,10 +12,8 @@ Highlights of what's new to SeaDAS 8.3.0:
 * Level3 file reader added
 * Docker Image facilitates Windows processing, 
 * Fixes L2gen GUI bugs and other bugs. 
-
 * SeaDAS 8.3.0 is now considered to have essentially all the tools/capabilities of it's legacy SeaDAS 7.5.3 (which will no longer be supported). 
-
-*SeaDAS 8.3.0 uses a modification of ESA SNAP (version 9.0.3) and ESA S3TBX (version 9.0.3).
+* SeaDAS 8.3.0 uses a modification of ESA SNAP (version 9.0.3) and ESA S3TBX (version 9.0.3).
 
 
 For more details, please visit https://seadas.gsfc.nasa.gov/release-notes/.
