@@ -95,25 +95,25 @@ https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
 ## Creating the GIT Repository Tags (TBD on Versioning)
 
 ### Tag links
-* https://github.com/seadas/seadas-toolbox/releases/tag/1.2.0 
-* https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-8.2.0 
-* https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-8.2.0 
-* https://github.com/senbox-org/s3tbx/releases/tag/SEADAS-8.2.0 
+* https://github.com/seadas/seadas-toolbox/releases/tag/1.3.0 
+* https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-8.3.0 
+* https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-8.3.0 
+* https://github.com/senbox-org/s3tbx/releases/tag/SEADAS-8.3.0 
 
 
 ### Tag commands
 
 *  snap-engine and snap-desktop
-branch SEADAS-8.2.0-SNAP-8.0.9
+branch SEADAS-8.3.0-SNAP-9.0.3
         
-        GIT_COMMITTER_DATE="2022-03-23 13:00" git tag -a SEADAS-8.2.0 -m "Modification of SNAP 8.0.9 which is in SeaDAS 8.2.0 Platform"
+        GIT_COMMITTER_DATE="2022-03-23 13:00" git tag -a SEADAS-8.3.0 -m "Modification of SNAP 9.0.3 which is in SeaDAS 8.3.0 Platform"
 
 * s3tbx
-branch SEADAS-8.2.0-S3TBX-8.0.6-SNAP-8.0.9
+branch SEADAS-8.3.0-S3TBX-9.0.3-SNAP-9.0.3
 
-        GIT_COMMITTER_DATE="2022-03-23 13:00" git tag -a SEADAS-8.2.0 -m "Modification of S3TBX 8.0.6 which is in SeaDAS 8.2.0 Platform"
+        GIT_COMMITTER_DATE="2022-03-23 13:00" git tag -a SEADAS-8.3.0 -m "Modification of S3TBX 9.0.3 which is in SeaDAS 8.3.0 Platform"
 
 * seadas-toolbox
-branch SEADAS-8.2.0-seadas-toolbox-1.2.0-SNAP-8.0.9
+branch SEADAS-8.3.0-seadas-toolbox-1.3.0-SNAP-9.0.3
 
-        GIT_COMMITTER_DATE="2022-03-23 13:00" git tag -a 1.2.0 -m "Released in SeaDAS 8.2.0 Platform which implemented a modification of SNAP 8.0.9"
+        GIT_COMMITTER_DATE="2022-03-23 13:00" git tag -a 1.3.0 -m "Released in SeaDAS 8.3.0 Platform which implemented a modification of SNAP 9.0.3"
