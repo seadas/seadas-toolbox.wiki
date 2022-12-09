@@ -34,6 +34,8 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
     * Adds MSI_S2B
     * Adds OLCI_S3A
     * Adds OLCI_S3B
+    * Adds OLI L8 (collection 2)
+    * Adds OLI_l9
 
 * Removes AQUARIUS processing support
 
@@ -95,11 +97,11 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
   * Adds SPEXOne files
   * Adds HARP2 L1C files
   * Adds NSIDC files
-  * Adds OCSSW level-3 files (previously these were loaded into SeaDAS as unknown generic files)
+  * Adds OCSSW level-3 mapped files (previously these were loaded into SeaDAS as unknown generic files)
 
 * Level-2 file reader adds in a few quality masks for GUI interface (previously available in SeaDAS 7.5.3)
 
-* Updated GUI Help "S3TBX About Page" to indicate that this a SeaDAS modified version of S3TBX.  
+* Updated GUI Help "S3TBX About Page" to indicate that this is a SeaDAS modified version of S3TBX.  
 
 #### Known Issues
 * none 
