@@ -30,7 +30,7 @@ In this documentation the following generic notation is used:
 ### For Linux Users
 
 #### To download SeaDAS:
-1. Download the latest Windows installer file `seadas_{version}_linux_installer.sh` from https://seadas.gsfc.nasa.gov/downloads.  
+1. Download the latest Linux installer file `seadas_{version}_linux_installer.sh` from https://seadas.gsfc.nasa.gov/downloads.  
     * For example: `seadas_8.1.0_linux_installer.sh`.
 
 
@@ -73,7 +73,7 @@ In this documentation the following generic notation is used:
 ### For Mac Users
 
 #### To download SeaDAS:
-1. Download the latest Windows installer file `seadas_{version}_mac_installer.sh` from https://seadas.gsfc.nasa.gov/downloads.  
+1. Download the latest Mac installer file `seadas_{version}_mac_installer.sh` from https://seadas.gsfc.nasa.gov/downloads.  
     * For example: `seadas_8.1.0_mac_installer.sh`.
 
 
