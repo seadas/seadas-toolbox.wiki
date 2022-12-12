@@ -1,5 +1,4 @@
 
-# UNDER CONSTRUCTION
 
 ## Versioning
 
@@ -105,14 +104,14 @@ https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
 *  snap-engine and snap-desktop
 branch SEADAS-8.3.0-SNAP-9.0.3
         
-        GIT_COMMITTER_DATE="2022-03-23 13:00" git tag -a SEADAS-8.3.0 -m "Modification of SNAP 9.0.3 which is in SeaDAS 8.3.0 Platform"
+        GIT_COMMITTER_DATE="2022-12-12 13:00" git tag -a SEADAS-8.3.0 -m "Modification of SNAP 9.0.3 which is in SeaDAS 8.3.0 Platform"
 
 * s3tbx
 branch SEADAS-8.3.0-S3TBX-9.0.3-SNAP-9.0.3
 
-        GIT_COMMITTER_DATE="2022-03-23 13:00" git tag -a SEADAS-8.3.0 -m "Modification of S3TBX 9.0.3 which is in SeaDAS 8.3.0 Platform"
+        GIT_COMMITTER_DATE="2022-12-12 13:00" git tag -a SEADAS-8.3.0 -m "Modification of S3TBX 9.0.3 which is in SeaDAS 8.3.0 Platform"
 
 * seadas-toolbox
 branch SEADAS-8.3.0-seadas-toolbox-1.3.0-SNAP-9.0.3
 
-        GIT_COMMITTER_DATE="2022-03-23 13:00" git tag -a 1.3.0 -m "Released in SeaDAS 8.3.0 Platform which implemented a modification of SNAP 9.0.3"
+        GIT_COMMITTER_DATE="2022-12-12 13:00" git tag -a 1.3.0 -m "Released in SeaDAS 8.3.0 Platform which implemented a modification of SNAP 9.0.3"
