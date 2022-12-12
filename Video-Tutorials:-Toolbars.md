@@ -15,10 +15,23 @@ There's a few lingering disabled tools, but each of these tools will become enab
 
 Now let's take a look at the ARRANGEMENT of the toolbars
 
-If we take a closer look at the top of our SeaDAS GUI in the toolbar zone, we can see 
+If we take a closer look at the top of our SeaDAS GUI in the toolbar zone, we can see notice are many little vertical dotted lines.  These are divider lines which separate our the individual toolbars.  Each toolbar is a grouping of 1 or more tools.  We can see that if there are too many tools to be displayed then a dropdown menu appears in the toolbar.  We can move and arrange these toolbars however we wish.  To do this, click on the dotted divider line and drag the toolbar sideways to it's new placement.  You can even drag it downwards and start a new toolbar row.  When you close SeaDAS and reopen SeaDAS, your new toolbar arrangement will be retained.
+
+Now let's see to SHOW/HIDE the toolbars.
+
+Go to Menu > View > Toolbars and we see a rather large listing of toolbars.  Just select them, or deselect them, and your toolbar zone will be accordingly updated with your toolbar selection.  For a new user, you may wish to temporarily load in all the toolbars and see what's there.  You can hover your mouse over each tool for a tooltip.
+
+RESTORE the toolbars to factory settings
+
+Now that we've loaded the whole mess toolbars into SeaDAS, we are faced with the situation that SeaDAS remembers and saves this setting.  So if you want to go back to the factory settings of the toolbar display, which toolbars are displayed and in what order, there is a way.  But it does need to be done in a command line terminal.   To do this, we need to close SeaDAS and then delete the following file: /.seadas8/config/Toolbars/Standard.xml.  This file stores all the metadata regarding our toolbar setup preferences.  Once we delete the file, then when we reopen SeaDAS the toolbars will be the default settings.
+
+WRAPUP points and SeaDAS vs SNAP
+
+Okay now you should have a good grasp on what toolbars are and how you can customize your SeaDAS application with them.  One thing to point out is that although we can move around the toolbar grouping of tools, we cannot rearrange the tools within a particular toolbar.  Also, if you are a SNAP user, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS.  But the toolbar concept is the same, and for the most part, each toolbar icon points to the same respective tool.
 
 
 
 
 
-There's a lot of tools available which do not by default appear here, but your displayed set of toolbar is customizable.
+
+
