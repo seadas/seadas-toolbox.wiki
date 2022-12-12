@@ -1,6 +1,4 @@
-UNDER CONSTRUCTION
-
-Release Date: 
+Release Date: Dec 12, 2022
 
 We are pleased to announce the release of SeaDAS 8.3.0.
 
