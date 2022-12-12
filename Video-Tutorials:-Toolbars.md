@@ -27,7 +27,7 @@ Now that we've loaded the whole mess toolbars into SeaDAS, we are faced with the
 
 WRAPUP points and SeaDAS vs SNAP
 
-Okay now you should have a good grasp on what toolbars are and how you can customize your SeaDAS application with them.  One thing to point out is that although we can move around the toolbar grouping of tools, we cannot rearrange the tools within a particular toolbar.  Also, if you are a SNAP user, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS.  But the toolbar concept is the same, and for the most part, each toolbar icon points to the same respective tool.
+Okay now you should have a good grasp on what toolbars are and how you can customize your SeaDAS application with them.  One thing to point out is that although we can move around the toolbar grouping of tools, we cannot rearrange the tools within a particular toolbar.  Also, if you are a SNAP user, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS.  But the toolbar concept is the same, and for the most part, each toolbar icon points to the same respective tool (although in some cases SeaDAS may have a revised or modified version of the SNAP equivalent tool).
 
 
 
