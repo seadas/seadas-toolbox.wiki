@@ -1,4 +1,3 @@
-# * UNDER CONSTRUCTION DRAFT *
 
 # Release blurb for Software History webpage
 SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP2 L1C files, NSIDC files, OB.DAAC level-3 mapped files), adds major revisions to Statistics Tool, masking support to Reproject Tool, restores Time Series Tool (from SeaDAS 7.5.3), uses docker image to facilitate Windows processing, fixes L2gen GUI bugs and other bugs.  SeaDAS 8.3.0 is now considered to have essentially all the tools/capabilities of it's legacy SeaDAS 7.5.3 (which will no longer be supported).  SeaDAS 8.3.0 uses a modification of ESA SNAP (version 9.0.3) and ESA S3TBX (version 9.0.3).
@@ -11,7 +10,7 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 >These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.2.0).
 
 ## Versioning
-* Release Date: ?
+* Release Date: Dec 12, 2022
 * SeaDAS Toolbox 1.3.0
 * SeaDAS Platform 8.3.0 
   * Modification of ESA SNAP 9.0.3 
