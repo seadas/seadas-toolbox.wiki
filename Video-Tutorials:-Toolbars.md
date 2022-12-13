@@ -1,3 +1,6 @@
+Do you have any tools in SeaDAS which you find you need to frequently use, but you keep having to spend time digging and snaking through tiers of a organized menu structure to get at them, or you simply keep forgetting where they are buried.  I'm going to show you in this video how to use SeaDAS Toolbars to help you put the tools you need right here conveniently accessible at the top of your application.
+
+
 SeaDAS GUI Layout (Part 1): Toolbars
 
 SeaDAS tools can be accessed in several ways, either through the menu, through a text-search query, or through toolbars.  Toolbars (located up here) are essentially icon clickable shortcuts to the individual tools.  The tools which you see here (displayed by default) are merely what the designers of SeaDAS and the NASA Ocean Ecology lab have selected as the most useful, most commonly used tools that the SeaDAS user might use.  But there's plenty of tools not shown by default and every user is unique.  You may come to have your own favorite or most commonly used tools not shown here, or perhaps some of these default tools are just clutter for you taking up your working space real estate.  So let's dive in and see how the toolbars function and how you might custom tailor your SeaDAS toolbars.
