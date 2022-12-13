@@ -47,7 +47,7 @@ Now you should have a good grasp on what SeaDAS toolbars are and how you can use
 
 
 
-Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video.  Comments are disabled but you can seek further help on the SeaDAS user community forum.
+Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video.  YouTube comments are disabled on this channel, but you can seek further help on the SeaDAS user community forum.
 
 
 
