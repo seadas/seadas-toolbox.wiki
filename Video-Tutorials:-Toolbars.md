@@ -31,7 +31,9 @@ Okay now you should have a good grasp on what toolbars are and how you can custo
 
 
 
+* Not every tool in SeaDAS has an access point within the one of the toolbars.  Some tools are only found in the Menu or via the text-search tool.
 
+* Check description below of this video for links to the SeaDAS web page and the help forum and any addendum notes.
 
 
 
