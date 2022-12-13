@@ -1,6 +1,6 @@
-Do you have any tools in SeaDAS which you find you need to frequently use, but you keep having to spend time digging and snaking through tiers of a organized menu structure to get at them, or you simply keep forgetting where they are buried.  In this video, dI'm going to show you how to make use SeaDAS Toolbars to help you put the tools you need right here where you need them, conveniently accessible at the top of your application.
+Do you have any tools in SeaDAS which you find you need to frequently use, but you keep having to spend time snaking through tiers of a organized menu structure to get at them, or you simply keep forgetting where they are located.  In this video, I'm going to show you how to make use SeaDAS Toolbars to help you put the tools you need right here where you need them, conveniently accessible at the top of your application.
 
-Hey this is Danny Knowles, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we help you give you science quality data of our planet and give you the tools and resources to process, understand and analyze the data.
+Hey this is Danny Knowles, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we help give you science quality satellite data of our planet and give you the tools and resources to process, understand and analyze the data right on your own personal laptops and work computers.
 
 SeaDAS GUI Layout (Part 1): Toolbars
 
