@@ -58,6 +58,8 @@ Add following brief announcement to https://seadas.gsfc.nasa.gov/history/
 
 ## Help Pages
 
+* Update command line help for SeaDAS processors in GUI
+* Update the install_ocssw.png file in install_ocssw help page
 * Update with 8.3.0 Help
 
 https://seadas.gsfc.nasa.gov/help/
