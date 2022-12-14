@@ -8,7 +8,7 @@ Do you have any tools in SeaDAS which you frequently use, but you keep having to
 
 Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we help give you science quality data of our planet and give you the tools you need to process and analyze the data right on your own personal laptops and computers.
 
-## SeaDAS TOOLBARS OVERVIEW and ADDED POINTS ON HOW IT HELPS THE USER
+## SeaDAS TOOLBARS and ADDED POINTS ON HOW THEY HELP THE USER
 
 So SeaDAS tools can be accessed in several ways, either through the menu system, through a text-search query, or through toolbars.  Toolbars are essentially groupings of icon clickable shortcuts to the individual tools.  The toolbars which you see here (displayed by default) are merely what the designers of SeaDAS have selected as the most commonly used tools for the general SeaDAS user.  But there's plenty of tools NOT displayed by default and every user IS unique.  Maybe the tools which you often use are not shown here, or perhaps some of these default tools are tools you don't use are just clutter for you taking up your working space.  Let's dive in and see how the toolbars function and if you stick around to the end of the video I'm going to show you how you can create your own PERSONAL customized toolbars.
 
