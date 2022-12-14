@@ -1,10 +1,12 @@
-
+## WHY THE USER WOULD WANT TO VIEW THIS VIDEO
 
 Do you have any tools in SeaDAS which you frequently use, but you keep having to navigate through menu dropdowns to get at them, or you simply keep forgetting where the tools you need are located.  In this video, I'm going to show you how to use SeaDAS Toolbars and fully customize them to help you put the tools you need right where you need them, conveniently accessible at the top of your application.
 
+## WHO WE ARE
+
 Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we help give you science quality data of our planet and give you the tools you need to process and analyze the data right on your own personal laptops and computers.
 
-## SeaDAS TOOLBARS
+## SeaDAS TOOLBARS OVERVIEW and ADDED POINTS ON HOW IT HELPS THE USER
 
 So SeaDAS tools can be accessed in several ways, either through the menu system, through a text-search query, or through toolbars.  Toolbars are essentially groupings of icon clickable shortcuts to the individual tools.  The toolbars which you see here (displayed by default) are merely what the designers of SeaDAS have selected as the most commonly used tools for the general SeaDAS user.  But there's plenty of tools NOT displayed by default and every user IS unique.  Maybe the tools which you often use are not shown here, or perhaps some of these default tools are tools you don't use are just clutter for you taking up your working space.  Let's dive in and see how the toolbars function and if you stick around to the end of the video I'm going to show you how you can create your own PERSONAL customized toolbars.
 
@@ -30,7 +32,7 @@ I will point out that you can in fact turn off ALL the toolbars and completely c
 
 
 ## RESETTING the TOOLBARS
-Now that we've blown away the toolbars, let's go ahead and reset them to their original factory setup.  To do this, just right-click in the toolbar zone, and select "Reset Toolbars" and we are back.
+Now that we've blown away the toolbars, let's go ahead and restore them to their original factory setup.  To do this, just right-click in the toolbar zone, and select "Reset Toolbars" and we are back.
 
 
 ## TOOLBAR TOOL ENABLEMENT
@@ -49,7 +51,7 @@ There ARE a few lingering disabled tools, but each of these tools will become en
 
 
 ## CUSTOMIZING TOOLBARS
-Okay now comes the kicker.  You can customize these toolbars and even make your OWN custom toolbar.  Let's see how.  Right-click here and select "Customize".  Okay well we are in the right place.  What you see in this window is a listing of all the tools available to the toolbars which have associated icons.  They may be organized here in a slightly different structure than your actual toolbars or even than your menu system, but regardless they are all here.
+Okay now comes the kicker, the icing on top.  You can customize these toolbars and even make your OWN custom toolbar.  Let's see how.  Right-click here and select "Customize".  Okay well we are in the right place.  What you see in this window is a listing of all the tools available to the toolbars which have associated icons.  They may be organized here in a slightly different structure than your actual toolbars or even than your menu system, but regardless they are all here.
 
 While this tool is open, I am capable of moving icons within a toolbar or even moving them to another toolbar.  Let's move the Statistics tool to the front of the Analysis Toolbar.   Now let's throw all our Geometry drawing tools into the main Geometry Toolbar.  You'll notice that this leaves some empty toolbars, but when I close this tool those toolbars actually go away.
 
