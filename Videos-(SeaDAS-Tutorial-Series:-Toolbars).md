@@ -1,3 +1,5 @@
+# SCRIPT
+
 ## WHY THE USER WOULD WANT TO VIEW THIS VIDEO
 
 Do you have any tools in SeaDAS which you frequently use, but you keep having to navigate through menu dropdowns to get at them, or you simply keep forgetting where the tools you need are located.  In this video, I'm going to show you how to use SeaDAS Toolbars and fully customize them to help you put the tools you need right where you need them, conveniently accessible at the top of your application.
@@ -67,7 +69,7 @@ So that's it on SeaDAS toolbars.  I will point out, that NOT every tool availabl
 Now you should have a good grasp on what SeaDAS toolbars are and how you can use them to customize your SeaDAS application.  Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video which we may add subsequent to the publication of this video.  YouTube comments are disabled on this channel, but you can seek further help and report any issues on the SeaDAS user community forum.  Click subscribe and the notification bell to stay informed as we will be releasing new video content on this channel.
 
 
-
+# YouTube Title and Decription
 
 ## Video Title  
 SeaDAS Tutorial Series: Toolbars
