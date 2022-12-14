@@ -2,12 +2,12 @@ Do you have any tools in SeaDAS which you frequently use, but you keep having to
 
 Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we help give you science quality satellite data of our planet and give you the tools and resources you need to process and analyze the data right on your own personal laptops and computers.
 
-So SeaDAS tools can be accessed in several ways, either through the menu, through a text-search query, or through toolbars.  Toolbars are essentially groupings of icon clickable shortcuts to the individual tools.  The tools which you see here (displayed by default) are merely what the designers of SeaDAS have selected as the most commonly used tools for the general SeaDAS user.  But there's plenty of tools NOT displayed by default and every user IS unique.  You may come to have your own favorite or most commonly used tools not shown here, or perhaps some of these default tools are just clutter for you taking up your working space real estate.  So let's dive in and see how the toolbars function and if you stick around to the end of the video I'm going to show you how you can create your own PERSONAL customized toolbars.
+So SeaDAS tools can be accessed in several ways, either through the menu system, through a text-search query, or through toolbars.  Toolbars are essentially groupings of icon clickable shortcuts to the individual tools.  The toolbars which you see here (displayed by default) are merely what the designers of SeaDAS have selected as the most commonly used tools for the general SeaDAS user.  But there's plenty of tools NOT displayed by default and every user IS unique.  Maybe the tools which you often use are not shown here, or perhaps some of these default tools are tools you don't use are just clutter for you taking up your working space.  Let's dive in and see how the toolbars function and if you stick around to the end of the video I'm going to show you how you can create your own PERSONAL customized toolbars.
 
 
 TOOLBAR TOOLTIPS
 
-So each tool has an icon indicating the tool, and if you hover over the icon you can see the tooltips telling you which tool it is.  
+Each tool has an icon indicating the tool, and if you hover over the icon you can see the tooltips telling you which tool it is.  
 
 TOOLBAR ARRANGEMENT
 
@@ -18,11 +18,11 @@ Before we go too much farther, I will point out that SeaDAS WILL remember your l
 
 TOOLBAR SHOW/HIDE
 
-As I mentioned there are other toolbars NOT shown by default.  To get at these we can go to the Menu > View > Toolbars and we see a rather large listing of toolbars which we can toggle ON/OFF.  However a quicker access to this feature is to just right-click in the toolbar zone and we get this menu.  So let's turn on a couple and turn off a couple of toolbars and move them around a little bit.
+As I mentioned there are other toolbars NOT shown by default.  To get at these we can go to the Menu > View > Toolbars and we see a rather large listing of toolbars which we can toggle ON/OFF.  However a quicker access to this feature is to just right-click in the toolbar zone and we get this menu.  So let's turn on a couple and turn off a couple of toolbars and move them around a little bit.  
 
 
 NO TOOLBARS
-I will point out that you can in fact turn off ALL the toolbars and completely clearup this area as useable real estate.  This is kinda nice, But then you would need to access your tools through the Menu or text-search feature, so I prefer the toolbars.
+I will point out that you can in fact turn off ALL the toolbars and completely clear up this area as useable real estate.  This is kinda nice, But then you would need to access your tools through the Menu or text-search feature, so I prefer the toolbars.
 
 
 RESETTING the TOOLBARS
@@ -44,6 +44,8 @@ Now let's double-click the "chlor_a" band to open a View Window.  NOW we see alm
 There ARE a few lingering disabled tools, but each of these tools will become enabled if the context and scenario is right.
 
 
+CUSTOMIZING TOOLBARS
+Okay now comes the kicker.  You can customize these toolbars and even make your OWN custom toolbar.  Let's see how.  Right-click here and select "Customize".  Okay well we are in the right place.
 
 
 
@@ -60,9 +62,11 @@ There ARE a few lingering disabled tools, but each of these tools will become en
 
 
 
-Also important to note is that NOT every tool in SeaDAS has an access point within the one of the toolbars.  Some tools are only found in the Menu or via the text-search tool.
 
-So what happens if we want to RESTORE the toolbars arrangement back to the original default factory settings.  At present there is no GUI based way of doing this, but you can do this if you are familiar with basic command line operations.   Simply open a terminal window and delete the following file: ~/.seadas8/config/Toolbars/Standard.xml.  This file stores all the metadata regarding our toolbar setup preferences.  Once we delete the file, then when we reopen SeaDAS, the toolbars will be back to their default settings.
+I will point out, that NOT every tool available in SeaDAS has an access point within the one of the toolbars.  Some tools are only found in the Menu or via the text-search tool.
+
+
+
 
 WRAPUP points and SeaDAS vs SNAP
 
