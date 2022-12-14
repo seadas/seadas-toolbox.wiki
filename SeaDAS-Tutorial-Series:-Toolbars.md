@@ -1,4 +1,4 @@
-## Title  SeaDAS Tutorial Series: Toolbars
+
 
 Do you have any tools in SeaDAS which you frequently use, but you keep having to navigate through menu dropdowns to get at them, or you simply keep forgetting where the tools you need are located.  In this video, I'm going to show you how to use SeaDAS Toolbars and fully customize them to help you put the tools you need right where you need them, conveniently accessible at the top of your application.
 
@@ -67,6 +67,8 @@ Now you should have a good grasp on what SeaDAS toolbars are and how you can use
 
 
 
+## Video Title  
+SeaDAS Tutorial Series: Toolbars
 
 ## Video Description:
 This video shows how to make use SeaDAS Toolbars and fully customize them to put the tools you need right where you need them, conveniently accessible at the top of your application.
