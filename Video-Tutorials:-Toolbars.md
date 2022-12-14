@@ -45,52 +45,25 @@ There ARE a few lingering disabled tools, but each of these tools will become en
 
 
 CUSTOMIZING TOOLBARS
-Okay now comes the kicker.  You can customize these toolbars and even make your OWN custom toolbar.  Let's see how.  Right-click here and select "Customize".  Okay well we are in the right place.
+Okay now comes the kicker.  You can customize these toolbars and even make your OWN custom toolbar.  Let's see how.  Right-click here and select "Customize".  Okay well we are in the right place.  What you see in this window is a listing of all the tools available to the toolbars which have associated icons.  They may be organized here in a slightly different structure than your actual toolbars or even than your menu system, but regardless they are all here.
+
+While this tool is open, I am capable of moving icons within a toolbar or even moving them to another toolbar.  Let's move the Statistics tool to the front of the Analysis Toolbar.   Now let's throw all our Geometry drawing tools into the main Geometry Toolbar.  You'll notice that this leaves some empty toolbars, but when I close this tool those toolbars actually go away.
+
+I can completely remove a tool from the toolbar by dragging it into the "Customize" window.  It goes to some preassigned location in the window.  It's here.  So I removed all the Geometry drawing tools.  Vice-versa I can drag them back out to a toolbar.  I can even place the same tool in multiple toolbars.
+
+PERSONAL CUSTOM TOOLBAR
+Now as promise, let's see how to make our own personal custom toolbar.  Perhaps it's a set of our favorite tools, or tools related to a particular project.  Select "New Toolbar" and let's call it "Favorites".  Perhaps even close out all the other toolbars.
+
+WRAPUP
+
+So that's it on SeaDAS toolbars.  I will point out, that NOT every tool available in SeaDAS has an access point within the one of the toolbars.  Some tools are ONLY found in the Menu or via the text-search tool.  Also if you are a user of the SNAP application, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS settings.  But the toolbar concept is the same.
+
+Now you should have a good grasp on what SeaDAS toolbars are and how you can use them to customize your SeaDAS application.  Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video.  YouTube comments are disabled on this channel, but you can seek further help and report any issues on the SeaDAS user community forum.  Click subscribe and the notification bell to stay informed as we will be releasing new video content on this channel.
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-I will point out, that NOT every tool available in SeaDAS has an access point within the one of the toolbars.  Some tools are only found in the Menu or via the text-search tool.
-
-
-
-
-WRAPUP points and SeaDAS vs SNAP
-
-To wrap things up I'd like to point out that if you are a user of the SNAP application, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS.  But the toolbar concept is the same, each toolbar icon points to the same respective tool (although in some cases SeaDAS may have a revised or modified version of the SNAP equivalent tool).
-
- 
-
-
-Now you should have a good grasp on what SeaDAS toolbars are and how you can use them to customize your SeaDAS application.  
-
-
-
-
-Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video.  YouTube comments are disabled on this channel, but you can seek further help on the SeaDAS user community forum.
-
-
-
-So what can we do?  I'm gonna show you that we can move these toolbars around, customize them, and even make our own personal customized toolbars.
-
-
-
-
-We can see that if there are too many tools to be displayed then a dropdown menu appears in the toolbar.  
-
-
+Help Description:
 If you drag around a lot of toolbars, it is possible you can experience a quirky screen repaint issue where your toolbars seemly disappear, but don't worry, they are actually still there, just drag around a toolbar and everything will refresh or you can close and reopen SeaDAS and everything will be refreshed.
 
