@@ -75,7 +75,7 @@ Now you should have a good grasp on what SeaDAS toolbars are and how you can use
 SeaDAS Tutorial Series: Toolbars
 
 ## Video Description:
-This video shows how to make use SeaDAS Toolbars and fully customize them to put the tools you need right where you need them, conveniently accessible at the top of your application.
+This video shows how to use SeaDAS Toolbars and fully customize them to put the tools you need right where you need them, conveniently accessible at the top of your application.
 
 SeaDAS Version (as of this video): 8.3.0
 
