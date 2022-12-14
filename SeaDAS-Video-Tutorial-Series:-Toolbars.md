@@ -2,7 +2,7 @@
 
 Do you have any tools in SeaDAS which you frequently use, but you keep having to navigate through menu dropdowns to get at them, or you simply keep forgetting where the tools you need are located.  In this video, I'm going to show you how to use SeaDAS Toolbars and fully customize them to help you put the tools you need right where you need them, conveniently accessible at the top of your application.
 
-Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we help give you science quality data of our planet and give you the tools and resources you need to process and analyze the data right on your own personal laptops and computers.
+Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we help give you science quality data of our planet and give you the tools you need to process and analyze the data right on your own personal laptops and computers.
 
 ## SeaDAS TOOLBARS
 
