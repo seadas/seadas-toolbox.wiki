@@ -32,7 +32,7 @@ Before we go too much farther, I will point out that SeaDAS WILL remember your l
 As I mentioned there are other toolbars NOT shown by default.  To get at these we can go to the Menu > View > Toolbars and we see a rather large listing of toolbars which we can toggle ON/OFF.  However a quicker access to this feature is to just right-click in the toolbar zone and we get this menu.  So let's turn on a couple and turn off a couple of toolbars and move them around a little bit.  
 
 
-### "ALL the TOOLBARS"
+### "ALL THE TOOLBARS"
 You could turn on all the toolbars, just for a look see, but this is a lot.
 
 
