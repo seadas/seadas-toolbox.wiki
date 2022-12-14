@@ -6,13 +6,13 @@ Do you have any tools in SeaDAS which you frequently use, but you keep having to
 
 ## WHO WE ARE
 
-Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we help give you science quality data of our planet and give you the tools you need to process and analyze the data right on your own personal laptops and computers.
+Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we give you science quality data of our planet and give you the tools you need to process and analyze the data right on your own personal laptops and computers.
 
 ## FEATURE OVERVIEW and ADDED POINTS ON HOW THIS WILL HELP THE USER
 
 ### "SeaDAS TOOLBARS"
 
-So SeaDAS tools can be accessed in several ways, either through the menu system, through a text-search query, or through toolbars.  Toolbars are essentially groupings of icon clickable shortcuts to the individual tools.  The toolbars which you see here (displayed by default) are merely what the designers of SeaDAS have selected as the most commonly used tools for the general SeaDAS user.  But there's plenty of tools NOT displayed by default and every user IS unique.  Maybe the tools which you often use are not shown here, or perhaps some of these default tools are tools you don't use are just clutter for you taking up your working space.  Let's dive in and see how the toolbars function and if you stick around to the end of the video I'm going to show you how you can create your own PERSONAL customized toolbars.
+So SeaDAS tools has many tools and they can be accessed in several ways, either through the menu system, through a text-search query, or through toolbars.  Toolbars are essentially groupings clickable icon shortcuts to the individual tools.  The toolbars which you see here (displayed by default) are merely what the designers of SeaDAS have selected as the most commonly used tools for a general SeaDAS user.  But there's plenty of tools NOT displayed by default and every user IS unique.  Maybe the tools which you often use are NOT shown here, or perhaps some of these default tools are tools you don't use and are just clutter for you taking up your working space.  Let's dive in and see how the SeaDAS toolbars function and if you stick around to the end of the video I'm going to show you how you can create your own  customize toolbars.
 
 ## CONTENT
 
@@ -22,14 +22,14 @@ Each tool has an icon indicating the tool, and if you hover over the icon you ca
 
 ### "TOOLBAR ARRANGEMENT"
 
-If we take a closer look, we notice little vertical dotted lines.  These are divider lines which separate out the individual toolbar groupings.  If we click and hold the line, we can drag the toolbar to a new location, we can even drag it downwards and start a new toolbar row.
+If we take a closer look, we notice little vertical dotted lines.  These are divider lines which separate out the individual toolbar groupings.  If we click and hold on the line, we can drag the toolbar to a new location, we can even drag it sideways or even downwards to start a new toolbar row.
 
 Before we go too much farther, I will point out that SeaDAS WILL remember your latest toolbar arrangement and if you close and reopen SeaDAS it will retain your most recent toolbar arrangement.  You can reset the toolbars back to their factory specs as I will show you later in this video.
 
 
 ### "TOOLBAR SHOW/HIDE"
 
-As I mentioned there are other toolbars NOT shown by default.  To get at these we can go to the Menu > View > Toolbars and we see a rather large listing of toolbars which we can toggle ON/OFF.  However a quicker access to this feature is to just right-click in the toolbar zone and we get this menu.  So let's turn on a couple and turn off a couple of toolbars and move them around a little bit.  
+As I mentioned there are many toolbars NOT shown by default.  To get at these we can go to the Menu > View > Toolbars and we see a rather large listing of toolbars which we can toggle ON/OFF.  However a quicker access, more convenient access to this menu listing is to just right-click in the toolbar zone and we get this same Toolbar menu.  So let's turn on a couple and turn off a couple of toolbars and move them around a little bit.  
 
 
 ### "ALL THE TOOLBARS"
@@ -37,7 +37,7 @@ You could turn on all the toolbars, just for a look see, but this is a lot.
 
 
 ### "NO TOOLBARS"
-Conversely, you could turn off ALL the toolbars and completely clear up this area as useable real estate.  This is kinda nice, but then you would need to access your tools through the Menu or text-search feature, so I personally prefer having the toolbars.
+Conversely, you could turn off ALL the toolbars and completely clear up this area to make it usable real estate.  This is kinda nice, but then you would need to access your tools through the Menu or text-search feature, so I personally prefer having the toolbars.
 
 
 ### "RESTORING the TOOLBARS"
@@ -48,13 +48,13 @@ Now that we've blown away the toolbars, let's go ahead and restore them to their
 
 Okay you might ask yourself "Well why are some of my toolbar tool icons greyed out?"  This simply means that we haven't selected or activated a particular object, be it a file, a band, a View Window, or some other condition which the tool utilizes and requires.  
 
-Let me illustrate how this works.  I have 2 files loaded with no image view window open.  Let me deselect the file and now I have nothing selected.  Almost everything is greyed out.  We do see a few tools available.  These particular tools are very stand-alone and don't rely on anything being currently loaded into SeaDAS.
+Let me illustrate how this works.  I have 2 files loaded with no image view window open.  Let me deselect the file and now I have nothing selected.  Almost everything is greyed out.  We do see a few tools available.  These particular tools are stand-alone and don't rely on anything being currently loaded into SeaDAS.
 
 Now let's select a file (by clicking on it).  We see more toolbar icons have become enabled.  These tools operate on a file loaded into SeaDAS.  By selecting the file, I tell SeaDAS which file the tool will be operating on.
 
-Let's double click the file and unwind it's directory and select the chlor_a band.  Notice that the "Filter Band" tool just became active.  This tool operates on a particular selected band applying a filter to that input band.
+Let's double click the file and unwind it's directory and select the chlor_a band.  Notice that the "Filter Band" tool just became active.  This tool operates on a selected band applying a filter to that input band.
 
-Now let's double-click the "chlor_a" band to open a View Window.  NOW we see almost all the toolbar icons have become enabled.  The ones which just became enabled are tools which act on a View Window.
+Now let's double-click the "chlor_a" band to open a View Window.  NOW we see almost all the toolbar icons have become enabled.  The ones which just became enabled are tools which act on a View Window.  If I have multiple View Windows open then whichever View Window that I have currently selected is the one that the tool will be acting on.
 
 There ARE a few lingering disabled tools, but each of these tools will become enabled if the context and scenario is right.
 
