@@ -67,5 +67,17 @@ Now you should have a good grasp on what SeaDAS toolbars are and how you can use
 
 
 ## Video Description:
-If you drag around a lot of toolbars, it is possible you can experience a quirky screen repaint issue where your toolbars seemly disappear, but don't worry, they are actually still there, just drag around a toolbar and everything will refresh or you can close and reopen SeaDAS and everything will be refreshed.
+This video shows how to make use SeaDAS Toolbars and fully customize them to put the tools you need right where you need them, conveniently accessible at the top of your application.
+
+SeaDAS Version (as of this video): 8.3.0
+
+SeaDAS Website: https://seadas.gsfc.nasa.gov
+NASA Ocean Color Website: https://oceancolor.gsfc.nasa.gov
+
+
+Video Addendum (Jan 4, 2023): Possible minor bug scenarios (as of SeaDAS 8.3.0):
+
+1. If you drag around a lot of toolbars, it is possible you can experience a quirky screen repaint issue where your toolbars seemly disappear.  They are actually still there, just drag around any toolbar and everything will refresh or you can close and reopen SeaDAS and everything will be refreshed.
+
+2. If you drag a toolbar to create a new row and you then use the "Customize" tool such that you empty out that toolbar causing it to delete, it may still have a phantom indicator that it still occupies the row, possibly causing an empty toolbar row.  The rows are managed in the file ~/.seadas8/config/Toolbars/Standard.xml so you can fix this scenario by closing SeaDAS and editing this file accordingly.
 
