@@ -1,3 +1,5 @@
+## Title  SeaDAS Tutorial Series: Toolbars
+
 Do you have any tools in SeaDAS which you frequently use, but you keep having to navigate through menu dropdowns to get at them, or you simply keep forgetting where the tools you need are located.  In this video, I'm going to show you how to use SeaDAS Toolbars and fully customize them to help you put the tools you need right where you need them, conveniently accessible at the top of your application.
 
 Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we help give you science quality data of our planet and give you the tools and resources you need to process and analyze the data right on your own personal laptops and computers.
@@ -60,7 +62,7 @@ Now as promise, let's see how to make our own personal custom toolbar.  Perhaps 
 
 So that's it on SeaDAS toolbars.  I will point out, that NOT every tool available in SeaDAS has an access point within the one of the toolbars.  Some tools are ONLY found in the Menu or via the text-search tool.  Also if you are a user of the SNAP application, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS settings.  But the toolbar concept is the same.
 
-Now you should have a good grasp on what SeaDAS toolbars are and how you can use them to customize your SeaDAS application.  Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video.  YouTube comments are disabled on this channel, but you can seek further help and report any issues on the SeaDAS user community forum.  Click subscribe and the notification bell to stay informed as we will be releasing new video content on this channel.
+Now you should have a good grasp on what SeaDAS toolbars are and how you can use them to customize your SeaDAS application.  Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video which we may add subsequent to the publication of this video.  YouTube comments are disabled on this channel, but you can seek further help and report any issues on the SeaDAS user community forum.  Click subscribe and the notification bell to stay informed as we will be releasing new video content on this channel.
 
 
 
