@@ -65,7 +65,7 @@ I can completely remove a tool from the toolbar by dragging it into the "Customi
 ### "PERSONAL CUSTOM TOOLBAR"
 Now as promise, let's see how to make our own personal custom toolbar.  Perhaps it's a set of our favorite tools, or tools related to a particular project.  Select "New Toolbar" and let's call it "Favorites".  Perhaps even close out all the other toolbars.
 
-### "WRAPUP"
+## WRAPUP
 
 So that's it on SeaDAS toolbars.  I will point out, that NOT every tool available in SeaDAS has an access point within the one of the toolbars.  Some tools are ONLY found in the Menu or via the text-search tool.  Also if you are a user of the SNAP application, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS settings.  But the toolbar concept is the same.
 
