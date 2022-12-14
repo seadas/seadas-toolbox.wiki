@@ -32,8 +32,12 @@ Before we go too much farther, I will point out that SeaDAS WILL remember your l
 As I mentioned there are other toolbars NOT shown by default.  To get at these we can go to the Menu > View > Toolbars and we see a rather large listing of toolbars which we can toggle ON/OFF.  However a quicker access to this feature is to just right-click in the toolbar zone and we get this menu.  So let's turn on a couple and turn off a couple of toolbars and move them around a little bit.  
 
 
+### "ALL the TOOLBARS"
+You could turn on all the toolbars, just for a look see, but this is a lot.
+
+
 ### "NO TOOLBARS"
-I will point out that you can in fact turn off ALL the toolbars and completely clear up this area as useable real estate.  This is kinda nice, But then you would need to access your tools through the Menu or text-search feature, so I prefer the toolbars.
+Conversely, you could turn off ALL the toolbars and completely clear up this area as useable real estate.  This is kinda nice, but then you would need to access your tools through the Menu or text-search feature, so I personally prefer having the toolbars.
 
 
 ### "RESTORING the TOOLBARS"
