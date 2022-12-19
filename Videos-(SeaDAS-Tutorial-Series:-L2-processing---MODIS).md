@@ -5,41 +5,25 @@ TBD
 
 ## WHY THE USER WOULD WANT TO VIEW THIS VIDEO
 
-Are there geophysical products you would like to have in a level-2 file, which are NOT in the standard level-2 NASA OB.DAAC files?  Or would you prefer certain level-2 flags be fine-tuned based on less aggressive or even more aggressive thresholds?  Or would you perhaps prefer a different atmospheric correction algorithm be applied, or even no atmospheric correction be applied at all?  Or would you like to precisely reproduce on your own computer, the standard level-2 NASA OB.DAAC files from the source raw level1 satellite data, with the same algorithms and atmospheric correction applied, using the same NASA software as that which created the OB.DAAC files.   In this video I'm going to show you how you can do all this and more with SeaDAS.
+Are there geophysical products you would like to have in a level-2 file, which are NOT in the standard level-2 NASA OB.DAAC files?  Would you prefer certain level-2 flags be fine-tuned based on less aggressive or even more aggressive thresholds?  Would you perhaps prefer a different atmospheric correction algorithm be applied, or even no atmospheric correction be applied at all?  In this video I'm going to show you how you can do all this and more by using the SeaDAS level-2 processing tools.
 
 
 ## WHO WE ARE
 
-Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we give you science quality data of our planet and give you the tools you need to process and analyze the data right on your own personal laptops and computers.
+Hey this is Danny, one of the designers of SeaDAS here are at the NASA, Ocean Ecology Lab, where we give you science quality data of our planet and give you the tools you need to process and analyze the data right on your own personal laptops and computers.
+
 
 ## FEATURE OVERVIEW and ADDED POINTS ON HOW THIS WILL HELP THE USER
 
-The heart and soul of SeaDAS is it's capability to process any number of satellite missions (all of which have their own unique data formats) into a uniform format level-2 file which contains geophysical products with quality flags.  SeaDAS applies the same atmospheric correction
+The heart and soul of SeaDAS is it's capability to process level1 (or raw) data files of any number of satellite missions (each of which have their own unique data formats) into uniform format level-2 files which contain geophysical products and quality control flags.  The level-2 files available on the NASA OB.DAAC are in fact created by the same software contained in SeaDAS, the same atmospheric correction, the same algorithms, the same processing options.  In this video I will get you started, or better informed, on processing files to level-2 and give you some insight into the multitude of geophysical products and processing options available to you in SeaDAS.  
 
-In this video I'm going to give you a general overview of using SeaDAS to process satellite file to level-2 files.  In future videos, we will look at how to do this for specific missions like MODIS, VIIRS, Hawkeye, etc. and in future videos we will look deeper into some of the products, flags and processing options.
-
-
-
- see how to generate level-2 files for specific missions, like MODIS, VIIRS, Hawkeye, etc.  
+Keep in mind that each satellite sensor (mission) and its raw data is unique and the specifics of how you process to level2 can vary slightly from mission to mission.  In future videos, I will show you how to process specific missions (be it MODIS, VIIRS, HawkEye, OCI-PACE, etc.) or go deeper into some of the options, but stick around to the end of this video, as much of what we will go over here is what's common across all the missions and won't be repeated in the mission specific videos.
 
 
-l2gen, it's the same software used to create the level-2 NASA OB.DAAC files, it's the software that takes your mission-specific files from calibrated data into atmospheric corrected files containing with geophysical products and quality flags.  In this video I'm going to give you a general overview of processing to level-2 files in SeaDAS.  In later videos, we will see how to generate level-2 files for specific missions, like MODIS, VIIRS, Hawkeye, etc.  
+  SeaDAS (when run in default mode) applies the same atmospheric correction, the same algorithms, the same processing options, to create the same level-2 files as those available on the OB.DAAC.  But you are not limited to the default settings, and i 
 
 
 
-
-
-Do you have any tools in SeaDAS which you frequently use, but you keep having to navigate through menu dropdowns to get at them, or you simply keep forgetting where the tools you need are located.  In this video, I'm going to show you how to use SeaDAS Toolbars and fully customize them to help you put the tools you need right where you need them, conveniently accessible at the top of your application.
-
-## WHO WE ARE
-
-Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecology Lab, where we give you science quality data of our planet and give you the tools you need to process and analyze the data right on your own personal laptops and computers.
-
-## FEATURE OVERVIEW and ADDED POINTS ON HOW THIS WILL HELP THE USER
-
-### "SeaDAS TOOLBARS"
-
-So SeaDAS tools has many tools and they can be accessed in several ways, either through the menu system, through a text-search query, or through toolbars.  Toolbars are essentially groupings clickable icon shortcuts to the individual tools.  The toolbars which you see here (displayed by default) are merely what the designers of SeaDAS have selected as the most commonly used tools for a general SeaDAS user.  But there's plenty of tools NOT displayed by default and every user IS unique.  Maybe the tools which you often use are NOT shown here, or perhaps some of these default tools are tools you don't use and are just clutter for you taking up your working space.  Let's dive in and see how the SeaDAS toolbars function and if you stick around to the end of the video I'm going to show you how you can create your own  customize toolbars.
 
 ## CONTENT
 
