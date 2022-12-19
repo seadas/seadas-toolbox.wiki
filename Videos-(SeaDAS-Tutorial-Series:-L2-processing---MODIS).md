@@ -27,58 +27,6 @@ Keep in mind that each satellite sensor (mission) and its raw data is unique and
 
 ## CONTENT
 
-### "TOOLBAR TOOLTIPS"
-
-Each tool has an icon indicating the tool, and if you hover over the icon you can see the tooltips telling you which tool it is.  
-
-### "TOOLBAR ARRANGEMENT"
-
-If we take a closer look, we notice little vertical dotted lines.  These are divider lines which separate out the individual toolbar groupings.  If we click and hold on the line, we can drag the toolbar to a new location, we can even drag it sideways or even downwards to start a new toolbar row.
-
-Before we go too much farther, I will point out that SeaDAS WILL remember your latest toolbar arrangement and if you close and reopen SeaDAS it will retain your most recent toolbar arrangement.  You can reset the toolbars back to their factory specs as I will show you later in this video.
-
-
-### "TOOLBAR SHOW/HIDE"
-
-As I mentioned there are many toolbars NOT shown by default.  To get at these we can go to the Menu > View > Toolbars and we see a rather large listing of toolbars which we can toggle ON/OFF.  However a quicker access, more convenient access to this menu listing is to just right-click in the toolbar zone and we get this same Toolbar menu.  So let's turn on a couple and turn off a couple of toolbars and move them around a little bit.  
-
-
-### "ALL THE TOOLBARS"
-You could turn on all the toolbars, just for a look see, but this is a lot.
-
-
-### "NO TOOLBARS"
-Conversely, you could turn off ALL the toolbars and completely clear up this area to make it usable real estate.  This is kinda nice, but then you would need to access your tools through the Menu or text-search feature, so I personally prefer having the toolbars.
-
-
-### "RESTORING the TOOLBARS"
-Now that we've blown away the toolbars, let's go ahead and restore them to their original factory setup.  To do this, just right-click in the toolbar zone, and select "Reset Toolbars" and we are back.
-
-
-### "TOOLBAR TOOL ENABLEMENT"
-
-Okay you might ask yourself "Well why are some of my toolbar tool icons greyed out?"  This simply means that we haven't selected or activated a particular object, be it a file, a band, a View Window, or some other condition which the tool utilizes and requires.  
-
-Let me illustrate how this works.  I have 2 files loaded with no image view window open.  Let me deselect the file and now I have nothing selected.  Almost everything is greyed out.  We do see a few tools available.  These particular tools are stand-alone and don't rely on anything being currently loaded into SeaDAS.
-
-Now let's select a file (by clicking on it).  We see more toolbar icons have become enabled.  These tools operate on a file loaded into SeaDAS.  By selecting the file, I tell SeaDAS which file the tool will be operating on.
-
-Let's double click the file and unwind it's directory and select the chlor_a band.  Notice that the "Filter Band" tool just became active.  This tool operates on a selected band applying a filter to that input band.
-
-Now let's double-click the "chlor_a" band to open a View Window.  NOW we see almost all the toolbar icons have become enabled.  The ones which just became enabled are tools which act on a View Window.  If I have multiple View Windows open then whichever View Window that I have currently selected is the one that the tool will be acting on.
-
-There ARE a few lingering disabled tools, but each of these tools will become enabled if the context and scenario is right.
-
-
-### "CUSTOMIZING TOOLBARS"
-Okay now comes the kicker, the icing on top.  You can customize these toolbars and even make your OWN personal custom toolbar.  Let's see how.  Right-click here and select "Customize".  Okay well we are in the right place.  What you see in this window is a listing of all the tools available to the toolbars which have associated icons.  They may be organized here in a slightly different structure than your actual toolbars or even than your menu system, but regardless they are all here.
-
-While this tool is open, I am capable of moving icons around within a toolbar or even moving them to another toolbar.  Let's move the Statistics tool to the front of the Analysis Toolbar.   Now let's throw all our Geometry drawing tools into the main Geometry Toolbar.  You'll notice that this leaves behind some empty toolbars, but when I close this tool those toolbars actually go away.
-
-I can completely remove a tool from the toolbar by dragging it into the "Customize" window.  It goes to some preassigned location in the window.  It's here.  So I removed all the Geometry drawing tools.  Vice-versa I can drag a tool out to a toolbar, let's drag them back.  A bonus is that I can even place the same tool in multiple toolbars.
-
-### "PERSONAL CUSTOM TOOLBAR"
-Now, let's see how to make our own personal custom toolbar.  Perhaps it's a set of our favorite tools, or tools related to a particular project.  Select "New Toolbar" and let's call it "Favorites".  It pops up here as an empty toolbar.  Now just drag the tools you want into it.  It's that simple.  Afterwards, perhaps even close out all the other toolbars, if you want.
 
 ## WRAPUP
 
