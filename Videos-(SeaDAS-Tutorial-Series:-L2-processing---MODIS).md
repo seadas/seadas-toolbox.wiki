@@ -5,10 +5,8 @@ TBD
 
 ## WHY THE USER WOULD WANT TO VIEW THIS VIDEO
 
+Are there geophysical products you would like to have in a level-2 file, which are NOT in the standard level-2 NASA OB.DAAC files?  Or would you prefer certain level-2 flags be fine-tuned based on less aggressive or even more aggressive thresholds?  Or would you perhaps prefer a different atmospheric correction algorithm be applied, or even no atmospheric correction be applied at all?  Or would you like to precisely reproduce on your own computer, the standard level-2 NASA OB.DAAC files from the source raw level1 satellite data, with the same algorithms and atmospheric correction applied, using the same NASA software as that which created the OB.DAAC files.   In this video I'm going to show you how you can do all this and more with SeaDAS.
 
-SeaDAS
-
-Are there geophysical products you would like to have in your level-2 file, which are NOT in the standard level-2 NASA OB.DAAC files?  Or would you prefer your level-2 flags to be fine-tuned based on less aggressive or more aggressive thresholds.  Or would you prefer a different atmospheric correction be applied, or even no atmospheric correction be applied.  In this video I'm going to give you a general overview of using SeaDAS to process satellite file to level-2 files.  
 
 ## WHO WE ARE
 
@@ -16,10 +14,7 @@ Hey this is Danny, one of the designers of SeaDAS here are at NASA, Ocean Ecolog
 
 ## FEATURE OVERVIEW and ADDED POINTS ON HOW THIS WILL HELP THE USER
 
-
-
-
-Well the heart and soul of SeaDAS is it's capability to process any number of satellite missions (all of which have their own unique formats) into a uniform format level-2 file which contains geophysical products with quality flags.  
+The heart and soul of SeaDAS is it's capability to process any number of satellite missions (all of which have their own unique data formats) into a uniform format level-2 file which contains geophysical products with quality flags.  SeaDAS applies the same atmospheric correction
 
 In this video I'm going to give you a general overview of using SeaDAS to process satellite file to level-2 files.  In future videos, we will look at how to do this for specific missions like MODIS, VIIRS, Hawkeye, etc. and in future videos we will look deeper into some of the products, flags and processing options.
 
