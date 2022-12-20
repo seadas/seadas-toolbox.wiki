@@ -27,19 +27,19 @@ The heart and soul of SeaDAS is it's capability to process level1 (or raw) data 
 ## CONTENT
 The SeaDAS tool which creates the level-2 files is called "l2gen" or "level2 gen" short for "Level-2 file generator".  You can access this through the "SeaDAS Toolbox Menu" under "SeaDAS Processors > l2gen".  Let's open it.  
 
-## parfile
+### parfile
 Let's start in the "Main" tab.  The essential field of this GUI is called the "parfile".  Basically the whole job of this GUI, and all the tabs, and selectors, and checkboxes buried throughout all these tabs is to create a "parfile", short for parameter file.  When you click "Run", this GUI writes the contents of this parfile textfield into a physical file and runs l2gen with all the criteria in the parfile.
 
 
 
-## ifile, geofile, ofile
+### ifile, geofile, ofile
 This GUI is dynamically built based on your input file so the first thing you need to do is select your input file.  The input file let's SeaDAS know which mission you are processing as each mission has unique features and defaults.  For this video we will use MODIS Aqua to demonstrate.  Let's load the input files, which for AQUA is a level-1B file and also geofile.  You can see the video on processing AQUA for more on how to create these mission specific input files.  Some missions need geofiles, others don't.
 
 We see that the ofile textfields, as well as the geofile textfields have been automatically created based on a pre-defined naming convention.  We see the l2prod field has been set, we will get to that one shortly.
 
 You can change the "ofile" name if you prefer, either in the ofile textfield or in the parfile textfield.  If we change it in the parfile textfile, we can then click the "Apply" button to have our change "Applied" throughout the GUI.  You'll notice that the ofile textfield now reflects my new filename choice.  Clicking the "Apply" button is NOT required to run this, and in fact whenever I click another area of the GUI outside of the textfield which I'm editing, the changes are automatically applied.  This "Apply" button is just a convenience feature so you can see the GUI synced up with your latest field entry.
 
-## get_ancillary
+### get_ancillary
 
 
 
