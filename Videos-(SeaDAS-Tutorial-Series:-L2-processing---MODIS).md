@@ -43,13 +43,7 @@ You can change the "ofile" name if you prefer, either in the ofile textfield or 
 The level-1 file contains the scene data measured from the sensor, however there are other ancillary data available to address specifics of atmospheric correction, ice, sst, etc.  SeaDAS can integrate this ancillary data to refine the quality of the level-2 file.  To include this data, simply click the get_ancillary button and wait a few seconds.  SeaDAS will download the data (you do need a WiFi connection) and the file names are add them here in your parfile.  If you don't do this step, then SeaDAS will use previously modeled ancillary data.
 
 
-
-
-
-out there from other instruments and other modeling source which SeaDAS can integrate into the processing the refine the data.
-
-
-The level-1 file does not actually contain all the information you need.  
+### suite
 
 
 
