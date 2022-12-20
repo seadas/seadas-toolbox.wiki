@@ -25,10 +25,17 @@ The heart and soul of SeaDAS is it's capability to process level1 (or raw) data 
 
 
 ## CONTENT
-The SeaDAS tool which creates the level-2 files is called "l2gen" or "level2 gen" short for "Level-2 file generator".  You can access this through the "SeaDAS Toolbox Menu" under "SeaDAS Processors > l2gen".  Let's open it.  This GUI is dynamically built based on your input file so the first thing you need to do is select your input file, or input files depending on the mission.  The input file let's SeaDAS know which mission you are processing as each mission has unique features and defaults.  For this video we will use MODIS Aqua to demonstrate.  We load the input files, which for AQUA is a level-1B file and a geofile.  You can see the video on processing AQUA for more on how to create these input files.  
+The SeaDAS tool which creates the level-2 files is called "l2gen" or "level2 gen" short for "Level-2 file generator".  You can access this through the "SeaDAS Toolbox Menu" under "SeaDAS Processors > l2gen".  Let's open it.  
+
+## parfile
+Let's start in the "Main" tab.  The essential field of this GUI is called the "parfile".  Basically the whole job of this GUI, and all the tabs, and selectors, and checkboxes buried throughout all these tabs is to create a "parfile", short for parameter file.  When you click "Run", this GUI writes the contents of this parfile textfield into a physical file and runs l2gen with all this criteria.
+
+
 
 ## ifile, geofile, ofile
-We see the input files here and we see an output file name in the "ofile" textfield has been automatically created.  You can change this if you like either in the ofile textfield or in the parfile textfield.  If we change it in the parfile textfile, we can then click the "Apply" button to have our change "Applied" throughout the GUI, and you'll notice that the ofile textfield now reflects my new filename choice.  Clicking the "Apply" button is not required to run this, and in fact whenever I click another area of the GUI outside of my textfield, the changes are automatically applied.  This button is just a convenience feature so you can see you GUI synced up with your latest field entry.
+This GUI is dynamically built based on your input file so the first thing you need to do is select your input file, or input files depending on the mission.  The input file let's SeaDAS know which mission you are processing as each mission has unique features and defaults.  For this video we will use MODIS Aqua to demonstrate.  We load the input files, which for AQUA is a level-1B file and a geofile.  You can see the video on processing AQUA for more on how to create these mission specific input files.  Some missions need geofiles, others don't.
+
+We see that the geofile textfile and the ofile textfields have been automatically created based on a pre-defined naming convention.  You can change the "ofile" name if you like either in the ofile textfield or in the parfile textfield.  If we change it in the parfile textfile, we can then click the "Apply" button to have our change "Applied" throughout the GUI, and you'll notice that the ofile textfield now reflects my new filename choice.  Clicking the "Apply" button is not required to run this, and in fact whenever I click another area of the GUI outside of my textfield, the changes are automatically applied.  This button is just a convenience feature so you can see you GUI synced up with your latest field entry.
 
 
 
