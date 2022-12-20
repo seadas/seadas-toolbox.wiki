@@ -40,7 +40,16 @@ We see that the ofile textfields, as well as the geofile textfields have been au
 You can change the "ofile" name if you prefer, either in the ofile textfield or in the parfile textfield.  If we change it in the parfile textfile, we can then click the "Apply" button to have our change "Applied" throughout the GUI.  You'll notice that the ofile textfield now reflects my new filename choice.  Clicking the "Apply" button is NOT required to run this, and in fact whenever I click another area of the GUI outside of the textfield which I'm editing, the changes are automatically applied.  This "Apply" button is just a convenience feature so you can see the GUI synced up with your latest field entry.
 
 ### get_ancillary
+The level-1 file contains the scene data measured from the sensor, however there are other ancillary data available to address specifics of atmospheric correction, ice, sst, etc.  SeaDAS can integrate this ancillary data to refine the quality of the level-2 file.  To include this data, simply click the get_ancillary button and wait a few seconds.  SeaDAS will download the data (you do need a WiFi connection) and the file names are add them here in your parfile.  If you don't do this step, then SeaDAS will use previously modeled ancillary data.
 
+
+
+
+
+out there from other instruments and other modeling source which SeaDAS can integrate into the processing the refine the data.
+
+
+The level-1 file does not actually contain all the information you need.  
 
 
 
