@@ -43,7 +43,14 @@ You can change the "ofile" name if you prefer, either in the ofile textfield or 
 The level-1 file contains the scene data measured from the sensor, however there are other ancillary data available to address specifics of atmospheric correction, ice, sst, etc.  SeaDAS can integrate this ancillary data to refine the quality of the level-2 file.  To include this data, simply click the get_ancillary button and wait a few seconds.  SeaDAS will download the data (you do need a WiFi connection) and the file names are added here in your parfile.  If you don't do this step, then SeaDAS will instead use previously modeled ancillary data to produce a level-2 file something akin to a NRT "near real time" file.  
 
 
+### show defaults
+
+
+
+
 ### suite
+If you've noticed on the OB.DAAC, depending on the mission, there may be multiple level-2 files available.  For instance MODIS has 3, one containing OC, one IOP, and one SST.  This part of the filename indicates it's suite ID.  The OC suite contains the ocean color products, and the other suites contain their respective products.  By default the L2gen is set to the OC suite, and we can see that here in the reflected here in the l2prod parameter if we take a look at the "Products" tab.
+
 
 
 
