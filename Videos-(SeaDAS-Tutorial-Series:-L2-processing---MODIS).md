@@ -1,4 +1,4 @@
-TBD
+# UNDER CONSTRUCTION
 
 
 # VIDEO SCRIPT
@@ -55,7 +55,6 @@ You can change the "ofile" name if you prefer, either in the ofile textfield or 
 
 
 
-  SeaDAS (when run in default mode) applies the same atmospheric correction, the same algorithms, the same processing options, to create the same level-2 files as those available on the OB.DAAC.  But you are not limited to the default settings, and i 
 
 
 ## WRAPUP
@@ -65,27 +64,14 @@ So that's the core concepts of processing satellite data to level-2 in SeaDAS.  
 Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video which we may add subsequent to the publication of this video.  YouTube comments are disabled on this channel, but you can seek further help and report any issues on the SeaDAS user community forum.  Click subscribe and the notification bell to stay informed as we will be releasing new video content on this channel.
 
 
-### 
-EXTRA NOTES
-In future videos, I will show you the workflow of how to process each specific mission (be it MODIS, VIIRS, HawkEye, OCI-PACE, etc.) to level2 as each mission has it's own unique features and workflow through SeaDAS.  But stick around to the end of this video, as much of what we will go over here is what's common across all the missions and won't be repeated in the mission specific videos.
-
-
-
-
-
-
-I will point out, that NOT every tool available in SeaDAS has an access point within the one of the toolbars.  Some tools are ONLY found in the Menu or via the text-search tool.  Also if you are a user of the SNAP application, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS settings.  But the toolbar concept is the same.  Now you should have a good grasp on what SeaDAS toolbars are and how you can use them to customize your SeaDAS application.  
-
-Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video which we may add subsequent to the publication of this video.  YouTube comments are disabled on this channel, but you can seek further help and report any issues on the SeaDAS user community forum.  Click subscribe and the notification bell to stay informed as we will be releasing new video content on this channel.
-
 
 # YouTube Title and Decription
 
 ## Video Title  
-SeaDAS Tutorial Series: Toolbars
+SeaDAS Tutorial Series: Level-2 Processing (L2gen)
 
 ## Video Description:
-This video shows how to use SeaDAS Toolbars and fully customize them to put the tools you need right where you need them, conveniently accessible at the top of your application.
+This video shows how to use SeaDAS to generate Level-2 files.
 
 SeaDAS Version (as of this video): 8.3.0
 
@@ -94,9 +80,16 @@ SeaDAS Website: https://seadas.gsfc.nasa.gov
 NASA Ocean Color Website: https://oceancolor.gsfc.nasa.gov
 
 
-Video Addendum (Jan 4, 2023): Possible minor bug scenarios (as of SeaDAS 8.3.0):
+Video Addendum (): 
 
-1. If you drag around a lot of toolbars, it is possible you can experience a quirky screen repaint issue where your toolbars seemly disappear.  They are actually still there, just drag around any toolbar and everything will refresh or you can close and reopen SeaDAS and everything will be refreshed.
 
-2. If you drag a toolbar to create a new row and you then use the "Customize" tool such that you empty out that toolbar causing it to delete, it may still have a phantom indicator that it still occupies the row, possibly causing an empty toolbar row.  The rows are managed in the file ~/.seadas8/config/Toolbars/Standard.xml so you can fix this scenario by closing SeaDAS and editing this file accordingly.
+
+
+### 
+EXTRA NOTES
+In future videos, I will show you the workflow of how to process each specific mission (be it MODIS, VIIRS, HawkEye, OCI-PACE, etc.) to level2 as each mission has it's own unique features and workflow through SeaDAS.  But stick around to the end of this video, as much of what we will go over here is what's common across all the missions and won't be repeated in the mission specific videos.
+
+
+
+  SeaDAS (when run in default mode) applies the same atmospheric correction, the same algorithms, the same processing options, to create the same level-2 files as those available on the OB.DAAC.  But you are not limited to the default settings, and i 
 
