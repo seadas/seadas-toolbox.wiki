@@ -17,20 +17,49 @@ Hey this is Danny, one of the designers of SeaDAS here are at the NASA, Ocean Ec
 
 The heart and soul of SeaDAS is it's capability to process level1 (or raw) data files of any number of satellite missions (each of which have their own unique data formats) into uniform format level-2 files which contain geophysical products and quality control flags.  The level-2 files available on the NASA OB.DAAC are in fact created by the same software contained in SeaDAS, the same atmospheric correction, the same algorithms, the same processing options.  In this video I will get you started, or better informed, on processing files to level-2 and give you some insight into the multitude of geophysical products and processing options available to you in SeaDAS.  
 
-Keep in mind that each satellite sensor (mission) and its raw data is unique and the specifics of how you process to level2 can vary slightly from mission to mission.  In future videos, I will show you how to process specific missions (be it MODIS, VIIRS, HawkEye, OCI-PACE, etc.) or go deeper into some of the options, but stick around to the end of this video, as much of what we will go over here is what's common across all the missions and won't be repeated in the mission specific videos.
 
 
-  SeaDAS (when run in default mode) applies the same atmospheric correction, the same algorithms, the same processing options, to create the same level-2 files as those available on the OB.DAAC.  But you are not limited to the default settings, and i 
+
 
 
 
 
 ## CONTENT
+The SeaDAS tool which creates the level-2 files is called "l2gen" or "level2 gen" short for "Level-2 file generator".  You can access this through the "SeaDAS Toolbox Menu" under "SeaDAS Processors > l2gen".  Let's open it.  This GUI is dynamically built based on your input file so the first thing you need to do is select your input file, or input files depending on the mission.  The input file let's SeaDAS know which mission you are processing as each mission has unique features and defaults.  For this video we will use MODIS Aqua to demonstrate.  We load the input files, which for AQUA is a level-1B file and a geofile.  You can see the video on processing AQUA for more on how to create these input files.  
+
+## ifile, geofile, ofile
+We see the input files here and we see an output file name in the "ofile" textfield has been automatically created.  You can change this if you like either in the ofile textfield or in the parfile textfield.  If we change it in the parfile textfile, we can then click the "Apply" button to have our change "Applied" throughout the GUI, and you'll notice that the ofile textfield now reflects my new filename choice.  Clicking the "Apply" button is not required to run this, and in fact whenever I click another area of the GUI outside of my textfield, the changes are automatically applied.  This button is just a convenience feature so you can see you GUI synced up with your latest field entry.
+
+
+
+
+
+
+
+
+
+
+
+  SeaDAS (when run in default mode) applies the same atmospheric correction, the same algorithms, the same processing options, to create the same level-2 files as those available on the OB.DAAC.  But you are not limited to the default settings, and i 
 
 
 ## WRAPUP
 
-So that's about it on SeaDAS toolbars.  I will point out, that NOT every tool available in SeaDAS has an access point within the one of the toolbars.  Some tools are ONLY found in the Menu or via the text-search tool.  Also if you are a user of the SNAP application, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS settings.  But the toolbar concept is the same.  Now you should have a good grasp on what SeaDAS toolbars are and how you can use them to customize your SeaDAS application.  
+So that's the core concepts of processing satellite data to level-2 in SeaDAS.  Each mission DOES have it's own unique features and unique workflow through SeaDAS, so in future videos, we will go over how to process each specific mission (be it MODIS, VIIRS, HawkEye, OCI-PACE, etc.).  
+
+Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video which we may add subsequent to the publication of this video.  YouTube comments are disabled on this channel, but you can seek further help and report any issues on the SeaDAS user community forum.  Click subscribe and the notification bell to stay informed as we will be releasing new video content on this channel.
+
+
+### 
+EXTRA NOTES
+In future videos, I will show you the workflow of how to process each specific mission (be it MODIS, VIIRS, HawkEye, OCI-PACE, etc.) to level2 as each mission has it's own unique features and workflow through SeaDAS.  But stick around to the end of this video, as much of what we will go over here is what's common across all the missions and won't be repeated in the mission specific videos.
+
+
+
+
+
+
+I will point out, that NOT every tool available in SeaDAS has an access point within the one of the toolbars.  Some tools are ONLY found in the Menu or via the text-search tool.  Also if you are a user of the SNAP application, you will notice that the toolbar arrangement, the toolbar names, what tools are contained in each toolbar, and even many of the icons do differ from SeaDAS settings.  But the toolbar concept is the same.  Now you should have a good grasp on what SeaDAS toolbars are and how you can use them to customize your SeaDAS application.  
 
 Check the description below of this video for links to the SeaDAS web page and any addendum notes to this video which we may add subsequent to the publication of this video.  YouTube comments are disabled on this channel, but you can seek further help and report any issues on the SeaDAS user community forum.  Click subscribe and the notification bell to stay informed as we will be releasing new video content on this channel.
 
