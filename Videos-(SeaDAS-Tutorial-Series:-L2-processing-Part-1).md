@@ -28,16 +28,13 @@ The heart and soul of SeaDAS is it's capability to process level1 (or raw) data 
 The SeaDAS tool which creates the level-2 files is called "l2gen" or "level2 gen" short for "Level-2 file generator".  You can access this through the "SeaDAS Toolbox Menu" under "SeaDAS Processors > l2gen".  Let's open it.  
 
 
+
+
+
 ### mission dependent input files
-The L2gen GUI is built dynamically based on the selection of a level-1 input file.  The input file tells SeaDAS WHICH mission you are processing and the L2gen GUI is then automatically configured with all processing parameters of that particular mission.  L2gen requires both calibrated and geolocated data as its input.  Calibrated data means that for each pixel of the scene, the radiance at the top of atmosphere has been determined along the optical path leading from the scene to the sensor.  Geolocated data means that for each pixel of the scene it's geographic coordinates and sensor viewing geometry has been determined.
+The L2gen GUI is built dynamically based on the selection of a level-1 input file.  This input file tells SeaDAS WHICH mission you are processing and the L2gen GUI is then automatically configured with all processing parameters of that particular mission.  L2gen requires both calibrated and geolocated data as its input.  Calibrated data means that for each pixel of the scene, the radiance at the top of atmosphere has been determined along the optical path leading from the scene to the sensor.  Geolocated data means that for each pixel of the scene it's geographic coordinates and sensor viewing geometry has been determined.
 
-Here's where a big mission dependency comes into play.  Each mission varies on how and where it stores the calibration and geolocation data.  For some missions, the level-1 file is NEITHER calibrated NOR geolocated, in which case, so you need generate a calibrated level-1 file as well as provide a separate geolocated file as inputs to l2gen.  
-
-Some missions have calibration already in the level-1 file, but lack geolocation, in which case, you use the level-1 file and provide a separate geolocated file as inputs to l2gen.  
-
-Perhaps another mission has BOTH calibration and geolocation already in the level-1 file and you're good to go.
-
-In other videos we will show how to deal with each specific mission regarding its mission dependencies.  For this video we will use MODIS Aqua to demonstrate the features and functionalities of L2gen.  But our focus won't be MODIS, and this video will be applicable to all missions especially if you pair it up with watching the mission specific videos.
+Here's where a big mission dependency comes into play.  Each mission varies on how and where it stores the calibration and geolocation data.  For some missions the level-1 file includes the calibrated data, for some it includes the geolocated data, for some it includes both, and for some it includes neither.  Some missions store the geolocation data in a separate geolocation file (called a geofile).  In other mission specific videos, we will address these mission dependencies and l2gen input file workflow specific to that mission.  For this video we will use MODIS Aqua to demonstrate the features and functionalities of L2gen.  But our focus won't be MODIS, and this video will be applicable to all missions especially if you pair it up with watching the mission specific videos.
 
 
 ### ifile, geofile, ofile
