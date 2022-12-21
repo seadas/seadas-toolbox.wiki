@@ -27,20 +27,25 @@ The heart and soul of SeaDAS is it's capability to process level1 (or raw) data 
 ## CONTENT
 The SeaDAS tool which creates the level-2 files is called "l2gen" or "level2 gen" short for "Level-2 file generator".  You can access this through the "SeaDAS Toolbox Menu" under "SeaDAS Processors > l2gen".  Let's open it.  
 
+
+### mission dependent input files
+This GUI is dynamically built based on your input file so the first thing we will need to do is select an input level-1 file and depending on the mission an input GEO file.  Here's where a big mission dependency comes into play.   L2gen requires both calibrated and geolocated level-1 data as its input.  But each mission varies on how and where it stores the calibration and geolocation data.  For one mission, the level-1 file may not be NEITHER calibrated NOR geolocated so you will need to run both a SeaDAS calibration processor and geolocation processor to generate the needed input files for l2gen.  Another mission might have calibration already in the level-1 file, but lacks geolocation, so you would need to add in a geolocated file as one of your l2gen input files.  Perhaps another mission has BOTH calibration and geolocation already in the level-1 file and you're good to go.
+
+In other videos we will show how to deal with each specific mission regarding its mission dependencies.  For this video we will use MODIS Aqua to demonstrate the features and functionalities of L2gen.  But our focus won't be MODIS, and this video will be applicable to all missions especially if you pair it up with watching the mission specific videos.
+
+
+### ifile, geofile, ofile
+Let's load the input files, which for AQUA are both a level-1B file and a geofile.  Again note that other missions may not require a geofile.  We see that the ofile textfields, as well as the geofile textfields have been automatically created based on a pre-defined naming convention.
+
+You can change the "ofile" name if you prefer, either in the ofile textfield or in the parfile textfield.  If we change it in the parfile textfile, we can then click the "Apply" button to have our change "Applied" throughout the GUI.  You'll notice that the ofile textfield now reflects my new filename choice.  Clicking the "Apply" button is NOT required to run this, and in fact whenever I click another area of the GUI outside of the textfield which I'm editing, the changes are automatically applied.  This "Apply" button is just a convenience feature so you can see the GUI synced up with your latest field entry.
+
+
+
 ### parfile
 Let's start in the "Main" tab.  The essential field of this GUI is called the "parfile".  Basically the whole job of this GUI, and all the tabs, and selectors, and checkboxes buried throughout all these tabs is to create a "parfile", short for parameter file.  When you click "Run", this GUI writes the contents of this parfile textfield into a physical file and runs l2gen with all the criteria in the parfile.
 
 
 
-### ifile, geofile, ofile
-This GUI is dynamically built based on your input file so the first thing you need to do is select your input file.  The input file let's SeaDAS know which mission you are processing as each mission has unique features and defaults.  For this video we will use MODIS Aqua to demonstrate.  Let's load the input files, which for AQUA is a level-1B file and also geofile.  You can see the video on processing AQUA for more on how to create these mission specific input files.  Some missions need geofiles, others don't.
-
-We see that the ofile textfields, as well as the geofile textfields have been automatically created based on a pre-defined naming convention.  We see the l2prod field has been set, we will get to that one shortly.
-
-You can change the "ofile" name if you prefer, either in the ofile textfield or in the parfile textfield.  If we change it in the parfile textfile, we can then click the "Apply" button to have our change "Applied" throughout the GUI.  You'll notice that the ofile textfield now reflects my new filename choice.  Clicking the "Apply" button is NOT required to run this, and in fact whenever I click another area of the GUI outside of the textfield which I'm editing, the changes are automatically applied.  This "Apply" button is just a convenience feature so you can see the GUI synced up with your latest field entry.
-
-### get_ancillary
-The level-1 file contains the scene data measured from the sensor, however there are other ancillary data available to address specifics of atmospheric correction, ice, sst, etc.  SeaDAS can integrate this ancillary data to refine the quality of the level-2 file.  To include this data, simply click the get_ancillary button and wait a few seconds.  SeaDAS will download the data (you do need a WiFi connection) and the file names are added here in your parfile.  If you don't do this step, then SeaDAS will instead use previously modeled ancillary data to produce a level-2 file something akin to a NRT "near real time" file.  
 
 
 ### show defaults
@@ -72,6 +77,9 @@ Likewise if we choose the SST suite, we see SST in the output file name and the 
 
 
 
+
+### get_ancillary
+The level-1 file contains the scene data measured from the sensor, however there are other ancillary data available to address specifics of atmospheric correction, ice, sst, etc.  SeaDAS can integrate this ancillary data to refine the quality of the level-2 file.  To include this data, simply click the get_ancillary button and wait a few seconds.  SeaDAS will download the data (you do need a WiFi connection) and the file names are added here in your parfile.  If you don't do this step, then SeaDAS will instead use previously modeled ancillary data to produce a level-2 file something akin to a NRT "near real time" file.  
 
 
 
