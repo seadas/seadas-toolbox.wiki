@@ -49,7 +49,27 @@ The level-1 file contains the scene data measured from the sensor, however there
 
 
 ### suite
-If you've noticed on the OB.DAAC, depending on the mission, there may be multiple level-2 files available.  For instance MODIS has 3, one containing OC, one IOP, and one SST.  This part of the filename indicates it's suite ID.  The OC suite contains the ocean color products, and the other suites contain their respective products.  By default the L2gen is set to the OC suite, and we can see that here in the reflected here in the l2prod parameter if we take a look at the "Products" tab.
+If you've noticed on the OB.DAAC for each scene there are multiple level-2 files available, one containing "Ocean Color" products "OC", one containing "Inherent Optical Properties" products IOP, and depending on the mission, one containing "Sea Surface Temperature" products "SST.  The part of the filename containing "OC", "IOP", "SST" is a product suite ID.  A suite id is just a pre-defined set of default products and processing parameters need to best produce those products.  
+
+By default SeaDAS L2gen is set to generate the OC products, as you see suite ID is set to OC.  We see OC in the ofile name, and if we look at the parameter named "l2prod", which designates the level-2 products which will be generated into your level-2 file, we see these are the same products contained in the OB.DAAC version of the level-2 "OC" file.  
+
+Let's change the suite ID to IOP, now we see IOP in the output file name and the l2prod parameter has changed to the IOP products.  
+
+Likewise if we choose the SST suite, we see SST in the output file name and the l2prod parameter has changed to the SST products.  
+
+
+#l2prod
+
+
+
+
+
+
+
+
+
+
+
 
 
 
