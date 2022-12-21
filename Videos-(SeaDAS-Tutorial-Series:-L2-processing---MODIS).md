@@ -53,7 +53,15 @@ If you've noticed on the OB.DAAC for each scene there are multiple level-2 files
 
 By default SeaDAS L2gen is set to generate the OC products, as you see suite ID is set to OC.  We see OC in the ofile name, and if we look at the parameter named "l2prod", which designates the level-2 products which will be generated into your level-2 file, we see these are the same products contained in the OB.DAAC version of the level-2 "OC" file.  
 
-Let's change the suite ID to IOP, now we see IOP in the output file name and the l2prod parameter has changed to the IOP products.  
+Let's change the suite ID to IOP, now we see IOP in the output file name and the l2prod parameter has changed to the IOP products.  But l2prod isn't the only parameter that has changed.  If we look down into the list parfile parameter defaults we can find that iop_opt is now 7.  Let's change the suite back to OC and we see the iop_opt default is 0.
+
+So we see that the processing configuration differs for producing OC products and IOP products.
+
+If we turn off "show defaults", then you see that when we choose suite OC, or suite IOP the only thing which appears to change is the suite ID, yet deep down the default values of l2prod and iop_opt have actually changed.  So the suite ID is important and it governs your l2gen defaults.
+
+
+
+
 
 Likewise if we choose the SST suite, we see SST in the output file name and the l2prod parameter has changed to the SST products.  
 
