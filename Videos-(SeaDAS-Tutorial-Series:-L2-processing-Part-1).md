@@ -28,7 +28,7 @@ The heart and soul of SeaDAS is it's capability to process level1 (or raw) data 
 The SeaDAS tool which creates the level-2 files is called "l2gen" or "level2 gen" short for "Level-2 file generator".  You can access this through the "SeaDAS Toolbox Menu" under "SeaDAS Processors > l2gen".  Let's open it.  
 
 ### mission dependent input files
-To start with we need to select a level-1 file as input to l2gen.  Here's where a big mission dependency comes into play.  L2gen requires as input data which is already calibrated and geolocated, but each mission varies on how and where it stores the calibrated and geolocation data.  Some missions store the geolocation data in the level-1 file and other missions store it in a separate geolocation file (called a geofile).  Some missions store the calibrated data in the level-1A file and while others missions require a calibration processing step to write the calibration data to a level-1B file which then serves as input to l2gen.  We will address these mission specific details and their individual workflows through l2gen in separate videos for each mission.  
+To start with we need to select a level-1 file as input to l2gen.  Here's where a big mission dependency comes into play.  L2gen requires as input data which is already calibrated and geolocated, but each mission varies on how and where it stores the calibrated and geolocation data.  Some missions store the geolocation data in the level-1 file itself whereas other missions store it in a separate geolocation file (called a geofile).  Some missions store the calibrated data in the level-1A file itself whereas others missions require a calibration processing step to write the calibration data to a level-1B file which then serves as input to l2gen.  We will address these mission specific details and their individual workflows through l2gen in separate videos for each mission.  
 
 For this video we will use MODIS Aqua to demonstrate the features and functionalities of L2gen.  But our focus won't be MODIS, and this video will be applicable to all missions especially if you pair it up with watching the mission specific videos.
 
@@ -38,17 +38,9 @@ There are many tabs, but let's start in the "Main" tab and load the input files,
 
 
 ### parfile
-The essential field of the L2gen GUI is the "parfile".  Basically the whole job of this GUI, and all the tabs, and selectors, and checkboxes buried throughout all these tabs is to create a "parfile", short for parameter file.  When you click "Run", this GUI writes the contents of this parfile textfield into a physical file and runs l2gen with all the criteria in the parfile.
+The essential field of the L2gen GUI is the "parfile".  Basically the whole job of this GUI, and all its tabs, and selectors, and checkboxes buried throughout all these other tabs is to create a "parfile", short for parameter file.  When you click "Run", this GUI writes the contents of this parfile textfield into a physical file and runs l2gen with all the criteria in the parfile.
 
-
-You can change the "ofile" name if you prefer, either in the ofile textfield or in the parfile textfield.  If we change it in the parfile textfile, we can then click the "Apply" button to have our change "Applied" throughout the GUI.  You'll notice that the ofile textfield now reflects my new filename choice.  Clicking the "Apply" button is NOT required to run this, and in fact whenever I click another area of the GUI outside of the textfield which I'm editing, the changes are automatically applied.  This "Apply" button is just a convenience feature so you can see the GUI synced up with your latest field entry.
-
-
-
-
-
-
-
+We see the ifile, ofile, and geofile parameters in the parfile textfield.  You can change the "ofile" name if you prefer, let's change it in the ofile selector.  It automatically updates into the parfile textarea.  Conversely, we can change it in the parfile textarea, hit the "Apply" button and it will update the ofile selector component. Alternatively you could click on any other component in this GUI and the parfile area contents will be applied.  The "Apply" button is just a convenience feature so you can see the GUI synced up with your latest field entry.
 
 
 ### show defaults
@@ -57,9 +49,9 @@ You can change the "ofile" name if you prefer, either in the ofile textfield or 
 
 
 ### suite
-If you've noticed on the OB.DAAC for each scene there are multiple level-2 files available, one containing "Ocean Color" products "OC", one containing "Inherent Optical Properties" products IOP, and depending on the mission, one containing "Sea Surface Temperature" products "SST.  The part of the filename containing "OC", "IOP", "SST" is a product suite ID.  A suite id is just a pre-defined set of default products and processing parameters need to best produce those products.  
+If you've noticed on the OB.DAAC, for each scene there are multiple level-2 files available, an OC, IOP and possibly a SST file, short for "Ocean Color", "Inherent Optical Properties", "Sea Surface Temperature" respectively.  The part of the filename containing "OC", "IOP", "SST" is called the product suite ID.  The product suite id is used by l2gen to set default processing parameters and default products for that particular grouping of products.  
 
-By default SeaDAS L2gen is set to generate the OC products, as you see suite ID is set to OC.  We see OC in the ofile name, and if we look at the parameter named "l2prod", which designates the level-2 products which will be generated into your level-2 file, we see these are the same products contained in the OB.DAAC version of the level-2 "OC" file.  
+By default SeaDAS L2gen is set to generate the OC products, as you see suite ID is set to OC.  We see OC is in the ofile name.   If we look at the parameter named "l2prod", which designates the level-2 products which will be generated into your level-2 file, we see these are the same products contained in the OB.DAAC version of the level-2 "OC" file.  
 
 Let's change the suite ID to IOP, now we see IOP in the output file name and the l2prod parameter has changed to the IOP products.  But l2prod isn't the only parameter that has changed.  If we look down into the list parfile parameter defaults we can find that iop_opt is now 7.  Let's change the suite back to OC and we see the iop_opt default is 0.
 
