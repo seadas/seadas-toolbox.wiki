@@ -27,25 +27,25 @@ The heart and soul of SeaDAS is it's capability to process level1 (or raw) data 
 ## CONTENT
 The SeaDAS tool which creates the level-2 files is called "l2gen" or "level2 gen" short for "Level-2 file generator".  You can access this through the "SeaDAS Toolbox Menu" under "SeaDAS Processors > l2gen".  Let's open it.  
 
-
-
-
-
 ### mission dependent input files
-The L2gen GUI is built dynamically based on the selection of a level-1 input file.  This input file tells SeaDAS WHICH mission you are processing and the L2gen GUI is then automatically configured with all processing parameters of that particular mission.  L2gen requires both calibrated and geolocated data as its input.  Calibrated data means that for each pixel of the scene, the radiance at the top of atmosphere has been determined along the optical path leading from the scene to the sensor.  Geolocated data means that for each pixel of the scene it's geographic coordinates and sensor viewing geometry has been determined.
+To start with we need to select a level-1 file as input to l2gen.  Here's where a big mission dependency comes into play.  L2gen requires as input data which is already calibrated and geolocated, but each mission varies on how and where it stores the calibrated and geolocation data.  Some missions store the geolocation data in the level-1 file and other missions store it in a separate geolocation file (called a geofile).  Some missions store the calibrated data in the level-1A file and while others missions require a calibration processing step to write the calibration data to a level-1B file which then serves as input to l2gen.  We will address these mission specific details and their individual workflows through l2gen in separate videos for each mission.  
 
-Here's where a big mission dependency comes into play.  Each mission varies on how and where it stores the calibration and geolocation data.  For some missions the level-1 file includes the calibrated data, for some it includes the geolocated data, for some it includes both, and for some it includes neither.  Some missions store the geolocation data in a separate geolocation file (called a geofile).  We will address these mission specific details and their workflow through l2gen in separate videos.  For this video we will use MODIS Aqua to demonstrate the features and functionalities of L2gen.  But our focus won't be MODIS, and this video will be applicable to all missions especially if you pair it up with watching the mission specific videos.
+For this video we will use MODIS Aqua to demonstrate the features and functionalities of L2gen.  But our focus won't be MODIS, and this video will be applicable to all missions especially if you pair it up with watching the mission specific videos.
 
 
 ### ifile, geofile, ofile
-Let's load the input files, which for AQUA are both a level-1B file and a geofile.  Again note that other missions may not require a geofile.  We see that the ofile textfields, as well as the geofile textfields have been automatically created based on a pre-defined naming convention.
+There are many tabs, but let's start in the "Main" tab and load the input files, which for AQUA are both a level-1B file and a geofile.  Again note that other missions may not require a geofile.  The level-1 input file tells SeaDAS WHICH mission you are processing and the L2gen GUI is then automatically configured with all processing parameters of that particular mission.  We see that the ofile textfields, as well as the geofile textfields have been automatically created based on a pre-defined naming convention.
+
+
+### parfile
+The essential field of the L2gen GUI is the "parfile".  Basically the whole job of this GUI, and all the tabs, and selectors, and checkboxes buried throughout all these tabs is to create a "parfile", short for parameter file.  When you click "Run", this GUI writes the contents of this parfile textfield into a physical file and runs l2gen with all the criteria in the parfile.
+
 
 You can change the "ofile" name if you prefer, either in the ofile textfield or in the parfile textfield.  If we change it in the parfile textfile, we can then click the "Apply" button to have our change "Applied" throughout the GUI.  You'll notice that the ofile textfield now reflects my new filename choice.  Clicking the "Apply" button is NOT required to run this, and in fact whenever I click another area of the GUI outside of the textfield which I'm editing, the changes are automatically applied.  This "Apply" button is just a convenience feature so you can see the GUI synced up with your latest field entry.
 
 
 
-### parfile
-Let's start in the "Main" tab.  The essential field of this GUI is called the "parfile".  Basically the whole job of this GUI, and all the tabs, and selectors, and checkboxes buried throughout all these tabs is to create a "parfile", short for parameter file.  When you click "Run", this GUI writes the contents of this parfile textfield into a physical file and runs l2gen with all the criteria in the parfile.
+
 
 
 
@@ -141,4 +141,12 @@ In future videos, I will show you the workflow of how to process each specific m
 
 
   SeaDAS (when run in default mode) applies the same atmospheric correction, the same algorithms, the same processing options, to create the same level-2 files as those available on the OB.DAAC.  But you are not limited to the default settings, and i 
+
+
+
+
+The L2gen GUI is built dynamically based on the selection of a level-1 input file.  This input file tells SeaDAS WHICH mission you are processing and the L2gen GUI is then automatically configured with all processing parameters of that particular mission.  L2gen requires both calibrated and geolocated data as its input.  Calibrated data means that for each pixel of the scene, the radiance at the top of atmosphere has been determined along the optical path leading from the scene to the sensor.  Geolocated data means that for each pixel of the scene it's geographic coordinates and sensor viewing geometry has been determined.
+
+Here's where a big mission dependency comes into play.  Each mission varies on how and where it stores the calibration and geolocation data.  For some missions the level-1 file includes the calibrated data, for some it includes the geolocated data, for some it includes both, and for some it includes neither.  Some missions store the geolocation data in a separate geolocation file (called a geofile).  We will address these mission specific details and their workflow through l2gen in separate videos.  For this video we will use MODIS Aqua to demonstrate the features and functionalities of L2gen.  But our focus won't be MODIS, and this video will be applicable to all missions especially if you pair it up with watching the mission specific videos.
+
 
