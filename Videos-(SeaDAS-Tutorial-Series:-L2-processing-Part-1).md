@@ -43,32 +43,24 @@ The essential field of the L2gen GUI is the "parfile".  Basically the whole job 
 We see the ifile, ofile, and geofile parameters in the parfile textfield.  You can change the "ofile" name if you prefer, let's change it in the ofile selector.  It automatically updates into the parfile textarea.  Conversely, we can change it in the parfile textarea, hit the "Apply" button and it will update the ofile selector component. Alternatively you could click on any other component in this GUI and the parfile area contents will be applied.  The "Apply" button is just a convenience feature so you can see the GUI synced up with your latest field entry.
 
 
+
 ### show defaults
+As I mentioned, when we hit the "Run" button, whatever is in this parfile textarea is what gets used.  What's really happening under the hood is that there are hundreds of processing parameters each with their own default values.  You can view the full listing of parameters with their defaults by clicking "show defaults".  Now we see everything.  If it's commented out then it is the default.  If it is not commented out then it's one of the values that you have set here when defaults are not shown.
+
+We could actually tweak any of the parameters right here.  For instance, scrolling up and looking at the list we see atmocor=1.  This parameter tells l2gen whether or not to do atmospheric correction.  It's a boolean parameter, meaning it's value can either be "1" for on, or "0" for off.  Let's go ahead and change it here.  We also need remove the "#" sign to enable the line.  Now deselect the "show defaults".  We see our atmospheric correction has been disabled.
+
+Okay let's edit this and change it back to "1".  Now let's click the "Apply" button.  It just disappeared.  But if we click "show defaults" and find it we see it at "1".   So let's deselect "show defaults".  What's happening here is that if you set a value to it's default then it isn't needed and isn't included in the parfile.  This functionality really cleans up your parfile.
 
 
 
-
-### suite
+### product suite
 If you've noticed on the OB.DAAC, for each scene there are multiple level-2 files available, an OC, IOP and possibly a SST file, short for "Ocean Color", "Inherent Optical Properties", "Sea Surface Temperature" respectively.  The part of the filename containing "OC", "IOP", "SST" is called the product suite ID.  The product suite id is used by l2gen to set default processing parameters and default products for that particular grouping of products.  
 
-By default SeaDAS L2gen is set to generate the OC products, as you see suite ID is set to OC.  We see OC is in the ofile name.   If we look at the parameter named "l2prod", which designates the level-2 products which will be generated into your level-2 file, we see these are the same products contained in the OB.DAAC version of the level-2 "OC" file.  
+By default SeaDAS L2gen is set to generate the OC products, as you see suite ID is set to OC.  We see OC is in the ofile name.   If we select "show defaults" we can find the parameter named "l2prod".  "l2prod" designates the level-2 products which will be generated in the output level-2 file.  Right now this are the same as those found in the OB.DAAC version of the level-2 "OC" file. 
 
-Let's change the suite ID to IOP, now we see IOP in the output file name and the l2prod parameter has changed to the IOP products.  But l2prod isn't the only parameter that has changed.  If we look down into the list parfile parameter defaults we can find that iop_opt is now 7.  Let's change the suite back to OC and we see the iop_opt default is 0.
+Let's change the suite ID to IOP, now we see IOP in the output file name and the l2prod parameter has changed to the IOP products.  But l2prod isn't the only parameter that has changed.  If we look down into the list parfile parameter defaults we can find that iop_opt is now 7.  Let's change the suite back to OC and we see the iop_opt default is 0.  So the suite ID is important and it governs your l2gen defaults.
 
-So we see that the processing configuration differs for producing OC products and IOP products.
-
-If we turn off "show defaults", then you see that when we choose suite OC, or suite IOP the only thing which appears to change is the suite ID, yet deep down the default values of l2prod and iop_opt have actually changed.  So the suite ID is important and it governs your l2gen defaults.
-
-
-
-
-
-Likewise if we choose the SST suite, we see SST in the output file name and the l2prod parameter has changed to the SST products.  
-
-
-#l2prod
-
-
+Let's deselect "show defaults".  You see that when we choose suite OC, or suite IOP the only thing which appears to change is the suite ID, yet deep down the default values of l2prod and iop_opt have actually changed.  So you can just think of the product suite ID as a preferences setting which assigns your defaults.
 
 
 
