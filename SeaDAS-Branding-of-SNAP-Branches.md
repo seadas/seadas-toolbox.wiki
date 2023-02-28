@@ -28,7 +28,7 @@ No current conflicts so SEADAS-angular-view-9.0.0 is mergeable into both branche
 
 ## snap-engine: Merge All Branches
 * `git merge SEADAS-Branding-9.0.0`
-* `git merge SEADAS-Collocate-9.0.2`
+* `git merge SEADAS-collocate-9.0.2`
 * `git merge SEADAS-ColorBarLegend-9.0.0`
 * `git merge SEADAS-ColorManipPreferences-9.0.0`
 * `git merge SEADAS-ColorManipUserSchemes-9.0.0`
@@ -36,7 +36,7 @@ No current conflicts so SEADAS-angular-view-9.0.0 is mergeable into both branche
 * `git merge SEADAS-Reproject-9.0.0`
 * `git merge SEADAS-Statistics-9.0.0`
 * `git merge SEADAS-TimeSeries-9.0.0`
-
+* `git merge SEADAS-angular-view-9.0.0`
 
 
 # snap-desktop
@@ -46,7 +46,7 @@ No current conflicts so SEADAS-angular-view-9.0.0 is mergeable into both branche
 
 ## snap-desktop: Merge All Branches
 * `git merge SEADAS-Branding-9.0.2`
-* `git merge SEADAS-Collocate-9.0.2`
+* `git merge SEADAS-collocate-9.0.2`
 * `git merge SEADAS-ColorBarLegend-9.0.0`
 * `git merge SEADAS-ColorManipPalettes-9.0.0`
 * `git merge SEADAS-ColorManipPreferences-9.0.0`
@@ -59,22 +59,25 @@ No current conflicts so SEADAS-angular-view-9.0.0 is mergeable into both branche
 * `git merge SEADAS-ToolbarIcons-9.0.0`
 * `git merge SEADAS-VectorImport-GreyedOut-9.0.0`
 * `git merge SEADAS-TimeSeries-9.0.0`
+* `git merge SEADAS-angular-view-9.0.0`
 
 
 # s3tbx
 
-## snap-engine: Make a copied branch of latest release tag:
+## s3tbx: Make a copied branch of latest release tag:
 * `git checkout 9.0.3 -b SEADAS-8.3.0-S3TBX-9.0.3-SNAP-9.0.3`
 
 ## s3tbx: Merge All Branches
+* `git merge SEADAS-NSIDC-9.0.0`
+* `git merge SEADAS-seadas-reader-fixes-angular-9.0.0`
+* `git merge SEADAS-sentinel3-reader-fixes-9.0.0`
+
+
+Old
 * `git merge SEADAS-HawkeyeL1aFix-9.0.0`
 * `git merge SEADAS-L2QualityMasks-9.0.0`
 * `git merge SEADAS-NSIDC-9.0.0`
 * `git merge SEADAS-PACE-L1C-L1B-V8-9.0.0`
-
-
-
-
 
 
 # OLDER NOTES
