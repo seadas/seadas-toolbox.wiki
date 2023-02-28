@@ -1,3 +1,6 @@
+# Notes
+* suffix "-master" indicates it ties to SNAP master
+* suffix "-9.x-release" indicate it ties to latest SNAP tag
 
 # Collocate
 Needs separate branches.  Could not continue with SEADAS-collocate-9.0.0 as SNAP edit conflicting code
