@@ -1,3 +1,21 @@
+
+# Collocate
+Needs separate branches.  Could not continue with SEADAS-collocate-9.0.0 as SNAP edit conflicting code
+
+* SEADAS-collocate-9.0.2
+* SEADAS-collocate-9.x-release
+* SEADAS-collocate-master
+
+
+# Angular View
+No current conflicts so SEADAS-angular-view-9.0.0 is mergeable into both branches
+* SEADAS-angular-view-9.0.0
+* SEADAS-angular-view-9.x-release
+* SEADAS-angular-view-master
+
+
+
+
 # snap-engine
 
 
