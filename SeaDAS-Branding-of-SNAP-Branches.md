@@ -53,6 +53,7 @@
 * `git checkout 9.0.3 -b SEADAS-8.4.0-S3TBX-9.0.3-SNAP-9.0.4`
 
 ## s3tbx: Merge All Branches
+* `git merge SEADAS-Branding-9.0.0`
 * `git merge SEADAS-NSIDC-9.0.0`
 * `git merge SEADAS-seadas-reader-fixes-angular-9.0.0`
 * `git merge SEADAS-sentinel3-reader-fixes-9.0.0`
@@ -115,6 +116,7 @@
 * `git checkout master -b SEADAS-8.x-S3TBX-master-SNAP-master`
 
 ## s3tbx: Merge All Branches
+* `git merge SEADAS-Branding-9.0.0`
 * `git merge SEADAS-NSIDC-9.0.0`
 * `git merge SEADAS-seadas-reader-fixes-angular-9.0.0`
 * `git merge SEADAS-sentinel3-reader-fixes-9.0.0`
