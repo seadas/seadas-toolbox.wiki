@@ -21,6 +21,7 @@
 * `git merge SEADAS-Statistics-9.0.0`
 * `git merge SEADAS-TimeSeries-9.0.0`
 * `git merge SEADAS-angular-view-9.0.0`
+* `git merge SEADAS-MOD_11_reader_fix-9.0.0`
 
 
 # snap-desktop
@@ -82,6 +83,7 @@
 * `git merge SEADAS-Statistics-9.0.0`
 * `git merge SEADAS-TimeSeries-9.0.0`
 * `git merge SEADAS-angular-view-9.0.0`
+* `git merge SEADAS-MOD_11_reader_fix-9.0.0`
 
 
 # snap-desktop
