@@ -9,12 +9,12 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 # Release Notes
 
 
->These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.2.0).
+>These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.3.0).
 
 ## Versioning
-* Release Date: Dec 12, 2022
-* SeaDAS Toolbox 1.3.0
-* SeaDAS Platform 8.3.0 
+* Release Date: tbd
+* SeaDAS Toolbox 1.4.0
+* SeaDAS Platform 8.4.0 
   * Modification of ESA SNAP 9.0.3 
   * [View ESA SNAP release notes](https://senbox.atlassian.net/browse/SNAP-1570?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(9.0.0%2C%209.0.1%2C%209.0.2%2C%209.0.3))
 * Sentinel-3 Toolbox (S3TBX) 9.0.3 
@@ -22,34 +22,13 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
   * [View ESA S3TBX release notes](https://senbox.atlassian.net/browse/SIIITBX-429?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20in%20(9.0.0%2C%209.0.1%2C%209.0.2%2C%209.0.3))
 
 
-## SeaDAS Toolbox 1.3.0
+## SeaDAS Toolbox 1.4.0
 #### General
-* Menu reorganization:  
-  * All SeaDAS Toolbox components are now placed in one menu location.
 
 
 #### SeaDAS Processors (OCSSW)
 
-* Adds GUI processing support for the following missions (sensors):
-    * Adds MSI_S2A
-    * Adds MSI_S2B
-    * Adds OLCI_S3A
-    * Adds OLCI_S3B
-    * Adds OLI L8 (collection 2)
-    * Adds OLI_l9
 
-* Removes AQUARIUS processing support
-
-* L2gen GUI: 
-  * Bug fix: "Show Defaults" button now works
-  * Bug fix: Product selector now displays correct product names (Previous version incorrectly displayed some products with a missing underscore in the name)
-
-
-* Tooltips added to many processor GUIs
-
-* Bug fix: OCSSW GUI processing now writes to log files in the case where the (~/.seadas8) directory hasn't yet been auto-generated.
-
- 
 
 
 
@@ -60,25 +39,26 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 
 
 
-## SeaDAS Platform 8.3.0
+## SeaDAS Platform 8.4.0
 
 #### General
-* Docker image to facilitate Windows processing
-* Put Spectrum View and RGB Image tools into the main default toolbars
+
 
 #### Tools
-* Statistics Tool (GUI and GPT): 
-  * Adds all functionality previously available in SeaDAS 7.5.3 (significant modification over SeaDAS 8.2.0 version of this tool)
-  * Updated GUI help pages
-* Reproject Tool (GUI and GPT): 
-  * Adds support for masking
-  * Adds capability to use and transfer the valid pixel expression of the source file
-  * Updated GUI help pages
-* Time Series Tool
-  * Adds this tool which was previously in SeaDAS 7.5.3 (no new modifications to this tool)
+* Image Animation Tool:
+  * tbd
+* Angular View Tool:
+  * tbd
+* Color Bar Legend Tool:
+  * Title, Units, and Labels can be generated using a band lookup scheme
+  * Title and Units support some band variables
+  * Title and Units support text formatting such as superscript and subscript
+  * Legend placement on image can adapt of scene shape (vertical vs horizontal)
+  * Default legend placement is now outside image
+  * Margins and spacing is fully formattable
 * Color Manipulation Tool
-  * RGB Image configuration profiles added for PACE-OCI, HawkEye and VIIRS-JPSS1 missions
-  * Added support for users to create customized color schemes which are auto-applied based on the name of the band/raster (setup involves manual editing of two xml files - see Color Manipulation GUI help page)
+  * Reorganized and grouped the palettes within the color palette selector
+
 
 
 
@@ -93,16 +73,7 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 
 ## Sentinel-3 Toolbox (S3TBX) 9.0.3 - (SeaDAS Modified)
 
-* File/Sensor Support
-  * Adds PACE-OCI L1C files
-  * Adds SPEXOne files
-  * Adds HARP2 L1C files
-  * Adds NSIDC files
-  * Adds OCSSW level-3 mapped files (previously these were loaded into SeaDAS as unknown generic files)
 
-* Level-2 file reader adds in a few quality masks for GUI interface (previously available in SeaDAS 7.5.3)
-
-* Updated GUI Help "S3TBX About Page" to indicate that this is a SeaDAS modified version of S3TBX.  
 
 #### Known Issues
 * none 
