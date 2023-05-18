@@ -45,19 +45,25 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 
 
 #### Tools
+* Supports Mac OS Ventura and the Mac m1 chip.
 * Image Animation Tool:
-  * tbd
+  * TBD
 * Angular View Tool:
-  * tbd
+  * TBD
 * Color Bar Legend Tool:
   * Title, Units, and Labels can be generated using a band lookup scheme
-  * Title and Units support some band variables
+  * Title and Units supports some replacement variables such as wavelength, units and description contained with the band raster.
   * Title and Units support text formatting such as superscript and subscript
-  * Legend placement on image can adapt of scene shape (vertical vs horizontal)
+  * Legend placement on image can adapt of scene shape (vertical vs horizontal) based on a default scene image aspect ratio.  Scenes wider than an aspect of (TBD) will have the color bar legend placed horizontally below the image, otherwise the color bar legend will be placed vertically to the right on the scene image.   The default can be altered in the Preference for the Color Bar Legend 
   * Default legend placement is now outside image
-  * Margins and spacing is fully formattable
+  * Margins and spacing are fully adjustable
 * Color Manipulation Tool
-  * Reorganized and grouped the palettes within the color palette selector
+  * Reorganized and grouped the palettes within the color palette selector (TBD)
+* Image Zoom
+  * The default zoom when opening a band image will be slightly zoomed out to account for gridlines and color bar legend potentially being added.  This default can be altered in the Preferences for Image View.
+  * Zooming behavior regarding the mouse wheel interaction has been reversed from earlier SeaDAS versions.  Now moving the mouse wheel forward results in zooming in.  This default can be altered in the Preferences for Image View.
+* Gridlines (Graticules) Tool
+  * Changed label orientation default to be in line with the axis to better allow room for the color bar legend default of its being placed outside the scene image.   This default can be set in the Preference for Map Gridlines.
 
 
 
