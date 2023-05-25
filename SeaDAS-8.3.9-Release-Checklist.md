@@ -14,7 +14,7 @@ On this page: https://seadas.gsfc.nasa.gov/downloads/:
 
 
 Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.9/seadas_8.3.9_mac_installer.sh
-Add some colorful text like "(Fixes Mac OS Ventura issue)"
+Add some colorful text like "(Fixes Mac OS 13 Ventura issue)"
 
 Keep the old link in case pre-Ventura users want to use the solid 8.3.0 release:
 https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_mac_installer.sh
