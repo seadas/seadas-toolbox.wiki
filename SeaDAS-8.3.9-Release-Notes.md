@@ -9,7 +9,7 @@ SeaDAS 8.3.9 is an emergency and temporary release only for Mac OS which enables
 
 ## Versioning
 * Release Date: May 25, 2023
-* SeaDAS Toolbox 1.3.0
+* SeaDAS Toolbox 1.3.0 (modified)
 * SeaDAS Platform 8.3.9 
 * Urgent temporary (Mac OS only) release of SeaDAS to support Mac OS Ventura
 
