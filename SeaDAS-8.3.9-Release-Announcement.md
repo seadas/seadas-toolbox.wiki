@@ -3,7 +3,7 @@
 
 Release Date: May 25, 2023
 
-We are pleased to announce the release of (Mac OS only) SeaDAS 8.3.9.  
+We are pleased to announce the release of SeaDAS 8.3.9 (Mac OS only). 
 
 Highlights of what's new to SeaDAS 8.3.9 (Mac OS only):
 * Fixes Mac OS 13 (Ventura) issue
