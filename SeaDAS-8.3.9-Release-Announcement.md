@@ -1,4 +1,7 @@
 
+# SeaDAS 8.3.9
+
+Release Date: May 25, 2023
 
 We are pleased to announce the release of (Mac OS only) SeaDAS 8.3.9.  
 
@@ -9,6 +12,7 @@ SeaDAS 8.3.9 is an emergency and temporary release only for Mac OS which enables
 For more details, please visit https://seadas.gsfc.nasa.gov/release-notes/version/8.3.9
 
 
+# SeaDAS 8.3.0
 
 Release Date: Dec 13, 2022
 
