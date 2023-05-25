@@ -63,7 +63,11 @@ Do nothing here
 
 * Add to announcements page (which probably should be a listing of all announcements including releases, new video tutorials, conferences, etc.
 
-https://seadas.gsfc.nasa.gov/announcement/
+https://seadas.gsfc.nasa.gov/announcement/ with the contents of
+
+https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.9-Release-Announcement
+
+
 
 
 ## SeaDAS Toolbox Plugin
