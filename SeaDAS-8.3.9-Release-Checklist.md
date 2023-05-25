@@ -42,8 +42,10 @@ Change the red flag warning banner to a green celebration banner:
 
 ## Release Notes
 
-Update https://seadas.gsfc.nasa.gov/release-notes/ with the contents of
+Create https://seadas.gsfc.nasa.gov/release-notes/version/8.3.9/ with the contents of
 https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.9-Release-Notes.
+
+Update https://seadas.gsfc.nasa.gov/release-notes/ to point to https://seadas.gsfc.nasa.gov/release-notes/version/8.3.9/
 
 
 ## Release History
