@@ -3,7 +3,7 @@
 ## Versioning
 
 
-Do nothing here.
+Do nothing
 
 
 ## SeaDAS Platform Installers
@@ -23,7 +23,7 @@ https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_mac_inst
 
 ### Update ocssw images
 
-Do nothing here
+Do nothing
 
 
 ## Update Main SeaDAS Page
