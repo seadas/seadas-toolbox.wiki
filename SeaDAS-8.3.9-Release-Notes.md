@@ -19,6 +19,8 @@ SeaDAS 8.3.9 is an emergency and temporary release only for Mac OS which enables
 ## Notes
 SeaDAS 8.3.9 contains components which are not available through the SeaDAS internal update system.  To upgrade to SeaDAS 8.3.9, download SeaDAS 8.3.9 and install the full package.
 
+Once SeaDAS 8.4.0 is released, please update to that release as SeaDAS 8.3.9 is a temporary release.
+
 
 
 
