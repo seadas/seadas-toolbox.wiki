@@ -36,7 +36,7 @@ Add following summary announcement to bottom of https://seadas.gsfc.nasa.gov
 
 Change the red flag warning banner to a green celebration banner:
 
-"SeaDAS 8.3.9 (Mac OS only) release fixes incompatibility issue with MacOS Ventura 13"
+"SeaDAS 8.3.9 (Mac OS only) release fixes incompatibility issue with MacOS 13 Ventura"
 
 
 
