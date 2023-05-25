@@ -31,7 +31,10 @@ Do nothing
 
 Add following summary announcement to https://seadas.gsfc.nasa.gov 
 
-            The latest version of SeaDAS is 8.3.0, which contains SeaDAS Toolbox (version 1.3.0) and Sentinel-3 Toolbox (version 9.0.3).
+The latest version of SeaDAS is 8.3.0, which contains SeaDAS Toolbox (version 1.3.0) and Sentinel-3 Toolbox (version 9.0.3).  There is also a SeaDAS version 8.3.9 (Mac OS only) which fixes the issue with using Mac OS 13 Ventura.
+
+
+
 
 
 ## Release Notes
