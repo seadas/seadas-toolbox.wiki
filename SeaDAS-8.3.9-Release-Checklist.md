@@ -10,10 +10,10 @@ Do nothing here.
 
 ### Upload installers
 
-On this page: https://seadas.gsfc.nasa.gov/downloads/ add the following links:
+On this page: https://seadas.gsfc.nasa.gov/downloads/:
 
 
-2. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.9/seadas_8.3.9_mac_installer.sh
+Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.9/seadas_8.3.9_mac_installer.sh
 Add some colorful text like "(Fixes Mac OS Ventura issue)"
 
 Keep the old link in case pre-Ventura users want to use the solid 8.3.0 release:
@@ -44,7 +44,7 @@ https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.9-Release-Notes.
 
 Add following brief announcement to https://seadas.gsfc.nasa.gov/history/
 
-        SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP2 L1C files, NSIDC files, OB.DAAC level-3 mapped files), adds major revisions to Statistics Tool, masking support to Reproject Tool, restores Time Series Tool (from SeaDAS 7.5.3), uses docker image to facilitate Windows processing, fixes L2gen GUI bugs and other bugs. SeaDAS 8.3.0 is now considered to have essentially all the tools/capabilities of it's legacy SeaDAS 7.5.3 (which will no longer be supported). SeaDAS 8.3.0 uses a modification of ESA SNAP (version 9.0.3) and ESA S3TBX (version 9.0.3).
+SeaDAS 8.3.9 is an emergency and temporary release only for Mac OS which enables SeaDAS to be run on Mac OS 13 (Ventura). The latest Mac OS Ventura deprecated and stopped supporting some of SeaDAS's underlying Java and Netbeans software causing the SeaDAS GUI menu and popup tool windows to no longer work in SeaDAS 8.3.0 and in earlier versions of SeaDAS 8. SeaDAS 8.3.9 contains upgrades which fix this issue on Mac OS Ventura. SeaDAS 8.3.9 does contain new tools and new features intended for the upcoming SeaDAS 8.4.0 which may not be complete. It also contains help pages which have not been updated since SeaDAS 8.3.0. SeaDAS 8.3.9 does not tie to a specific SNAP release version, but SeaDAS 8.4.0 is planned for release later this summer and will tie to SNAP 10 after it's release.
 
 
 
