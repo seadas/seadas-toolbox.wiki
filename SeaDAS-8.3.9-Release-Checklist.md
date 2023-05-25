@@ -3,15 +3,7 @@
 ## Versioning
 
 
-* Edit this file 
-https://seadas.gsfc.nasa.gov/downloads/SEADAS_TOOLBOX_VERSION.txt (which sets remote SeaDAS Toolbox version):
-
-        1.3.0
-
-* Edit this file 
-https://seadas.gsfc.nasa.gov/downloads/VERSION.txt (which sets remote SeaDAS version):
-
-        8.3.0
+Do nothing here.
 
 
 ## SeaDAS Platform Installers
@@ -20,18 +12,18 @@ https://seadas.gsfc.nasa.gov/downloads/VERSION.txt (which sets remote SeaDAS ver
 
 On this page: https://seadas.gsfc.nasa.gov/downloads/ add the following links:
 
-1. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_windows64_installer.exe
-2. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_mac_installer.sh
-3. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_linux64_installer.sh
+
+2. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.9/seadas_8.3.9_mac_installer.sh
+Add some colorful text like "(Fixes Mac OS Ventura issue)"
+
+Keep the old link in case pre-Ventura users want to use the solid 8.3.0 release:
+https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.3.0/seadas_8.3.0_mac_installer.sh
+
 
 
 ### Update ocssw images
 
-Update this page https://seadas.gsfc.nasa.gov/downloads/ with the following images
-
-<img width="649" alt="location" src="https://user-images.githubusercontent.com/825620/206242612-153d2b5d-a5d0-4804-a059-88b29e6a4ed1.png">
-
-<img width="748" alt="installers" src="https://user-images.githubusercontent.com/825620/206242592-93d361ef-8f10-499b-9fcb-1086eb27432e.png">
+Do nothing here
 
 
 ## Update Main SeaDAS Page
@@ -45,7 +37,7 @@ Add following summary announcement to https://seadas.gsfc.nasa.gov
 ## Release Notes
 
 Update https://seadas.gsfc.nasa.gov/release-notes/ with the contents of
-https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.0-Release-Notes.
+https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.9-Release-Notes.
 
 
 ## Release History
@@ -58,22 +50,12 @@ Add following brief announcement to https://seadas.gsfc.nasa.gov/history/
 
 ## Help Pages
 
-* Update command line help for SeaDAS processors in GUI
-* Update the install_ocssw.png file in install_ocssw help page
-* Update with 8.3.0 Help
-
-https://seadas.gsfc.nasa.gov/help/
+Do nothing here
 
 
 ## Update Center
 
-### Update with 8.3.0 nbm files
-
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/seadas-toolbox/updates.xml.gz
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap/updates.xml.gz
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-toolboxes/updates.xml.gz
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-supported-plugins/updates.xml.gz
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-community-plugins/updates.xml.gz
+Do nothing here
 
 
 
