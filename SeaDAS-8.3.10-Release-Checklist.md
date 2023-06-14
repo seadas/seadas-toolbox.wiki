@@ -38,6 +38,8 @@ Change the green celebration banner:
 
 "SeaDAS 8.3.10 (Mac OS only) release fixes incompatibility issue with MacOS 13 Ventura"
 
+Change line to:
+"Last update: SeaDAS 8.3.0 (December 12, 2022), SeaDAS 8.3.10 (June 14, 2023)"
 
 
 ## Release Notes
