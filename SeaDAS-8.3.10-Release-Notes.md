@@ -7,6 +7,7 @@
 * SeaDAS Toolbox 1.3.0 (modified)
 * SeaDAS Platform 8.3.10 
 * Urgent temporary (Mac OS only) release of SeaDAS to support Mac OS Ventura.
+* Fixes bugs in the previous SeaDAS 8.3.9 (Mac OS Only) release.
 
 
 ## Details
