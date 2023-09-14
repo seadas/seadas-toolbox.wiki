@@ -63,3 +63,13 @@ for /F %i in ('docker images -a -q') do docker rmi -f %i
 
 
 ## How to build docker image from a Dockerfile
+
+## How to run docker image in Linux from command line
+
+1. docker login (login with your username and password on DockerHub)
+
+2. docker run -v $HOME/ocssw:/root/ocssw -v $HOME/seadasClientServerShared:/root/seadasClientServerShared -p 6400:6400 -p 6402:6402 -p 6403:6403 -t seadas/ocssw-run:1.1
+
+NOTE: After an upgrade, you may permission denied message. In that case, execute the following command:
+sudo chmod 666 /var/run/docker.sock
+
