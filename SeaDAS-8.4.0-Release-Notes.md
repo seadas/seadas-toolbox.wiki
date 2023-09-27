@@ -23,7 +23,7 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 
 ## SeaDAS Toolbox 1.4.0
 #### General
-
+* Supports Mac OS Ventura and the Mac m1 chip.
 
 #### Tools
 
