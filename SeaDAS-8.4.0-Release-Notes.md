@@ -45,12 +45,17 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 * Supports Mac OS Ventura and the Mac m1 chip.
 
 #### Tools
-
-* Image Animation Tool:
-  * TBD
-* Angular View Tool:
-  * TBD
-* Color Bar Legend Tool:
+* Image Animation Tool (new tool):
+  * Creates an animation across selected bands.
+  * Creates an animation of the Angular View plots across selected band.
+  * Creates an animation of the Spectrum View plots across selected band.
+* Angular View Tool (new tool):
+  * This enables a plot of the band value across view angles of the band.
+* Annotation Metadata Layer Tool:
+  * This tool enables adding metadata and custom annotations to the scene image.  This includes header, footer and margin annotations.
+* Soft Button Tool (new tool):
+  * This tool enable multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.
+* Color Bar Legend Tool (modification):
    * Colorbar legend can be configured by band-dependent configuration schemes.  
    * Colorbar legend title supports file/band metadata replacement variables.
    * Colorbar legend title and units support text formatting such as superscript and subscript.
@@ -59,12 +64,12 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
    * Colorbar legend placement default is now outside scene image.
    * Colorbar legend margins and spacing are now fully adjustable.
 
-* Color Manipulation Tool
+* Color Manipulation Tool (modification):
   * Color palette selector has been reorganized and grouped to make color palettes easier to find within the selector.
-* Image Zoom
+* Image Zoom (modification):
   * The default zoom when opening a band image will be slightly zoomed out to account for gridlines and color bar legend potentially being added.  This default can be altered in the Preferences for Image View.
   * Zooming behavior regarding the mouse wheel interaction has been reversed from earlier SeaDAS versions.  Now moving the mouse wheel forward results in zooming in.  This default can be altered in the Preferences for Image View.
-* Gridlines (Graticules) Tool
+* Gridlines (Graticules) Tool (modification):
   * Changed label orientation default to be in line with the axis to better allow room for the color bar legend default of its being placed outside the scene image.   This default can be set in the Preference for Map Gridlines.
 
 
