@@ -47,10 +47,10 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 #### Tools
 * Image Animation Tool (new tool):
   * Creates an animation across selected bands.
-  * Creates an animation of the Angular View plots across selected band.
-  * Creates an animation of the Spectrum View plots across selected band.
+  * Creates an animation of the Angular View plots across selected bands.
+  * Creates an animation of the Spectrum View plots across selected bands.
 * Angular View Tool (new tool):
-  * This enables a plot of the band value across view angles of the band.
+  * This enables a plot of the band value across angular data of the band.  The supported angular data is  view angle, sensor zenith angle, sensor azimuth angle and scattering angle.
 * Annotation Metadata Layer Tool:
   * This tool enables adding metadata and custom annotations to the scene image.  This includes header, footer and margin annotations.
 * Soft Button Tool (new tool):
