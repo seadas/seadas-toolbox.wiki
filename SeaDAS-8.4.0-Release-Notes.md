@@ -57,7 +57,7 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
   * This tool enables adding metadata and custom annotations to the scene image.  This includes header, footer and margin annotations.
 
 * Soft Button Tool (new tool):
-  * This tool enable multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.
+  * This tool enables multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.  This tool also enables setting the scene image zoom.
 
 * Color Bar Legend Tool (modification):
   * Colorbar legend can be configured by band-dependent configuration schemes.  
