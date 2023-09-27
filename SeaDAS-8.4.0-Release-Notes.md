@@ -25,6 +25,14 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 #### General
 
 
+#### Tools
+
+* Image Animation Tool (new tool):
+  * Creates an animation across selected bands.
+  * Creates an animation of the Angular View plots across selected bands.
+  * Creates an animation of the Spectrum View plots across selected bands.
+
+
 #### SeaDAS Processors (OCSSW)
 
 
@@ -44,10 +52,7 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 * Supports Mac OS Ventura and the Mac m1 chip.
 
 #### Tools
-* Image Animation Tool (new tool):
-  * Creates an animation across selected bands.
-  * Creates an animation of the Angular View plots across selected bands.
-  * Creates an animation of the Spectrum View plots across selected bands.
+
 
 * Angular View Tool (new tool):
   * This enables a plot of the band value across angular data of the band.  The supported angular data is  view angle, sensor zenith angle, sensor azimuth angle and scattering angle.
