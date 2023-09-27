@@ -26,14 +26,6 @@ On this page: https://seadas.gsfc.nasa.gov/downloads/ add the following links:
 3. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/8.4.0/seadas_8.4.0_linux64_installer.sh
 
 
-### Update ocssw images
-
-Update this page https://seadas.gsfc.nasa.gov/downloads/ with the following images
-
-<img width="649" alt="location" src="https://user-images.githubusercontent.com/825620/206242612-153d2b5d-a5d0-4804-a059-88b29e6a4ed1.png">
-
-<img width="748" alt="installers" src="https://user-images.githubusercontent.com/825620/206242592-93d361ef-8f10-499b-9fcb-1086eb27432e.png">
-
 
 ## Update Main SeaDAS Page
 
