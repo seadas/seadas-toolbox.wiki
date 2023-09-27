@@ -42,23 +42,25 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 ## SeaDAS Platform 8.4.0
 
 #### General
-
+* Supports Mac OS Ventura and the Mac m1 chip.
 
 #### Tools
-* Supports Mac OS Ventura and the Mac m1 chip.
+
 * Image Animation Tool:
   * TBD
 * Angular View Tool:
   * TBD
 * Color Bar Legend Tool:
-  * Title, Units, and Labels can be generated using a band lookup scheme
-  * Title and Units supports some replacement variables such as wavelength, units and description contained with the band raster.
-  * Title and Units support text formatting such as superscript and subscript
-  * Legend placement on image can adapt of scene shape (vertical vs horizontal) based on a default scene image aspect ratio.  Scenes wider than an aspect of (TBD) will have the color bar legend placed horizontally below the image, otherwise the color bar legend will be placed vertically to the right on the scene image.   The default can be altered in the Preference for the Color Bar Legend 
-  * Default legend placement is now outside image
-  * Margins and spacing are fully adjustable
+   * Colorbar legend can be configured by band-dependent configuration schemes.  
+   * Colorbar legend title supports file/band metadata replacement variables.
+   * Colorbar legend title and units support text formatting such as superscript and subscript.
+   * Colorbar legend units can display caret-notated text as actual superscripts
+   * Colorbar legend placement on scene image can adapt to scene shape (vertical vs horizontal) based on a default scene image aspect ratio. 
+   * Colorbar legend placement default is now outside scene image.
+   * Colorbar legend margins and spacing are now fully adjustable.
+
 * Color Manipulation Tool
-  * Reorganized and grouped the palettes within the color palette selector (TBD)
+  * Color palette selector has been reorganized and grouped to make color palettes easier to find within the selector.
 * Image Zoom
   * The default zoom when opening a band image will be slightly zoomed out to account for gridlines and color bar legend potentially being added.  This default can be altered in the Preferences for Image View.
   * Zooming behavior regarding the mouse wheel interaction has been reversed from earlier SeaDAS versions.  Now moving the mouse wheel forward results in zooming in.  This default can be altered in the Preferences for Image View.
