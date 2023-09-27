@@ -8,12 +8,12 @@ Highlights of what's new to SeaDAS 8.4.0:
 * Adds Angular View Tool: create band value plot across angular data (view angle, sensor zenith angle, sensor azimuth angle and scattering angle)
 * Adds Annotation Metadata Layer Tool: enables metadata and custom annotations (header, footer and margin).
 * Adds Soft Button Tool: enables multiple layer tools to be assigned to a single button. 
-
+* Color Bar Legend Tool revised to support band-dependent configurations, metadata annotation, and dynamic orientation to scene image. 
 * Supports Mac OS Ventura and the Mac m1 chip.
 
 
-* SeaDAS 8.3.0 uses a modification of ESA SNAP (version 9.0.3) and ESA S3TBX (version 9.0.3).
-* Supports V2022.3 OCSSW release tag
+* SeaDAS 8.4.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.  
+* Supports V2022.3 OCSSW release tag 
 
 
 For more details, please visit https://seadas.gsfc.nasa.gov/release-notes/.
