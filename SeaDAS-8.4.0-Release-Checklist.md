@@ -7,12 +7,12 @@
 * Edit this file 
 https://seadas.gsfc.nasa.gov/downloads/SEADAS_TOOLBOX_VERSION.txt (which sets remote SeaDAS Toolbox version):
 
-        1.3.0
+        1.4.0
 
 * Edit this file 
 https://seadas.gsfc.nasa.gov/downloads/VERSION.txt (which sets remote SeaDAS version):
 
-        8.3.0
+        8.4.0
 
 
 ## SeaDAS Platform Installers
