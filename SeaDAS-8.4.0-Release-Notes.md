@@ -105,7 +105,7 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 ## Optical Toolbox 10.0.0* - (SeaDAS Modified of unreleased SNAP version)
 
 #### File Reader
-  * Support HARP2 files* (HARP2 file configuration is not finalized and is subject to change)
+  * Supports HARP2 files* (HARP2 file configuration is not finalized and is subject to change)
   * Supports SPEXone files*  (SPEXone file configuration is not finalized and is subject to change)
 
 
