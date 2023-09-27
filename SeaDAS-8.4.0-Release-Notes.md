@@ -27,7 +27,7 @@ SeaDAS 8.4.0 adds new tools: Image Animator, Angular View, Annotation Metadata L
 
 #### Tools
 
-* Image Animation Tool (new tool):
+* Image Animator Tool (new tool):
   * Creates an animation across selected bands.
   * Creates an animation of the Angular View plots across selected bands.
   * Creates an animation of the Spectrum View plots across selected bands.
