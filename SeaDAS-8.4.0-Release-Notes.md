@@ -15,8 +15,8 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 * Release Date: tbd
 * SeaDAS Toolbox 1.4.0
 * SeaDAS Platform 8.4.0 
-  * Modification of ESA SNAP 9.0.3 
-  * [View ESA SNAP release notes](https://senbox.atlassian.net/browse/SNAP-3429?jql=project%20%3D%20SNAP%20AND%20fixVersion%20in%20(9.0.0%2C%209.0.1%2C%209.0.2%2C%209.0.3)))
+  * Modification of ESA SNAP 10.0.0* (an unreleased version as of Sept 19, 2023) 
+  * [View ESA SNAP release notes](https://senbox.atlassian.net/browse/SNAP-3541?jql=project%20%3D%20SNAP%20AND%20fixVersion%20%3D%2010.0.0)))
 * Sentinel-3 Toolbox (S3TBX) 9.0.3 
   * Modification of ESA S3TBX 9.0.3 
   * [View ESA S3TBX release notes](https://senbox.atlassian.net/browse/SIIITBX-429?filter=-4&jql=project%20%3D%20SIIITBX%20AND%20fixVersion%20in%20(9.0.0%2C%209.0.1%2C%209.0.2%2C%209.0.3))
