@@ -63,6 +63,7 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
    * Colorbar legend placement on scene image can adapt to scene shape (vertical vs horizontal) based on a default scene image aspect ratio. 
    * Colorbar legend placement default is now outside scene image.
    * Colorbar legend margins and spacing are now fully adjustable.
+  * Fixed bug where an already added and customized colorbar legend sometimes would get reset to defaults
 
 * Color Manipulation Tool (modification):
   * Color palette selector has been reorganized and grouped to make color palettes easier to find within the selector.
@@ -72,7 +73,14 @@ SeaDAS 8.3.0 adds support to many files (PACE-OCI L1C files, SPEXOne files, HARP
 * Gridlines (Graticules) Tool (modification):
   * Changed label orientation default to be in line with the axis to better allow room for the color bar legend default of its being placed outside the scene image.   This default can be set in the Preference for Map Gridlines.
 
+* Layer Editor (modification):
+  * Arrangement and alignment of data entry fields has been modified to improve usability.
 
+* Vector Layer Visibility (modification):
+  * When a user adds a Pin, Geometry, or Ground Control Point, the respective layer is automatically made visible so the user can see what they just added.
+
+* No-Data Layer (modification):
+  * Fixed issue where No-Data layer would sometimes change unexpectedly.
 
 
 
