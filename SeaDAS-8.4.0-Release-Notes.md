@@ -23,7 +23,7 @@ SeaDAS 8.4.0 adds new tools: Image Animator, Angular View, Annotation Metadata L
 
 ## SeaDAS Toolbox 1.4.0
 #### General
-* Supports Mac OS Ventura and the Mac m1 chip.
+* Supports Mac OS Ventura and the Mac M1/M2 chip.
 
 #### Tools
 
