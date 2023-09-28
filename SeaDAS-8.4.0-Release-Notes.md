@@ -34,7 +34,7 @@ SeaDAS 8.4.0 adds new tools: Image Animator, Angular View, Annotation Metadata L
 
 
 #### SeaDAS Processors (OCSSW)
-* Adds GUI processing for VIIRS NOOA21.
+* Adds GUI processing support for VIIRS NOOA21.
 
 
 
@@ -49,7 +49,7 @@ SeaDAS 8.4.0 adds new tools: Image Animator, Angular View, Annotation Metadata L
 ## SeaDAS Platform 8.4.0
 
 #### General
-* Supports Mac OS Ventura and the Mac m1 chip.
+* Supports Mac OS Ventura and the Mac M1/M2 chip.
 
 #### Tools
 
