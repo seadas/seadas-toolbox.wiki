@@ -108,13 +108,8 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
 #### File Readers
 
 * File/Sensor Support
-  * Adds PACE-OCI L1C files
-  * Adds SPEXOne files (SPEXOne file configuration is not finalized and is subject to change)
-  * Adds HARP2 L1C files (HARP2 file configuration is not finalized and is subject to change)
-  * Adds NSIDC files
-  * Adds OCSSW level-3 mapped files (previously these were loaded into SeaDAS as unknown generic files)
-
-* Level-2 file reader adds in a few quality masks for GUI interface (previously available in SeaDAS 7.5.3)
+  * Updated support for SPEXOne files (SPEXOne file configuration is not finalized and is subject to change)
+  * Updated support for HARP2 L1C files (HARP2 file configuration is not finalized and is subject to change)
 
 
 
