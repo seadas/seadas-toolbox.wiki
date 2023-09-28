@@ -34,7 +34,7 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
 
 
 #### SeaDAS Processors (OCSSW)
-* Adds GUI processing support for VIIRS NOOA21.
+* Adds GUI processing support for VIIRS NOAA21.
 
 
 
