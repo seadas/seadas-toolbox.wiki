@@ -63,6 +63,22 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
 
 * L2 masks added to preferences
 
+* No-Data Layer: 
+  * Limits to data with valid pixel geocoding: but old behavior available in preferences
+
+* L3mapgen:
+  * Added many proj4 projections
+
+* L2bin:
+  * Added more parameters
+
+* L3bin GUI:
+  * Added more parameters
+
+* Improved formatting of OCSSW GUIs
+  * Textfields now larger for certain parameters.
+
+
 
 * Angular View Tool (new tool):
   * This enables a plot of the band value across angular data of the band.  The supported angular data is  view angle, sensor zenith angle, sensor azimuth angle and scattering angle.
