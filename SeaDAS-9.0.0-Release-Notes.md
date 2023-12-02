@@ -79,6 +79,7 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
   * Textfields now larger for certain parameters.
 
 
+## Improvements since 8.3.0
 
 * Angular View Tool (new tool):
   * This enables a plot of the band value across angular data of the band.  The supported angular data is  view angle, sensor zenith angle, sensor azimuth angle and scattering angle.
