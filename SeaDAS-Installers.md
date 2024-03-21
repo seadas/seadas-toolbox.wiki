@@ -33,7 +33,31 @@ Self-signed digital signature does not work. Need to purchase a commercial one.
 
 ####  SeaDAS Linux Installer
 
-SeaDAS Linux installer is created using the makeself tool.
+1. git pull in all 4 directories
+ 
+2. delete opttbx, seadas, snap in the directory of seadas-toolbox/seadas-installer/izpack-installer/src/main/izpack/packs
+ 
+3. cp install-for-linux.xml to install.xml in the directory of seadas-toolbox/seadas-installer/izpack-installer/src/main/izpack/
+ 
+4. 'mvn clean install -Dmaven.test.skip=true' in the directory seadas-toolbox/seadas-installer
+ 
+5. cp seadas-toolbox/seadas-installer/izpack-installer/target/seadas-izpack-installer.jar ~/installer-files/linux/seadas-installer-dir/seadas-izpack-linux-installer.jar
+ 
+6. run the command in installer-files/max/makeself.script; makeself.script needs to be edited if making the installer on station101
+
+(SeaDAS Linux installer is created using the makeself tool.)
+
 
 ####  SeaDAS Mac Installer
+1. git pull in all 4 directories
+ 
+2. delete opttbx, seadas, snap in the directory of seadas-toolbox/seadas-installer/izpack-installer/src/main/izpack/packs
+ 
+3. cp install-for-mac.xml to install.xml in the directory of seadas-toolbox/seadas-installer/izpack-installer/src/main/izpack/
+ 
+4. 'mvn clean install -Dmaven.test.skip=true' in the directory seadas-toolbox/seadas-installer
+ 
+5. cp seadas-toolbox/seadas-installer/izpack-installer/target/seadas-izpack-installer.jar ~/installer-files/mac/seadas-installer-dir/seadas-izpack-mac-installer.jar
+ 
+6. run the command in installer-files/max/makeself.script
 
