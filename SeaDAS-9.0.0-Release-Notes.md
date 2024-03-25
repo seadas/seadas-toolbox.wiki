@@ -1,4 +1,4 @@
-# **# THIS PAGE IS UNDER CONSTRUCTION AND IS COPIED FROM 8.4.0**
+# **# THIS PAGE IS UNDER CONSTRUCTION **
 
 # Release blurb for Software History webpage
 SeaDAS 9.0.0 refines new tools (tools which were introduced in 8.4.0 in Beta form): Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  
@@ -81,15 +81,15 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 #### Tools
 
 
-* Angular View Tool (introduced in SeaDAS 8.4.0 as a Beta version):
+* Angular View Tool (refinement - introduced in SeaDAS 8.4.0 as a Beta version):
   * This tool enables a plot of the band value across angular data of the band.  The supported angular data is view angle, sensor zenith angle, sensor azimuth angle and scattering angle. 
   * SeaDAS 9.0.0 refines this tool.  Improves some system performance issues.  Support added for the specific band groupings of PACE data.
 
-* Annotation Metadata Layer Tool (introduced in SeaDAS 8.4.0 as a Beta version):
+* Annotation Metadata Layer Tool (refinement - introduced in SeaDAS 8.4.0 as a Beta version):
   * This tool enables adding metadata and custom annotations to the scene image.  This includes header, footer and margin annotations.  
   * SeaDAS 9.0.0 refines this tool.  Supports annotation of RGB images.  
 
-* Soft Button Tool (introduced in SeaDAS 8.4.0 as a Beta version):
+* Soft Button Tool (refinement -introduced in SeaDAS 8.4.0 as a Beta version):
   * This tool enables multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.  This tool also enables setting the scene image zoom and position.
   * SeaDAS 9.0.0 refines this tool.  Supports applying toggle behavior simulataneously to all opened band view windows.  Supports image positioning.   
 
@@ -148,8 +148,9 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 #### File Readers
 
 * File/Sensor Support
-  * Updated support for SPEXOne files (SPEXOne file configuration is not finalized and is subject to change)
-  * Updated support for HARP2 L1C files (HARP2 file configuration is not finalized and is subject to change)
+  * Supports OCI files (TBD: elaborate on levels/support)
+  * Supports SPEXOne files (TBD: elaborate on levels/support)
+  * Supports HARP2 L1C files (TBD: elaborate on levels/support)
 
 
 
