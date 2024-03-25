@@ -68,25 +68,18 @@ The Color Bar Legend Tool has been revised to support band-dependent configurati
   * SeaDAS 9.0.0 refines this tool.  Supports applying toggle behavior simulataneously to all opened band view windows.  Supports image positioning.   
 
 
-
-
-
-
-
-
 * Color Bar Legend Tool (modification):
-  * Colorbar legend can be configured by band-dependent configuration schemes.  
-  * Colorbar legend title supports file/band metadata replacement variables.
-  * Colorbar legend title and units support text formatting such as superscript and subscript.
-  * Colorbar legend units can display caret-notated text as actual superscripts
-  * Colorbar legend placement on scene image can adapt to scene shape (vertical vs horizontal) based on a default scene image aspect ratio. 
-  * Colorbar legend placement default is now outside scene image.
-  * Colorbar legend margins and spacing are now fully adjustable.
-  * Fixed bug where an already added and customized colorbar legend sometimes would get reset to defaults
+  * Minor reorganization of the layer editor (with some fields being moved to the preferences)
+  * Enablement issue of the title and units fields is fixed in the layer editor
+  
 
-* Color Manipulation Tool (modification):
-  * Color palette selector has been reorganized and grouped to make color palettes easier to find within the selector.
+* Color Manager Tool (modification):
+  * Performance issues in the colorbar image selector are improved by reducing the number of color palettes images to display in this selector (this is user configurable and all color palettes are available with the direct palette file selector tool).
+  * CYAN color palette has been added
 
+* RGB Image Tool:
+  * A master "valid pixel expression" has been added to optionally override individual band level "valid pixel expressions".  Band level No-Data values are retained.
+  * Color range can be now configured in the preferences to automatically be applied.
 
 
 
