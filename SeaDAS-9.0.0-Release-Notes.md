@@ -3,8 +3,10 @@
 # Release blurb for Software History webpage
 SeaDAS 9.0.0 refines new tools (tools which were introduced in 8.4.0 in Beta form): Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  
 
+# EDIT
+The Color Bar Legend Tool has been revised to support band-dependent configurations, metadata annotation, and dynamic orientation to scene image. Various other minor additions and bug fixes have been implemented. 
 
-The Color Bar Legend Tool has been revised to support band-dependent configurations, metadata annotation, and dynamic orientation to scene image. Various other minor additions and bug fixes have been implemented. This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 8.4.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.
+This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 8.4.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.
 
 
 
@@ -85,34 +87,33 @@ The Color Bar Legend Tool has been revised to support band-dependent configurati
 
 
 * Image Export:
+  * Bug fixed where export of image to full size was sometimes off by one pixel 
+  * Bug fixed where export of image view region was incorrectly allowing full resolution
 
 
+* Image View:
+  * Image zoom and image positioning can configured in the preferences to be applied when an image is opened. 
+  * Layers can be configured in preferences to be automatically added when an image is opened.
+
+* Land Mask Tool:
+  * Refined to improve system performance in default run scenarios.  Now coastline masks are not automatically created unless user specified.
+
+* Bathymetry Mask Tool:
+  * Refined to improve system performance in default run scenarios.  Now topography and elevation bands are not automatically created unless user specified.
 
 
+* No-Data Layer:
+  * Preference added to specify whether or not pixels which do not contain geocoding are flagged as no data. 
 
-
-* Image Zoom (modification):
-  * The default zoom when opening a band image will be slightly zoomed out to account for gridlines and color bar legend potentially being added.  This default can be altered in the Preferences for Image View.
-  * Zooming behavior regarding the mouse wheel interaction has been reversed from earlier SeaDAS versions.  Now moving the mouse wheel forward results in zooming in.  This default can be altered in the Preferences for Image View.
-
-* Map Gridlines (Graticules) Tool (modification):
-  * Changed label orientation default to be in line with the axis to better allow room for the color bar legend default of its being placed outside the scene image.   This default can be set in the Preference for Map Gridlines.
-
-* Layer Editor (modification):
-  * Arrangement and alignment of data entry fields has been modified to improve usability.
-
-* Vector Layer Visibility (modification):
-  * When a user adds a Pin, Geometry, or Ground Control Point, the respective layer is automatically made visible so the user can see what they just added.
-
-* No-Data Layer (modification):
-  * Fixed issue where No-Data layer would sometimes change unexpectedly.
-
-
+* Statistics Tool:
+  * ROI masking and flag masking are more clearly delineated, with all masks in the file now being available to both masking functions.
 
 
 #### Known Issues
 * GPT
   * gpt (graph processing tool) command line entries require full file path
+  * Layer Editor can get out of sync with selected layer in Layer Manager (user workaround: the layer editor still works, but it is one-layer click event behind, and the user can activate the desired layer by clicking another layer in Layer Manager) 
+  * Clicking a view window tab selects the view window as the active view, but does not auto-select the corresponding band as the active band.  This can lead to confusion when run band-based tools.  (user workaround: click the band in the File Manager will auto-select both the band and its view window and will avoid this issue).
 
 
 
