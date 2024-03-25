@@ -36,10 +36,32 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * This tool can create an animation of band scene images, an animation of the Angular View plot and an animation of the Spectrum View plot.  These animations can be bound to user specified bands.
   * SeaDAS 9.0.0 refines this tool.  Specific band groupings of PACE HARP2 and PACE SPEXone have been added.
  
+* Level-2 File Flag Masks
+  * Level-2 flag masks are now fully configurable in preferences regarding color, transparency and sort order.  Default order is now alphabetical (with LAND being unique and place at the top of the layer stack).  Order is easily changeable to bit order within the preferences.
+  * Level-2 Composite masks are now configurable in the preferences to conveniently provide the user with their own multi-mask composite.
 
 
 #### SeaDAS Processors (OCSSW)
 * Adds GUI processing support for PACE OCI
+* Georegion_Gen GUI added
+* L2merge GUI added
+* L3binmerge GUI added
+* L2-Gen GUI: issue fixed where product selector only functioned for OC suite.   Supports PACE OCI.
+* L2bin GUI: 
+  * Revised format to give larger user-input textfields to certain parameters.
+  * Fields added: area_weighting, composite_scheme, composite_prod and lat/lon fields.
+  * Field "flaguse" textfield much wider.
+  * Bug fix: Field "flaguse" now interacts correctly with its checkbox selector sub-component GUI
+  * Preferences page added.
+* L3mapgen GUI:
+  * Revised format to give larger user-input textfields to certain parameters.
+  * Fields added: num_cache
+  * Preferences page added
+* L3bin GUI:
+  * Fields added: reduce_fac, composite_scheme and composite_prod
+
+
+
 
 
 
@@ -145,7 +167,7 @@ Please follow these [guidelines](https://seadas.gsfc.nasa.gov/installers/snap-se
 
 ## SeaDAS General Overview
 
-The SeaDAS 8 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Sentinel-3 Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Sentinel-3 Toolbox.
+The SeaDAS 9 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Sentinel-3 Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Sentinel-3 Toolbox.
 >_Note: SeaDAS 8 and onward is a significant modification over SeaDAS 7.5.3 regarding the core components and inner framework of the GUI. To get started see: SeaDAS 8.x Download, Installation, and Run Instructions_
 
 ## SeaDAS Legacy Software Overview
