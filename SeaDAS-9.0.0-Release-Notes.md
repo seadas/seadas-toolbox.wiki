@@ -53,14 +53,17 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
 #### Tools
 
 
-* Angular View Tool (new tool):
-  * This enables a plot of the band value across angular data of the band.  The supported angular data is  view angle, sensor zenith angle, sensor azimuth angle and scattering angle.
+* Angular View Tool (introduced in SeaDAS 8.4.0 as a Beta version):
+  * This enables a plot of the band value across angular data of the band.  The supported angular data is  view angle, sensor zenith angle, sensor azimuth angle and scattering angle. 
+  * SeaDAS 9.0.0 refines this tool.  Improves some system performance issues.  Support added for the specific band groupings of PACE data.
 
-* Annotation Metadata Layer Tool (new tool):
-  * This tool enables adding metadata and custom annotations to the scene image.  This includes header, footer and margin annotations.
+* Annotation Metadata Layer Tool (introduced in SeaDAS 8.4.0 as a Beta version):
+  * This tool enables adding metadata and custom annotations to the scene image.  This includes header, footer and margin annotations.  
+  * SeaDAS 9.0.0 refines this tool.  Supports annotation of RGB images.  
 
-* Soft Button Tool (new tool):
-  * This tool enables multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.  This tool also enables setting the scene image zoom.
+* Soft Button Tool (introduced in SeaDAS 8.4.0 as a Beta version):
+  * This tool enables multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.  This tool also enables setting the scene image zoom and position.
+  * SeaDAS 9.0.0 refines this tool.  Supports applying toggle behavior simulataneously to all opened band view windows.  Supports image positioning.   
 
 * Color Bar Legend Tool (modification):
   * Colorbar legend can be configured by band-dependent configuration schemes.  
