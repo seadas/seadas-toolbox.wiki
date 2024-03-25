@@ -1,3 +1,5 @@
+# **# THIS PAGE IS UNDER CONSTRUCTION AND IS COPIED FROM 8.4.0**
+
 # Release blurb for Software History webpage
 SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  The Color Bar Legend Tool has been revised to support band-dependent configurations, metadata annotation, and dynamic orientation to scene image. Various other minor additions and bug fixes have been implemented. This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 8.4.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.
 
@@ -9,7 +11,7 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
 >These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.3.0).
 
 ## Versioning
-* Release Date: 
+* Release Date: Sept. 29, 2023
 * SeaDAS Toolbox 1.4.0
 * SeaDAS Platform 8.4.0 
   * Modification of ESA SNAP 10.0.0* (an unreleased version as of Sept 19, 2023) 
@@ -43,52 +45,21 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
 
 
 
-## SeaDAS Platform 9.0.0
+## SeaDAS Platform 8.4.0
 
 #### General
 * Supports Mac OS Ventura and the Mac M1/M2 chip.
 
 #### Tools
 
-* Image View:
-  * When a band is opened the image will automatically display zoomed out with the color bar legend, map gridlines, image metadata annotation and no data layer already displayed by default.  Preference configuration options have been added to govern this behavior.
-  * Map gridlines won't be displayed if raster isn't fully geocoded
-  
-* Soft Button Tool (new tool):
-  * Modification: Favorite masks can be toggled both on and off.
-  * Modification: Map gridlines won't be displayed if raster isn't fully geocoded.
-
-* Annotation Metadata Layer Tool (new tool):
-  * Modification: Primary editor slightly simplified with full features available in preferences.
-
-* L2 masks added to preferences
-
-* No-Data Layer: 
-  * Limits to data with valid pixel geocoding: but old behavior available in preferences
-
-* L3mapgen:
-  * Added many proj4 projections
-
-* L2bin:
-  * Added more parameters
-
-* L3bin GUI:
-  * Added more parameters
-
-* Improved formatting of OCSSW GUIs
-  * Textfields now larger for certain parameters.
-
-
-## Improvements since 8.3.0
 
 * Angular View Tool (new tool):
   * This enables a plot of the band value across angular data of the band.  The supported angular data is  view angle, sensor zenith angle, sensor azimuth angle and scattering angle.
 
+* Annotation Metadata Layer Tool (new tool):
+  * This tool enables adding metadata and custom annotations to the scene image.  This includes header, footer and margin annotations.
 
-
-
-
-
+* Soft Button Tool (new tool):
   * This tool enables multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.  This tool also enables setting the scene image zoom.
 
 * Color Bar Legend Tool (modification):
