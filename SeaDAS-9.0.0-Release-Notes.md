@@ -10,11 +10,11 @@ The Color Bar Legend Tool has been revised to support band-dependent configurati
 # Release Notes
 
 
->These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.3.0).
+>These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.4.0).
 
 ## Versioning
 * Release Date: April ?, 2024
-* SeaDAS Toolbox 1.4.0
+* SeaDAS Toolbox 2.0.0
 * SeaDAS Platform 9.0.0 
   * Modification of ESA SNAP 10.0.0* (an unreleased version as of Jan 5, 2024) 
 * Optical Toolbox 10.0.0 
@@ -67,6 +67,13 @@ The Color Bar Legend Tool has been revised to support band-dependent configurati
   * This tool enables multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.  This tool also enables setting the scene image zoom and position.
   * SeaDAS 9.0.0 refines this tool.  Supports applying toggle behavior simulataneously to all opened band view windows.  Supports image positioning.   
 
+
+
+
+
+
+
+
 * Color Bar Legend Tool (modification):
   * Colorbar legend can be configured by band-dependent configuration schemes.  
   * Colorbar legend title supports file/band metadata replacement variables.
@@ -79,6 +86,10 @@ The Color Bar Legend Tool has been revised to support band-dependent configurati
 
 * Color Manipulation Tool (modification):
   * Color palette selector has been reorganized and grouped to make color palettes easier to find within the selector.
+
+
+
+
 
 * Image Zoom (modification):
   * The default zoom when opening a band image will be slightly zoomed out to account for gridlines and color bar legend potentially being added.  This default can be altered in the Preferences for Image View.
