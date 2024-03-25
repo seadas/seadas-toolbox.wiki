@@ -1,4 +1,4 @@
-# **# THIS PAGE IS UNDER CONSTRUCTION **
+# ** THIS PAGE IS UNDER CONSTRUCTION **
 
 # Release blurb for Software History webpage
 SeaDAS 9.0.0 refines new tools (tools which were introduced in 8.4.0 in Beta form): Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  
