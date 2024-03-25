@@ -32,7 +32,7 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 #### Tools
 
-* Image Animator Tool (refinement - originally introduced in SeaDAS 8.4.0 as a Beta version):
+* Image Animator Tool (refinement - introduced in SeaDAS 8.4.0 as a Beta version):
   * This tool can create an animation of band scene images, an animation of the Angular View plot and an animation of the Spectrum View plot.  These animations can be bound to user specified bands.
   * SeaDAS 9.0.0 refines this tool.  Specific band groupings of PACE HARP2 and PACE SPEXone have been added.
  
