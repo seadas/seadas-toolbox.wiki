@@ -135,6 +135,7 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 #### Known Issues
 * GPT
   * gpt (graph processing tool) command line entries require full file path
+* General
   * Layer Editor can get out of sync with selected layer in Layer Manager (user workaround: the layer editor still works, but it is one-layer click event behind, and the user can activate the desired layer by clicking another layer in Layer Manager) 
   * Clicking a view window tab selects the view window as the active view, but does not auto-select the corresponding band as the active band.  This can lead to confusion when run band-based tools.  (user workaround: click the band in the File Manager will auto-select both the band and its view window and will avoid this issue).
 
