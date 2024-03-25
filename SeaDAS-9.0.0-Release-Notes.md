@@ -20,9 +20,9 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 * Release Date: April ?, 2024
 * SeaDAS Toolbox 2.0.0
 * SeaDAS Platform 9.0.0 
-  * Modification of ESA SNAP 10.0.0* (an unreleased SNAP development dated at Jan 5, 2024) 
+  * Modification of ESA SNAP 10.0.0* (based on unreleased SNAP development code dated Jan 5, 2024) 
 * Optical Toolbox 10.0.0 
-  * Modification of ESA Optical Toolbox 10.0.0*  (an unreleased SNAP development dated at Jan 5, 2024)
+  * Modification of ESA Optical Toolbox 10.0.0*  (based on unreleased SNAP development code dated Jan 5, 2024)
 
 
 
