@@ -3,10 +3,11 @@
 # Release blurb for Software History webpage
 SeaDAS 9.0.0 refines new tools (tools which were introduced in 8.4.0 in Beta form): Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  
 
-# EDIT
-The Color Bar Legend Tool has been revised to support band-dependent configurations, metadata annotation, and dynamic orientation to scene image. Various other minor additions and bug fixes have been implemented. 
+more text TBD
+ 
+Various other minor additions and bug fixes have been implemented. 
 
-This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 8.4.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.
+This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.
 
 
 
