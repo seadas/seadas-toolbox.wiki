@@ -1,7 +1,8 @@
 # **# THIS PAGE IS UNDER CONSTRUCTION AND IS COPIED FROM 8.4.0**
 
 # Release blurb for Software History webpage
-SeaDAS 9.0.0 adds revises new tools (which were introduced in 8.4.0 in Beta form): Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  
+SeaDAS 9.0.0 refines new tools (tools which were introduced in 8.4.0 in Beta form): Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  
+
 
 The Color Bar Legend Tool has been revised to support band-dependent configurations, metadata annotation, and dynamic orientation to scene image. Various other minor additions and bug fixes have been implemented. This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 8.4.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.
 
@@ -80,6 +81,12 @@ The Color Bar Legend Tool has been revised to support band-dependent configurati
 * RGB Image Tool:
   * A master "valid pixel expression" has been added to optionally override individual band level "valid pixel expressions".  Band level No-Data values are retained.
   * Color range can be now configured in the preferences to automatically be applied.
+  * True Color RGB profiles added for PACE OCI
+
+
+* Image Export:
+
+
 
 
 
