@@ -1,7 +1,9 @@
 # **# THIS PAGE IS UNDER CONSTRUCTION AND IS COPIED FROM 8.4.0**
 
 # Release blurb for Software History webpage
-SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  The Color Bar Legend Tool has been revised to support band-dependent configurations, metadata annotation, and dynamic orientation to scene image. Various other minor additions and bug fixes have been implemented. This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 8.4.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.
+SeaDAS 9.0.0 adds revises new tools (which were introduced in 8.4.0 in Beta form): Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  
+
+The Color Bar Legend Tool has been revised to support band-dependent configurations, metadata annotation, and dynamic orientation to scene image. Various other minor additions and bug fixes have been implemented. This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 8.4.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.
 
 
 
@@ -11,29 +13,29 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
 >These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.3.0).
 
 ## Versioning
-* Release Date: Sept. 29, 2023
+* Release Date: April ?, 2024
 * SeaDAS Toolbox 1.4.0
-* SeaDAS Platform 8.4.0 
-  * Modification of ESA SNAP 10.0.0* (an unreleased version as of Sept 19, 2023) 
+* SeaDAS Platform 9.0.0 
+  * Modification of ESA SNAP 10.0.0* (an unreleased version as of Jan 5, 2024) 
 * Optical Toolbox 10.0.0 
-  * Modification of ESA Optical Toolbox 10.0.0*  (an unreleased version as of Sept 19, 2023)
+  * Modification of ESA Optical Toolbox 10.0.0*  (an unreleased version as of Jan 5, 2024)
 
 
 
-## SeaDAS Toolbox 1.4.0
+## SeaDAS Toolbox 2.0.0
 #### General
 * Supports Mac OS Ventura and the Mac M1/M2 chip.
 
 #### Tools
 
-* Image Animator Tool (new tool):
-  * Creates an animation across selected bands.
-  * Creates an animation of the Angular View plots across selected bands.
-  * Creates an animation of the Spectrum View plots across selected bands.
+* Image Animator Tool (introduced in SeaDAS 8.4.0 as a Beta version):
+  * This tool can create an animation of band scene images, an animation of the Angular View plot and an animation of the Spectrum View plot.  These animations can be bound to user specified bands.
+  * SeaDAS 9.0.0 refines this tool.  Specific band groupings of PACE HARP2 and PACE SPEXone have been added.
+ 
 
 
 #### SeaDAS Processors (OCSSW)
-* Adds GUI processing support for VIIRS NOAA21.
+* Adds GUI processing support for PACE OCI
 
 
 
@@ -45,7 +47,7 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
 
 
 
-## SeaDAS Platform 8.4.0
+## SeaDAS Platform 9.0.0
 
 #### General
 * Supports Mac OS Ventura and the Mac M1/M2 chip.
@@ -54,7 +56,7 @@ SeaDAS 8.4.0 adds new tools: Angular View, Image Animator (band images, angular 
 
 
 * Angular View Tool (introduced in SeaDAS 8.4.0 as a Beta version):
-  * This enables a plot of the band value across angular data of the band.  The supported angular data is  view angle, sensor zenith angle, sensor azimuth angle and scattering angle. 
+  * This tool enables a plot of the band value across angular data of the band.  The supported angular data is view angle, sensor zenith angle, sensor azimuth angle and scattering angle. 
   * SeaDAS 9.0.0 refines this tool.  Improves some system performance issues.  Support added for the specific band groupings of PACE data.
 
 * Annotation Metadata Layer Tool (introduced in SeaDAS 8.4.0 as a Beta version):
