@@ -138,7 +138,8 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 * General
   * Layer Editor can get out of sync with selected layer in Layer Manager (user workaround: the layer editor still works, but it is one-layer click event behind, and the user can activate the desired layer by clicking another layer in Layer Manager) 
   * Clicking a view window tab selects the view window as the active view, but does not auto-select the corresponding band as the active band.  This can lead to confusion when run band-based tools.  (user workaround: click the band in the File Manager will auto-select both the band and its view window and will avoid this issue).
-
+  * Spectrum View Tool and Angular View Tool do not contain progress monitors.  These tools can take several minutes to run with PACE data (and without a progress monitor SeaDAS looks as if it freezes ... but it is likely just running and not finished). 
+  * System performance is a concern with large files and the user should adjust the settings in the "Performance" preferences page which defaults VM to 8Gig.  But 8Gig virtual memory may not ideally be enough for some files, so if the user has a computer with sufficient RAM then this VM can be increased if needed.
 
 
 
