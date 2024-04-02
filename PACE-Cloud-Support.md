@@ -1,4 +1,4 @@
-###  Which services PACE needs from the cloud services?
+###  PACE needs from cloud services
 
 ###  SeaDAS Features in support of PACE
 
