@@ -142,7 +142,8 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
-* PACE OCI science processing is now fully supported.
+* **Science processor support:** 
+  * PACE OCI is now fully supported.
 
 * **L2merge:** _This tool merges multiple level-2 files into a single level-2 file._
   * GUI support has been added.
