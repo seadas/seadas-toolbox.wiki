@@ -139,11 +139,21 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 
 
-#### SeaDAS Science Processors (OCSSW)
-* Adds GUI processing support for PACE OCI
+## Science Processors
+> Modifications to the GUI support of the SeaDAS science processors (OCSSW)
+
+* PACE OCI science processing is now fully supported.
+
+* **L2merge:** _This tool merges multiple level-2 files into a single level-2 file._
+  * GUI support has been added.
+
+* **L3binmerge:** _This tool merges multiple level-3 binned files into a single level-3 binned file._
+  * GUI support has been added.
+
+
 * Georegion_Gen GUI added
-* L2merge GUI added
-* L3binmerge GUI added
+
+
 * L2-Gen GUI: issue fixed where product selector only functioned for OC suite.   Supports PACE OCI.
 * L2bin GUI: 
   * Revised format to give larger user-input textfields to certain parameters.
