@@ -30,16 +30,20 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 * Supports Mac OS Ventura and the Mac M1/M2 chip.
 
 
-#### File Support
+#### File Reader
 
-* File/Sensor Support
-  * Supports OCI files (TBD: elaborate on levels/support)
-  * Supports SPEXOne files (TBD: elaborate on levels/support)
-  * Supports HARP2 L1C files (TBD: elaborate on levels/support)
+* File/Sensor Support: 
+  * PACE OCI files are now fully supported (includes visualization and science processing).   
+  * PACE SPEXOne files are supported for visualization/analysis only.
+  * PACE HARP2 files are supported for visualization/analysis only.
+  * Newer format Sentinel-2 MSI files are not yet supported.
 
-* Level-2 File Flag Masks
-  * Level-2 flag masks are now fully configurable in preferences regarding color, transparency and sort order.  Default order is now alphabetical (with LAND being unique and place at the top of the layer stack).  Order is easily changeable to bit order within the preferences.
-  * Level-2 Composite masks are now configurable in the preferences to conveniently provide the user with their own multi-mask composite.
+* **Level-2 File Flag Masks:** _This file reader feature automatically creates masks from level-2 flags._
+  * A preference page has been added.
+  * Color and transparency of the level-2 flag masks is now fully configurable in the preferences.
+  * Sort order of the level-2 flag masks is now fully configurable in the preferences.
+  * Default sort order of the level-2 flag masks is alphabetical (except for LAND which is placed at the top of layer stack).
+  * Multi-flag composite masks are now available and configurable in the preferences.
 
 
 
