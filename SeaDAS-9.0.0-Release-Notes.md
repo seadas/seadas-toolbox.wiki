@@ -17,13 +17,23 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 >These release notes depict the primary changes which have occurred since the previous release (SeaDAS 8.4.0).
 
 ## Versioning
-* Release Date: April ?, 2024
+* Release Date: April 10, 2024
 * SeaDAS Toolbox 2.0.0
 * SeaDAS Platform 9.0.0 
   * Modification of ESA SNAP 10.0.0* (extends from unreleased SNAP development code dated Jan 5, 2024) 
 * Optical Toolbox 10.0.0 
   * Modification of ESA Optical Toolbox 10.0.0*  (extends from unreleased SNAP development code dated Jan 5, 2024)
 
+* SeaDAS Download:
+  * Windows: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.0.0_windows64_installer.exe
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.0.0_mac_installer.sh
+  * Linux: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.0.0_linux64_installer.sh
+
+* Code Repositories:
+  * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-9.0.0 
+  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-9.0.0 
+  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-9.0.0 
+  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.0.0 
 
 
 ## Operating Systems and Platform
@@ -185,7 +195,8 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 
 
-#### Known Issues
+## Known Issues
+> Highlights some known issues or helpful hints to user stumbling blocks
 
 * General
   * Layer Editor can get out of sync with selected layer in Layer Manager (user workaround: the layer editor still works, but it is one-layer click event behind, and the user can activate the desired layer by clicking another layer in Layer Manager) 
