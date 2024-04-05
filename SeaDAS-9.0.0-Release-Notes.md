@@ -104,6 +104,7 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 * **Land Mask Tool:** _This tool creates a land band and mask in a file._
   * System performance improved by limiting default behavior to create only a land band and mask.
   * Coastline mask is now optionally created.
+  * Preference page added.
 
 
 * **No-Data Layer Tool:** _This tool adds a color to pixels which have a value equal to the No-Data value._
@@ -145,29 +146,39 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 * **Science processor support:** 
   * PACE OCI is now fully supported.
 
+
+* **Georegion_gen:** _This tool creates a raster region mask file based on either a Shapefile or WKT file._
+  * GUI support has been added.
+
+
 * **L2merge:** _This tool merges multiple level-2 files into a single level-2 file._
   * GUI support has been added.
+
+
+* **L2bin:** _This tool creates a level-3 binned file from an input level-2 file or list of input level-2 files._
+  * Fields added: "area_weighting", "composite_scheme", "composite_prod" and geographic boundary fields.
+  * Text entry fields made wider for applicable parameters (including "flaguse").
+  * Parameter "flaguse" now interacts correctly with its checkbox selector popup user interface.
+  * Preferences page added.
+
+
+* **L3bin:** _This tool creates a level-3 binned file from an input level-3 file or list of input level-3 files._
+  * Fields added: "reduce_fac", "composite_scheme" and "composite_prod".
+
 
 * **L3binmerge:** _This tool merges multiple level-3 binned files into a single level-3 binned file._
   * GUI support has been added.
 
 
-* Georegion_Gen GUI added
-
-
-* L2-Gen GUI: issue fixed where product selector only functioned for OC suite.   Supports PACE OCI.
-* L2bin GUI: 
-  * Revised format to give larger user-input textfields to certain parameters.
-  * Fields added: area_weighting, composite_scheme, composite_prod and lat/lon fields.
-  * Field "flaguse" textfield much wider.
-  * Bug fix: Field "flaguse" now interacts correctly with its checkbox selector sub-component GUI
+* **L3mapgen:** _This tool creates a mapped file from an input level-3 file._
+  * Text entry fields made wider for applicable parameters.
+  * Parameter added: "num_cache".
   * Preferences page added.
-* L3mapgen GUI:
-  * Revised format to give larger user-input textfields to certain parameters.
-  * Fields added: num_cache
-  * Preferences page added
-* L3bin GUI:
-  * Fields added: reduce_fac, composite_scheme and composite_prod
+
+
+* **L2Gen:** _This tool creates a level-2 file from an input level-1 file._
+  * Issue fixed where product selector only functioned for OC suite.   
+  * Supports PACE OCI.
 
 
 
