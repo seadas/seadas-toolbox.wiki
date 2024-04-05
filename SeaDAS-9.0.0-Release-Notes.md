@@ -61,13 +61,14 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * Plot boundary fields added to help the user readily define a specific range of values for the x-axis and the y-axis.  
   * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
 
-* Annotation Metadata Layer Tool: This tool enables adding metadata and custom annotations to the scene image which includes header, footer and margin annotations.  
+* Annotation Metadata Tool: This tool enables adding metadata and custom annotations to a scene image.  
   * Refinements with minor bugs fixes and organization (previous version 8.4.0 was a Beta version of this tool)  
   * RGB images can now be annotated.  
 
-* Soft Button Tool (refinement -introduced in SeaDAS 8.4.0 as a Beta version):
-  * This tool enables multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.  This tool also enables setting the scene image zoom and position.
-  * SeaDAS 9.0.0 refines this tool.  Supports applying toggle behavior simulataneously to all opened band view windows.  Supports image positioning.   
+* Soft Button Tool: This tool enables multiple layer tools to be assigned to a single button.  For instance: with a single click the user can enable the Map Gridlines Layer, Color Bar Legend Layer, Annotation Metadata Layer, and turn on a list of their favorite masks.  This tool also enables setting the scene image zoom and position.
+  * Refinements with minor bugs fixes and organization (previous version 8.4.0 was a Beta version of this tool)  
+  * Image positioning and zoom is now supported.
+  * Toggle behavior can now be applied simultaneously to all open band view windows.
 
 
 * Color Bar Legend Tool (modification):
