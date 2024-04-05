@@ -26,11 +26,16 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 
 
-#### Platform OS Support
-* Supports Mac OS Ventura and the Mac M1/M2 chip.
+## Operating Systems and Platform
+>Platform dependent support and features
+
+* Mac OS Ventura and the Mac M1/M2 chip is now supported.
+* Docker: text TBD
 
 
-#### File Reader
+
+## File Readers
+>Modifications to the file readers.
 
 * File/Sensor Support: 
   * PACE OCI files are now fully supported (includes visualization and science processing).   
@@ -48,8 +53,8 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 
 
-#### General Tools
-
+## General Tools
+>Modifications to the general tools.
 
 * **Angular View Tool:** _This tool enables a plot of values across data at different angles (view angle, sensor zenith angle, sensor azimuth angle and scattering angle)._
   * First official release (previously a Beta version).
