@@ -1,4 +1,4 @@
-Instructions for the download, installation and run of SeaDAS 8.x.  These instructions are platform specific.  For instructions on subsequent installation of the OCSSW science processors click here.  link TBD
+Instructions for the download, installation and run of SeaDAS 9.x or 8.x.  These instructions are platform specific.  For instructions on subsequent installation of the OCSSW science processors click here.  link TBD
 
 In this documentation the following generic notation is used:
 * `{version}` = the SeaDAS Platform version number.
