@@ -61,17 +61,17 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * RGB images can now be annotated.  
 
 
-* **Bathymetry Mask Tool:** _This tool adds bathymetry data and mask to a file._
+* **Bathymetry Mask Tool:** _This tool create a bathymetry band and mask in a file._
   * System performance improved by limiting default behavior to create only a bathymetry band and mask.
   * Topography and elevation bands are now optionally created.
 
 
-*** Color Bar Legend Tool:**  _This tool creates a legend of the color palette and it's corresponding data values._
+* ** Color Bar Legend Tool:**  _This tool creates a legend of the color palette and it's corresponding data values._
   * Layer editor has been slightly reorganization with some lesser used fields being moved to the preferences.
   * Title and units fields incorrect enablement issue has been fixed.
   
 
-*** Color Manager Tool:** _This tool controls the color palette, along with its range and scaling, being applied to an image._
+* ** Color Manager Tool:** _This tool controls the color palette, along with its range and scaling, being applied to an image._
   * Performance issues in the colorbar image selector are improved by reducing the number of color palettes images displayed by default.
   * CYAN color palette has been added.
   * Color schemes configurations added for several PACE OCI data products
@@ -83,17 +83,26 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * Animation movie can be exported.
 
 
-*** Image Export:** _This tool exports scene view images to a file._
+* ** Image Export:** _This tool exports scene view images to a file._
   * Bug fixed where export of image to full size was sometimes off by one pixel. 
   * Bug fixed where export of image view region was falsely allowing full resolution.
 
 
-*** Image View:** _This tool creates a scene image view window of a band._ 
+* ** Image View:** _This tool creates a scene image view window of a band._ 
   * Image zoom and image positioning can now be configured in the preferences to be automatically applied when an image is opened. 
   * Several layer tools can now be configured in preferences to be automatically applied when an image is opened.
 
 
-*** RGB Image Tool:** __This tools creates "true color" and "false color" images derived from red, green and blue channels.
+* **Land Mask Tool:** _This tool creates a land band and mask in a file._
+  * System performance improved by limiting default behavior to create only a land band and mask.
+  * Coastline mask is now optionally created.
+
+
+* **No-Data Layer Tool:** _This tool adds a color to pixels which have a value equal to the No-Data value._
+  * Preference added to specify whether or not pixels which do not contain geocoding are flagged as No-Data. 
+
+
+* ** RGB Image Tool:** __This tools creates "true color" and "false color" images derived from red, green and blue channels.
   * A primary "valid pixel expression" has been added to optionally enable override any band dependent "valid pixel expressions".  
   * Band level No-Data values are retained.
   * Color range can be now be configured in the preferences to automatically be applied.
@@ -114,30 +123,11 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
 
 
+* **Statistics Tool:** _This tool computes statistical information, including histogram plots, for any bands in a file._
+  * ROI masking and flag masking are more clearly delineated with their logical expressions. 
+  * ROI masking and flag masking each now support all masks contained within the file.
 
  
-
-
-
-
-
-
-
-
-
-
-* Land Mask Tool:
-  * Refined to improve system performance in default run scenarios.  Now coastline masks are not automatically created unless user specified.
-
-
-* No-Data Layer:
-  * Preference added to specify whether or not pixels which do not contain geocoding are flagged as no data. 
-
-* Statistics Tool:
-  * ROI masking and flag masking are more clearly delineated, with all masks in the file now being available to both masking functions.
-
-
-
 
 
 
