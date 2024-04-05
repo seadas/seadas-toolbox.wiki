@@ -37,6 +37,12 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * Supports SPEXOne files (TBD: elaborate on levels/support)
   * Supports HARP2 L1C files (TBD: elaborate on levels/support)
 
+* Level-2 File Flag Masks
+  * Level-2 flag masks are now fully configurable in preferences regarding color, transparency and sort order.  Default order is now alphabetical (with LAND being unique and place at the top of the layer stack).  Order is easily changeable to bit order within the preferences.
+  * Level-2 Composite masks are now configurable in the preferences to conveniently provide the user with their own multi-mask composite.
+
+
+
 
 #### General Tools
 
@@ -58,6 +64,12 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * Refinements with minor bugs fixes and organization.  
   * RGB images can now be annotated.  
 
+* **Bathymetry Mask Tool:** _This tool adds bathymetry data and mask to a file._
+  * System performance improved by limiting default behavior to create only a bathymetry band and mask.
+  * Topography and elevation bands are now optionally created.
+
+
+
 * **Soft Button Tool:** _This feature enables multiple tools to be assigned to a single one-click button._  
   * First official release (previously a Beta version)
   * Refinements with minor bugs fixes and organization.
@@ -69,10 +81,6 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * This tool can create an animation of band scene images, an animation of the Angular View plot and an animation of the Spectrum View plot.  These animations can be bound to user specified bands.
   * SeaDAS 9.0.0 refines this tool.  Specific band groupings of PACE HARP2 and PACE SPEXone have been added.
  
-* Level-2 File Flag Masks
-  * Level-2 flag masks are now fully configurable in preferences regarding color, transparency and sort order.  Default order is now alphabetical (with LAND being unique and place at the top of the layer stack).  Order is easily changeable to bit order within the preferences.
-  * Level-2 Composite masks are now configurable in the preferences to conveniently provide the user with their own multi-mask composite.
-
 
 
 * Color Bar Legend Tool (modification):
@@ -101,9 +109,6 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 * Land Mask Tool:
   * Refined to improve system performance in default run scenarios.  Now coastline masks are not automatically created unless user specified.
-
-* Bathymetry Mask Tool:
-  * Refined to improve system performance in default run scenarios.  Now topography and elevation bands are not automatically created unless user specified.
 
 
 * No-Data Layer:
