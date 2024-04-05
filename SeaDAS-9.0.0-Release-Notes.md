@@ -1,13 +1,7 @@
 # ** THIS PAGE IS UNDER CONSTRUCTION **
 
 # Release blurb for Software History webpage
-SeaDAS 9.0.0 refines new tools (tools which were introduced in 8.4.0 in Beta form): Angular View, Image Animator (band images, angular view plots, spectrum view plots), Annotation Metadata Layer, and the Soft Button user assignable tool.  
-
-more text TBD
- 
-Various other minor additions and bug fixes have been implemented. 
-
-This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.
+SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone, and HARP2) and supports the science processing of PACE OCI Data.  The Spectrum View tool and Angular View tools have been revised to handle the needs of analyzing PACE data with its abundance of spectral and angular based bands.  New tools refined (previously in Beta version) are: Angular View, Image Animator, Annotation Metadata, and the Soft Button user assignable feature.  Preferences pages and new fields have been added for many of the science processing tools.  Several new science processing tools have been added.  Visualization of level-2 files now is improved with a preference page which allows user configuration of mask colors and order as well as several configurable multi-flag composite masks.  Various other minor additions and bug fixes have been implemented. This version supports Mac OS Ventura and the Mac M1/M2 chip.  
 
 
 
@@ -18,12 +12,11 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 ## Versioning
 * SeaDAS Platform 9.0.0 
+>Modification of SNAP (Jan 5, 2024) development code.
 * SeaDAS Toolbox 2.0.0
 * Release Date: April 10, 2024
 
-  * Modification of ESA SNAP 10.0.0* (extends from unreleased SNAP development code dated Jan 5, 2024) 
-* Optical Toolbox 10.0.0 
-  * Modification of ESA Optical Toolbox 10.0.0*  (extends from unreleased SNAP development code dated Jan 5, 2024)
+
 
 * SeaDAS Download:
   * Windows: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.0.0_windows64_installer.exe
