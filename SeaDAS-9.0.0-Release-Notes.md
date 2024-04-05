@@ -40,22 +40,15 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 #### General Tools
 
-* Image Animator Tool (refinement - introduced in SeaDAS 8.4.0 as a Beta version):
-  * This tool can create an animation of band scene images, an animation of the Angular View plot and an animation of the Spectrum View plot.  These animations can be bound to user specified bands.
-  * SeaDAS 9.0.0 refines this tool.  Specific band groupings of PACE HARP2 and PACE SPEXone have been added.
- 
-* Level-2 File Flag Masks
-  * Level-2 flag masks are now fully configurable in preferences regarding color, transparency and sort order.  Default order is now alphabetical (with LAND being unique and place at the top of the layer stack).  Order is easily changeable to bit order within the preferences.
-  * Level-2 Composite masks are now configurable in the preferences to conveniently provide the user with their own multi-mask composite.
 
 
+* Angular View Tool: This tool enables a plot of values across data at different angles (view angle, sensor zenith angle, sensor azimuth angle and scattering angle).
+  * Refinements with minor bugs fixes and organization (previous version 8.4.0 was a Beta version of this tool)  
+  * Band groupings added for PACE sensors
+  * System performance improved with bug fixes which will reduce the chance of freeze events.  
+  * Progress monitor added which will be helpful for the longer run durations of files containing a lot of angular bands  
 
-
-* Angular View Tool (refinement - introduced in SeaDAS 8.4.0 as a Beta version):
-  * This tool enables a plot of the band value across angular data of the band.  The supported angular data is view angle, sensor zenith angle, sensor azimuth angle and scattering angle. 
-  * SeaDAS 9.0.0 refines this tool.  Improves some system performance issues.  Support added for the specific band groupings of PACE data.
-
-* Spectrum View Tool: this tool enables a plot across data at different wavelengths
+* Spectrum View Tool: this tool enables a plot of value across data at different wavelengths.
   * System performance improved with bug fixes which will reduce the chance of freeze events.  
   * Progress monitor added which will be helpful for the longer run durations of files containing a lot of spectral bands 
   * Plot boundary fields added to help the user readily define a specific range of values for the x-axis and the y-axis.  
@@ -69,6 +62,16 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * Refinements with minor bugs fixes and organization (previous version 8.4.0 was a Beta version of this tool)  
   * Image positioning and zoom is now supported.
   * Toggle behavior can now be applied simultaneously to all open band view windows.
+
+
+* Image Animator Tool (refinement - introduced in SeaDAS 8.4.0 as a Beta version):
+  * This tool can create an animation of band scene images, an animation of the Angular View plot and an animation of the Spectrum View plot.  These animations can be bound to user specified bands.
+  * SeaDAS 9.0.0 refines this tool.  Specific band groupings of PACE HARP2 and PACE SPEXone have been added.
+ 
+* Level-2 File Flag Masks
+  * Level-2 flag masks are now fully configurable in preferences regarding color, transparency and sort order.  Default order is now alphabetical (with LAND being unique and place at the top of the layer stack).  Order is easily changeable to bit order within the preferences.
+  * Level-2 Composite masks are now configurable in the preferences to conveniently provide the user with their own multi-mask composite.
+
 
 
 * Color Bar Legend Tool (modification):
