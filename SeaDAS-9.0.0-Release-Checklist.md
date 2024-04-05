@@ -24,6 +24,11 @@ On this page: https://seadas.gsfc.nasa.gov/downloads/ add the following links:
 2. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.0.0_mac_installer.sh
 3. Add Link: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.0.0_linux64_installer.sh
 
+### Update installer instructions
+
+1. Update this image: https://seadas.gsfc.nasa.gov/files/install_ocssw_2.png which is on this page https://seadas.gsfc.nasa.gov/downloads/
+
+<img width="748" alt="install_ocssw2" src="https://github.com/seadas/seadas-toolbox/assets/825620/7b00574b-0647-4c1f-a515-db6bc4f498fe">
 
 
 ## Update Main SeaDAS Page
