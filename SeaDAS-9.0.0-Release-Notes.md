@@ -26,7 +26,7 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 
 
-#### General
+#### Platform OS Support
 * Supports Mac OS Ventura and the Mac M1/M2 chip.
 
 
@@ -116,7 +116,7 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 
 
-#### SeaDAS Processors (OCSSW)
+#### SeaDAS Science Processors (OCSSW)
 * Adds GUI processing support for PACE OCI
 * Georegion_Gen GUI added
 * L2merge GUI added
