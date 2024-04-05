@@ -1,7 +1,7 @@
 # ** THIS PAGE IS UNDER CONSTRUCTION **
 
 # Release blurb for Software History webpage
-SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone, and HARP2) and supports the science processing of PACE OCI Data.  The Spectrum View tool and Angular View tools have been revised to handle the needs of analyzing PACE data with its abundance of spectral and angular based bands.  New tools refined (previously in Beta version) are: Angular View, Image Animator, Annotation Metadata, and the Soft Button user assignable feature.  Preferences pages and new fields have been added for many of the science processing tools.  Several new science processing tools have been added.  Visualization of level-2 files now is improved with a preference page which allows user configuration of mask colors and order as well as several configurable multi-flag composite masks.  Various other minor additions and bug fixes have been implemented. This version supports Mac OS Ventura and the Mac M1/M2 chip.  
+SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone, and HARP2) and supports the science processing of PACE OCI Data.  The Spectrum View tool and Angular View tools have been revised to handle the needs of analyzing PACE data with its abundance of spectral and angular based bands.  New tools refined (previously in Beta version) are: Angular View, Image Animator, Annotation Metadata, and the Soft Button user assignable feature.  Preferences pages and new fields have been added for many of the science processing tools.  Several new science processing tools have been added.  Visualization of level-2 files now is improved with a preference page which allows user configuration of mask colors and order as well as several configurable multi-flag composite masks.  Various other minor additions and bug fixes have been implemented. This version supports Mac OS Ventura and the Mac M1/M2 chip.  Docker images are available to support processing on Windows. 
 
 
 
@@ -12,7 +12,7 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 
 ## Versioning
 * SeaDAS Platform 9.0.0 
->Modification of SNAP (Jan 5, 2024) development code.
+  * Modification of SNAP 10.x (Jan 5, 2024) development code.
 * SeaDAS Toolbox 2.0.0
 * Release Date: April 10, 2024
 
@@ -31,10 +31,13 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 
 
 ## Operating Systems and Platform
->Platform dependent support and features
+>Modifications to add/improve platform dependent support
+* Mac OS:
+  * Mac OS Ventura support added.
+  * Mac M1/M2 chip support added.
+* **Docker:** _The tool provides capability of science processing operations on Windows._
+  * TBD: List update/improvements
 
-* Mac OS Ventura and the Mac M1/M2 chip is now supported.
-* Docker: text TBD
 
 
 
