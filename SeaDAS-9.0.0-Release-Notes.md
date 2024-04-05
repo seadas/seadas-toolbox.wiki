@@ -47,31 +47,33 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 #### General Tools
 
 
-
 * **Angular View Tool:** _This tool enables a plot of values across data at different angles (view angle, sensor zenith angle, sensor azimuth angle and scattering angle)._
-  * First official release (previously a Beta version)
-  * Refinements with minor bugs fixes and organization   
-  * Band groupings added for PACE sensors
+  * First official release (previously a Beta version).
+  * Refinements with minor bugs fixes and organization.  
+  * Band groupings added for PACE sensors.
   * System performance improved with bug fixes which will reduce the chance of freeze events.  
-  * Progress monitor added which will be helpful for the longer run durations of files containing a lot of angular bands  
+  * Progress monitor added which will be helpful for the longer run durations of files containing a lot of angular bands.  
 
 
 * **Annotation Metadata Tool:** _This tool enables adding metadata and custom annotations to a scene image._  
-  * First official release (previously a Beta version)
+  * First official release (previously a Beta version).
   * Refinements with minor bugs fixes and organization.  
   * RGB images can now be annotated.  
+
 
 * **Bathymetry Mask Tool:** _This tool adds bathymetry data and mask to a file._
   * System performance improved by limiting default behavior to create only a bathymetry band and mask.
   * Topography and elevation bands are now optionally created.
 
+
 * **Image Animator Tool:** _This tool can create an animation of: scene images, Angular View plots and Spectrum View plots._  
-  * First official release (previously a Beta version)
+  * First official release (previously a Beta version).
   * Band groupings added for PACE HARP2 and PACE SPEXone.
   * Animation movie can be exported.
 
+
 * **Soft Button Tool:** _This feature enables multiple tools to be assigned to a single one-click button._  
-  * First official release (previously a Beta version)
+  * First official release (previously a Beta version).
   * Refinements with minor bugs fixes and organization.
   * Image positioning and zoom is now supported.
   * Toggle behavior can now be applied simultaneously to all open band view windows.
