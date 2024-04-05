@@ -46,6 +46,8 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 
 #### General Tools
 
+
+
 * **Angular View Tool:** _This tool enables a plot of values across data at different angles (view angle, sensor zenith angle, sensor azimuth angle and scattering angle)._
   * First official release (previously a Beta version)
   * Refinements with minor bugs fixes and organization   
@@ -63,7 +65,10 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * System performance improved by limiting default behavior to create only a bathymetry band and mask.
   * Topography and elevation bands are now optionally created.
 
-
+* **Image Animator Tool:** _This tool can create an animation of: scene images, Angular View plots and Spectrum View plots._  
+  * First official release (previously a Beta version)
+  * Band groupings added for PACE HARP2 and PACE SPEXone.
+  * Animation movie can be exported.
 
 * **Soft Button Tool:** _This feature enables multiple tools to be assigned to a single one-click button._  
   * First official release (previously a Beta version)
@@ -79,9 +84,7 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
 
 
-* Image Animator Tool (refinement - introduced in SeaDAS 8.4.0 as a Beta version):
-  * This tool can create an animation of band scene images, an animation of the Angular View plot and an animation of the Spectrum View plot.  These animations can be bound to user specified bands.
-  * SeaDAS 9.0.0 refines this tool.  Specific band groupings of PACE HARP2 and PACE SPEXone have been added.
+
  
 
 
