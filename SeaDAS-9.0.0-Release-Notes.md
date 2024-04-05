@@ -53,11 +53,6 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * System performance improved with bug fixes which will reduce the chance of freeze events.  
   * Progress monitor added which will be helpful for the longer run durations of files containing a lot of angular bands  
 
-* **Spectrum View Tool:** _This tool enables a plot of values across data at different wavelengths._
-  * System performance improved with bug fixes which will reduce the chance of freeze events.  
-  * Progress monitor added which will be helpful for the longer run durations of files containing a lot of spectral bands 
-  * Plot boundary fields added to help the user readily define a specific range of values for the x-axis and the y-axis.  
-  * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
 
 * **Annotation Metadata Tool:** _This tool enables adding metadata and custom annotations to a scene image._  
   * First official release (previously a Beta version)
@@ -75,6 +70,13 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * Refinements with minor bugs fixes and organization.
   * Image positioning and zoom is now supported.
   * Toggle behavior can now be applied simultaneously to all open band view windows.
+
+
+* **Spectrum View Tool:** _This tool enables a plot of values across data at different wavelengths._
+  * System performance improved with bug fixes which will reduce the chance of freeze events.  
+  * Progress monitor added which will be helpful for the longer run durations of files containing a lot of spectral bands 
+  * Plot boundary fields added to help the user readily define a specific range of values for the x-axis and the y-axis.  
+  * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
 
 
 * Image Animator Tool (refinement - introduced in SeaDAS 8.4.0 as a Beta version):
