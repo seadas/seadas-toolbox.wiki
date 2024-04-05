@@ -37,11 +37,10 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
 ## File Readers
 >Modifications to the file readers.
 
-* File/Sensor Support: 
-  * PACE OCI files are now fully supported (includes visualization and science processing).   
-  * PACE SPEXOne files are supported for visualization/analysis only.
-  * PACE HARP2 files are supported for visualization/analysis only.
-  * Newer format Sentinel-2 MSI files are not yet supported.
+* **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
+  * PACE OCI files are now supported.   
+  * PACE SPEXOne L1B and L1C files are now supported.
+  * PACE HARP2 L1C files are now supported.
 
 * **Level-2 File Flag Masks:** _This file reader feature automatically creates masks from level-2 flags._
   * A preference page has been added.
