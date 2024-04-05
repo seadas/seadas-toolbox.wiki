@@ -4,15 +4,17 @@ We are pleased to announce the release of SeaDAS 9.0.0.
 
 
 Highlights of what's new to SeaDAS 9.0.0:
-* Adds Image Animator Tool: animates across multiple band images, angular view plots and spectrum view plots.
-* Adds Angular View Tool: creates band value plot across angular data (view angle, sensor zenith angle, sensor azimuth angle and scattering angle).
-* Adds Annotation Metadata Layer Tool: enables metadata and custom annotations (header, footer and margin).
-* Adds Soft Button Tool: enables multiple layer tools to be assigned to a single button. 
-* Color Bar Legend Tool revised to support band-dependent configurations, metadata annotation, and dynamic orientation to scene image. 
-* Adds GUI processing for VIIRS NOAA21.
-* Supports Mac OS Ventura and the Mac M1/M2 chip.
-* Implements a modification of unreleased versions of ESA SNAP 10.0.0 and ESA Optical Toolbox 10.0.0.  
-* Supports V2022.3 OCSSW release tag 
+* Visualization and analysis of PACE data (OCI, SPEXone, and HARP2) is now supported.
+* Science processing of PACE OCI Data is now supported.
+* The Spectrum View tool and Angular View tools have been revised to handle the needs of analyzing PACE data with its abundance of spectral and angular based bands.
+* New tools refined (previously in Beta version) are: Angular View, Image Animator, Annotation Metadata, and the Soft Button user assignable feature. 
+* Preferences pages and new fields have been added for many of the science processing tools. 
+* Several new science processing tools have been added. 
+* Visualization of level-2 files now is improved with a preference page which allows user configuration of mask colors and order as well as several configurable multi-flag composite masks. 
+* Various other minor additions and bug fixes have been implemented. 
+* Mac OS Ventura and the Mac M1/M2 chip is supported. 
+* Docker images are available to support processing on Windows.
+* Supports V2024.0 OCSSW release tag 
 
 
 For more details, please visit https://seadas.gsfc.nasa.gov/release-notes/.
