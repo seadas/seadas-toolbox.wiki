@@ -66,10 +66,38 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * Topography and elevation bands are now optionally created.
 
 
+*** Color Bar Legend Tool:**  _This tool creates a legend of the color palette and it's corresponding data values._
+  * Layer editor has been slightly reorganization with some lesser used fields being moved to the preferences.
+  * Title and units fields incorrect enablement issue has been fixed.
+  
+
+*** Color Manager Tool:** _This tool controls the color palette, along with its range and scaling, being applied to an image._
+  * Performance issues in the colorbar image selector are improved by reducing the number of color palettes images displayed by default.
+  * CYAN color palette has been added.
+  * Color schemes configurations added for several PACE OCI data products
+
+
 * **Image Animator Tool:** _This tool can create an animation of: scene images, Angular View plots and Spectrum View plots._  
   * First official release (previously a Beta version).
   * Band groupings added for PACE HARP2 and PACE SPEXone.
   * Animation movie can be exported.
+
+
+*** Image Export:** _This tool exports scene view images to a file._
+  * Bug fixed where export of image to full size was sometimes off by one pixel. 
+  * Bug fixed where export of image view region was falsely allowing full resolution.
+
+
+*** Image View:** _This tool creates a scene image view window of a band._ 
+  * Image zoom and image positioning can now be configured in the preferences to be automatically applied when an image is opened. 
+  * Several layer tools can now be configured in preferences to be automatically applied when an image is opened.
+
+
+*** RGB Image Tool:** __This tools creates "true color" and "false color" images derived from red, green and blue channels.
+  * A primary "valid pixel expression" has been added to optionally enable override any band dependent "valid pixel expressions".  
+  * Band level No-Data values are retained.
+  * Color range can be now be configured in the preferences to automatically be applied.
+  * True Color RGB profiles added for PACE OCI.
 
 
 * **Soft Button Tool:** _This feature enables multiple tools to be assigned to a single one-click button._  
@@ -90,29 +118,13 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
  
 
 
-* Color Bar Legend Tool (modification):
-  * Minor reorganization of the layer editor (with some fields being moved to the preferences)
-  * Enablement issue of the title and units fields is fixed in the layer editor
-  
-
-* Color Manager Tool (modification):
-  * Performance issues in the colorbar image selector are improved by reducing the number of color palettes images to display in this selector (this is user configurable and all color palettes are available with the direct palette file selector tool).
-  * CYAN color palette has been added
-
-* RGB Image Tool:
-  * A master "valid pixel expression" has been added to optionally override individual band level "valid pixel expressions".  Band level No-Data values are retained.
-  * Color range can be now configured in the preferences to automatically be applied.
-  * True Color RGB profiles added for PACE OCI
 
 
-* Image Export:
-  * Bug fixed where export of image to full size was sometimes off by one pixel 
-  * Bug fixed where export of image view region was incorrectly allowing full resolution
 
 
-* Image View:
-  * Image zoom and image positioning can configured in the preferences to be applied when an image is opened. 
-  * Layers can be configured in preferences to be automatically added when an image is opened.
+
+
+
 
 * Land Mask Tool:
   * Refined to improve system performance in default run scenarios.  Now coastline masks are not automatically created unless user specified.
