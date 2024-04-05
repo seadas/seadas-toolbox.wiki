@@ -48,7 +48,7 @@ This version supports Mac OS Ventura and the Mac M1/M2 chip.  SeaDAS 9.0.0 uses 
   * System performance improved with bug fixes which will reduce the chance of freeze events.  
   * Progress monitor added which will be helpful for the longer run durations of files containing a lot of angular bands  
 
-* Spectrum View Tool: this tool enables a plot of value across data at different wavelengths.
+* **Spectrum View Tool:** This tool enables a plot of value across data at different wavelengths.
   * System performance improved with bug fixes which will reduce the chance of freeze events.  
   * Progress monitor added which will be helpful for the longer run durations of files containing a lot of spectral bands 
   * Plot boundary fields added to help the user readily define a specific range of values for the x-axis and the y-axis.  
