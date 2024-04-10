@@ -210,10 +210,6 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 ## Getting Started with SeaDAS
 To get started see: [SeaDAS Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions)
 
-## SNAP Users: Installing SeaDAS Toolbox
-Please follow these [guidelines](https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/) to access and install the SeaDAS Toolbox
-
-
 
 
 ## SeaDAS General Overview
