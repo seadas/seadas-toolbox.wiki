@@ -35,7 +35,8 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
   * Mac OS Ventura support added.
   * Mac M1/M2 chip support added.
 * **Docker:** _The tool provides capability of science processing operations on Windows._
-  * TBD: List update/improvements
+  * Software & System Info works now
+  * l2gen on OCI/OLI/OLCI/MSI works now
 
 
 
@@ -45,8 +46,8 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * PACE OCI files are now supported.   
-  * PACE SPEXOne L1B and L1C files are now supported.
-  * PACE HARP2 L1C files are now supported.
+  * PACE SPEXOne L1C files are now supported (L1B files are viewable but as generic NetCDF files).
+  * PACE HARP2 L1C files are now supported (L1B files are viewable but as generic NetCDF files).
 
 * **Level-2 File Flag Masks:** _This file reader feature automatically creates masks from level-2 flags._
   * A preference page has been added.
