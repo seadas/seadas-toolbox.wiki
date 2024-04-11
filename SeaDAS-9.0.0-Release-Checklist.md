@@ -77,7 +77,7 @@ https://seadas.gsfc.nasa.gov/help/
 ## Update Center
 
 ### MAYBE SKIP THIS SECTION
-Update with 8.4.0 nbm files
+Update with 9.0.0 nbm files
 
 * https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/9.x/seadas-toolbox/updates.xml.gz
 * https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/9.x/snap/updates.xml.gz
@@ -89,15 +89,6 @@ Update with 8.4.0 nbm files
 * Add to announcements page (which probably should be a listing of all announcements including releases, new video tutorials, conferences, etc.
 
 https://seadas.gsfc.nasa.gov/announcement/
-
-
-## SeaDAS Toolbox Plugin
-
-Update plugin to SeaDAS Toolbox 2.0.0
-
-https://seadas.gsfc.nasa.gov/installers/snap-seadas-toolbox/
-
-
 
 ## Creating the GIT Repository Tags
 
