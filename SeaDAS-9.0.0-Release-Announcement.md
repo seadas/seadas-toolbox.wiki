@@ -1,6 +1,4 @@
-# ** THIS PAGE IS UNDER CONSTRUCTION **
-
-Release Date: April 10, 2024
+Release Date: April 11, 2024
 
 We are pleased to announce the release of SeaDAS 9.0.0.
 
@@ -16,7 +14,6 @@ Highlights of what's new to SeaDAS 9.0.0:
 * Various other minor additions and bug fixes have been implemented. 
 * Mac OS Ventura and the Mac M1/M2 chip is supported. 
 * Docker images are available to support processing on Windows.
-* Supports V2024.0 OCSSW release tag 
-
+* Will support V2024.0 OCSSW release tag when it becomes available (currently you can use T2024.16)
 
 For more details, please visit https://seadas.gsfc.nasa.gov/release-notes/.
