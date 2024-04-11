@@ -79,12 +79,9 @@ https://seadas.gsfc.nasa.gov/help/
 ### MAYBE SKIP THIS SECTION
 Update with 8.4.0 nbm files
 
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/seadas-toolbox/updates.xml.gz
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap/updates.xml.gz
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-toolboxes/updates.xml.gz
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-supported-plugins/updates.xml.gz
-* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/8.0/snap-community-plugins/updates.xml.gz
-
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/9.x/seadas-toolbox/updates.xml.gz
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/9.x/snap/updates.xml.gz
+* https://oceandata.sci.gsfc.nasa.gov/SeaDAS/updatecenter/9.x/snap-toolboxes/updates.xml.gz
 
 
 ## Announcements
