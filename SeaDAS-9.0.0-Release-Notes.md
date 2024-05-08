@@ -193,11 +193,11 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 * Release Date: May ##, 2024
 
 
-* **Level-2 File Flag Masks:** 
-  * Level-2 flags are now dynamically named from the value stored in the file metadata.
+* **Level-2 File Reader:** 
+  * Level-2 flags and corresponding mask are now dynamically named from the value stored in the level-2 file metadata.
 * **Level-3 File Reader:** 
-  * 3D array products now supported.
-  * General map projections now supported enabling use of tools such as Spectrum View tool.  Previously just smi (plate carree) was supported.
+  * 3D array products are now supported.
+  * General map projections are now supported enabling use of tools such as Spectrum View tool.  Previously, only smi (plate carree) projection was supported.
 * **Band Properties GUI:** 
   * "View Angle" field is only displayed for relevant missions (currently used only by PACE polarimeters)
 * **SNAP Integration:** 
