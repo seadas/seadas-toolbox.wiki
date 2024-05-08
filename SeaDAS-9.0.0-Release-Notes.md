@@ -12,8 +12,8 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 ## Versioning
 * SeaDAS 9.0.0 (containing SeaDAS Toolbox 2.0.0) released April 11, 2024
 
-* Minor Release: SeaDAS 9.0.1 (containing SeaDAS Toolbox 2.0.0) released May ##, 2024
-  * See below in section "Minor Release SeaDAS 9.0.1" for details.
+  * Updates: SeaDAS 9.0.1 (containing SeaDAS Toolbox 2.0.0) released May ##, 2024
+    * See below in section "Minor Release SeaDAS 9.0.1" for details.
   
 
 
