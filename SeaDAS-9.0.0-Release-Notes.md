@@ -199,7 +199,7 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 
 
 * **Level-2 File Reader:** 
-  * Level-2 flags and corresponding mask are now dynamically named from the value stored in the level-2 file metadata.
+  * Level-2 flags and corresponding masks are now dynamically named from the value stored in the level-2 file metadata.
 * **Level-3 File Reader:** 
   * 3D array products are now supported.
   * General map projections are now supported enabling use of tools such as Spectrum View tool.  Previously, only smi (plate carree) projection was supported.
