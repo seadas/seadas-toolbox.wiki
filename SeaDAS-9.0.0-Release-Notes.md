@@ -1,4 +1,4 @@
-# ** THIS PAGE IS UNDER CONSTRUCTION **
+
 
 # Release blurb for Software History webpage
 SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone, and HARP2) and supports the science processing of PACE OCI Data.  The Spectrum View tool and Angular View tools have been revised to handle the needs of analyzing PACE data with its abundance of spectral and angular based bands.  New tools refined (previously in Beta version) are: Angular View, Image Animator, Annotation Metadata, and the Soft Button user assignable feature.  Preferences pages and new fields have been added for many of the science processing tools.  Several new science processing tools have been added.  Visualization of level-2 files now is improved with a preference page which allows user configuration of mask colors and order as well as several configurable multi-flag composite masks.  Various other minor additions and bug fixes have been implemented. Mac OS Ventura and the Mac M1/M2 chip is supported.  Docker images are available to support processing on Windows. Supports V2024.0 OCSSW release tag
@@ -189,6 +189,18 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 
 
 
+## Minor Release 9.0.1
+* Release Date: April 11, 2024
+
+* **Level-3 File Reader:** 
+  * 3D array products now supported
+  * General map projections now supported (previously just smi (plate carree) was supported)
+* **Level-2 File Reader:** 
+  * Level-2 flags are now dynamically named from the value stored in the file metadata
+* **Bnad Properties GUI:** 
+  * Band Properties GUI only displays "View Angle" field for supported missions (currently just polarimeters)
+* **SNAP :** 
+  * Uses SNAP development code dated April 30, 2024
 
 
 
