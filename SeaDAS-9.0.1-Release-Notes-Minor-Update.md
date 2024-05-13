@@ -40,5 +40,5 @@
 * **Band Properties GUI:** 
   * "View Angle" field is only displayed for relevant missions (currently used only by PACE polarimeters)
 * **SNAP Integration:** 
-  * Uses SNAP development code dated April 30, 2024
+  * Uses SNAP 11.x development code dated April 30, 2024
 
