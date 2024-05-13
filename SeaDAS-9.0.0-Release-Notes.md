@@ -12,7 +12,7 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 ## Versioning
 * SeaDAS 9.0.0 (containing SeaDAS Toolbox 2.0.0) released April 11, 2024
 
-  * Updates: SeaDAS 9.0.1 (containing SeaDAS Toolbox 2.0.0) released May ##, 2024
+  * Updates: SeaDAS 9.0.1 (containing SeaDAS Toolbox 2.0.0) released May 14, 2024
     * See below in section "Minor Release SeaDAS 9.0.1" for details.
   
 
@@ -195,9 +195,10 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 
 
 ## Minor Release SeaDAS 9.0.1
-* Release Date: May ##, 2024
+* Release Date: May 14, 2024
 
-
+* **Application Launcher**
+  * MacOS Only: SeaDAS Application now launches by clicking on icon
 * **Level-2 File Reader:** 
   * Level-2 flags and corresponding masks are now dynamically named from the value stored in the level-2 file metadata.
 * **Level-3 File Reader:** 
