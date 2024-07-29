@@ -33,8 +33,6 @@
 ## Minor Release SeaDAS 9.0.2
 * Release Date: TBD
 
-* **Application Launcher**
-  * Revised launcher splash image
 * **SeaDAS Reader:** 
   * Uses actual center wavelengths for PACE OCI files instead of the short name version.
 * **L2Gen GUI:** 
@@ -42,7 +40,8 @@
 * **Statistics:** 
   * Added "wavelength" field to the statistics spreadsheet.
   * Fixed bug where not all rows of statistics spreadsheet get created if a large amount of bands were selected.
-
+* **Application Launcher**
+  * Revised launcher splash image
 
 
 
