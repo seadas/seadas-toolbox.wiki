@@ -35,14 +35,14 @@
 
 * **Application Launcher**
   * Revised launcher splash image
-* **Level-2 File Reader:** 
-  * Level-2 flags and corresponding masks are now dynamically named from the value stored in the level-2 file metadata.
-* **Level-3 File Reader:** 
-  * 3D array products are now supported.
-  * General map projections are now supported enabling use of tools such as Spectrum View tool.  Previously, only smi (plate carree) projection was supported.
-* **Band Properties GUI:** 
-  * "View Angle" field is only displayed for relevant missions (currently used only by PACE polarimeters)
-* **SNAP Integration:** 
-  * Uses a modification of SNAP 11.x (Apr 30, 2024) development code.
+* **SeaDAS Reader:** 
+  * Uses actual center wavelengths for PACE OCI files instead of the short name version.
+* **L2Gen GUI:** 
+  * The wavelength dependent products no longer get incorrectly sorted.
+* **Statistics:** 
+  * Added "wavelength" field to the statistics spreadsheet.
+  * Fixed bug where not all rows of statistics spreadsheet get created if a large amount of bands were selected.
+
+
 
 
