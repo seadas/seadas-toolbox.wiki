@@ -34,7 +34,7 @@
 * Release Date: TBD
 
 * **Application Launcher**
-  * MacOS: SeaDAS Application now launches by clicking on SeaDAS app icon
+  * Revised launcher splash image
 * **Level-2 File Reader:** 
   * Level-2 flags and corresponding masks are now dynamically named from the value stored in the level-2 file metadata.
 * **Level-3 File Reader:** 
