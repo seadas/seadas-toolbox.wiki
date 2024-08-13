@@ -7,21 +7,25 @@
     * See below in section "Minor Release SeaDAS 9.0.1" for details.
   
 
+  * Updates: SeaDAS 9.1.0 (containing SeaDAS Toolbox 2.1.0) released TBD
+    * See below in section "Minor Release SeaDAS 9.1.0" for details.
+
 
 * SeaDAS Download:
-  * Windows: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.0.1_windows64_installer.exe
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.0.1_mac_installer.sh
-  * Linux: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.0.1_linux64_installer.sh
+  * Windows: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.1.0_windows64_installer.exe
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.1.0_mac_installer.sh
+  * Linux: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.1.0_linux64_installer.sh
 
 * Code Repositories:
-  * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-9.0.1 
-  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-9.0.1 
-  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-9.0.1 
-  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.0.1 
+  * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-9.1.0 
+  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-9.1.0 
+  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-9.1.0 
+  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.1.0 
 
 * SNAP Integration:
   * SeaDAS 9.0.0 uses a modification of SNAP 10.x (Jan 5, 2024) development code.
   * SeaDAS 9.0.1 uses a modification of SNAP 11.x (Apr 30, 2024) development code.
+  * SeaDAS 9.1.0 uses a modification of SNAP 11.x (Aug 8, 2024) development code.
 
 
 
