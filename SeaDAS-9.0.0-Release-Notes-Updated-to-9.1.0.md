@@ -32,9 +32,30 @@
 
 
 * **Statistics:** 
-  * Spreadsheet now can display rows for all bands in a file.
-  * Spreadsheet now include wavelength (for wavelength dependent bands).
-  * Spreadsheet now include view angle (for polarimeter instruments - can be enabled in the Preferences).
+  * Bug fix: Spreadsheet can now display rows for all bands in a file.
+  * Spreadsheet now includes wavelength (for wavelength dependent bands).
+  * Spreadsheet now includes view angle (for polarimeter instruments - can be enabled in the Preferences).
+
+* **L2Gen GUI:** 
+  * Bug fix: field "l2prod" now sorts wavelength dependent products correctly by wavelength.
+
+* **File Reader:** 
+  * For PACE OCI wavelength dependent products: the actual center-wavelength (floating-point value) is now read and displayed.  The integerized band name is retained.
+
+* **Color Manager:** 
+  * Supports setting value of UNIVERSAL and STANDARD palette.
+
+* **Spectrum View:** 
+  * Big fix: improvements to progress monitor.
+
+* **Mask Manager:** 
+  * Minor reorganization of masks table.
+
+* **L1A File Reader:** 
+  * Bug fix: supports SeaWiFS L1A files
+
+* **Launcher Splash Image:** 
+  * Minor revision.
 
 
 
