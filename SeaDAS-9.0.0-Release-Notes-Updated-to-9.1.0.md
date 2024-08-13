@@ -27,8 +27,8 @@
 
 
 
-## Minor Release SeaDAS 9.0.1
-* Release Date: May 14, 2024
+## Minor Release SeaDAS 9.1.0
+* Release Date: TBD
 
 * **Application Launcher**
   * Revisions list TBD
@@ -60,6 +60,7 @@
 * **Launcher Splash Image:** 
   * Minor revision.
 
+* **SNAP Integration:** 
   * Uses a modification of SNAP 11.x (Aug 8, 2024) development code.
 
 
