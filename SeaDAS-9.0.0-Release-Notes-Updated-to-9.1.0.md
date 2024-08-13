@@ -50,7 +50,7 @@
   * For PACE OCI wavelength dependent products: the actual center-wavelength (floating-point value) is now read and displayed.  The integerized band name is retained.
 
 * **Color Manager:** 
-  * Supports setting value of UNIVERSAL and STANDARD palette.
+  * Preferences now supports setting value of UNIVERSAL and STANDARD palette.
 
 * **Spectrum View:** 
   * Big fix: improvements to progress monitor.
