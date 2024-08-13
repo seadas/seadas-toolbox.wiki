@@ -30,6 +30,15 @@
 ## Minor Release SeaDAS 9.0.1
 * Release Date: May 14, 2024
 
+
+* **Statistics:** 
+  * Spreadsheet now can display rows for all bands in a file.
+  * Spreadsheet now include wavelength (for wavelength dependent bands).
+  * Spreadsheet now include view angle (for polarimeter instruments - can be enabled in the Preferences).
+
+
+
+
 * **Application Launcher**
   * MacOS: SeaDAS Application now launches by clicking on SeaDAS app icon
 * **Level-2 File Reader:** 
