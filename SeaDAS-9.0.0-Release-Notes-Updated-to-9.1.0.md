@@ -34,9 +34,9 @@
 ## Minor Release SeaDAS 9.1.0
 * Release Date: TBD
 
-* **Application Launcher**
-  * Revisions list TBD
-
+* **SeaDAS Application Installer**
+  * Automatically archives the ~/.seadas9 application data directory into ~/.seadas_archive.
+  * Removes the "modify existing application" option.
 
 * **Statistics:** 
   * Bug fix: Spreadsheet can now display rows for all bands in a file.
