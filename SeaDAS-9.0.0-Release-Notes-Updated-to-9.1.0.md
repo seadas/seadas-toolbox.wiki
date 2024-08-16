@@ -35,6 +35,7 @@
 * Release Date: TBD
 
 * **Earthdata-Cloud Tools**
+>Modifications to add/improve platform dependent support
   * Adds Harmony search tool.
 
 * **SeaDAS Application Installer**
