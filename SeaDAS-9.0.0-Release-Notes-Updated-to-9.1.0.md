@@ -34,8 +34,7 @@
 ## Minor Release SeaDAS 9.1.0
 * Release Date: TBD
 
-* **Earthdata-Cloud Tools**
->Modifications to add/improve platform dependent support
+* **Earthdata-Cloud Tools**  _This new set of tools uses Earthdata cloud services_
   * Adds Harmony search tool.
 
 * **SeaDAS Application Installer**
