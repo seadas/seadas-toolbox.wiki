@@ -58,6 +58,9 @@
 * **Mask Manager:** 
   * Minor reorganization of masks table.
 
+* **Bathymetry Tool:** 
+  * Modified to set units and description of the bathymetry, topography and elevation bands.
+
 * **L1A File Reader:** 
   * Bug fix: supports SeaWiFS L1A files
 
@@ -67,7 +70,8 @@
 * **SNAP Integration:** 
   * Uses a modification of SNAP 11.x (Aug 8, 2024) development code.
 
-
+* **Performance/Memory:**
+  * Modified GPT default virtual memory allocation to 8G
 
 
 
