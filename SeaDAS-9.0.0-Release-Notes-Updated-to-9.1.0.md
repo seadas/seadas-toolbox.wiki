@@ -34,6 +34,9 @@
 ## Minor Release SeaDAS 9.1.0
 * Release Date: TBD
 
+* **Earthdata-Cloud Tools**
+  * Adds Harmony search tool.
+
 * **SeaDAS Application Installer**
   * Automatically archives the ~/.seadas9 application data directory into ~/.seadas_archive.
   * Removes the "modify existing application" option.
