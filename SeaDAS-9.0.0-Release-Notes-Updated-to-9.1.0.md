@@ -56,7 +56,7 @@
   * Preferences now supports setting value of UNIVERSAL and STANDARD palette.
 
 * **Spectrum View:** 
-  * Big fix: improvements to progress monitor.
+  * Bug fix: improvements to progress monitor.
 
 * **Mask Manager:** 
   * Minor reorganization of masks table.
