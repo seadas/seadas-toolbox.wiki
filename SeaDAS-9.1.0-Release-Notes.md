@@ -36,12 +36,7 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 
 ## Operating Systems and Platform
 >Modifications to add/improve platform dependent support
-* Mac OS:
-  * Mac OS Ventura support added.
-  * Mac M1/M2 chip support added.
-* **Docker:** _The tool provides capability of science processing operations on Windows._
-  * Software & System Info works now
-  * l2gen on OCI/OLI/OLCI/MSI works now
+* No modifications
 
 
 ## SeaDAS Installer
