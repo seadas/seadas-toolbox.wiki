@@ -28,7 +28,7 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
   * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.1.0 
 
 * SNAP Integration:
-  * SeaDAS 9.1.0 uses a modification of SNAP 11.x (Aug 8, 2024) development code.
+  * SeaDAS 9.1.0 uses a modification of SNAP 11.x (Aug 1, 2024) development code.
 
 
 
