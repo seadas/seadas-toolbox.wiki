@@ -37,9 +37,11 @@
 * **Earthdata-Cloud Tools**  _This new set of tools uses Earthdata cloud services_
   * Adds Harmony search tool.
 
+
 * **SeaDAS Application Installer**
-  * Automatically archives the ~/.seadas9 application data directory into ~/.seadas_archive.
-  * Removes the "modify existing application" option.
+  * Now retains user custom auxiliary data (in ~/.seadas9) and archives the rest (in ~/.seadas_archive).
+  * Removed "Modify installation" step in installer.
+
 
 * **Statistics:** 
   * Bug fix: Spreadsheet can now display rows for all bands in a file.
@@ -82,9 +84,6 @@
 * **Launcher Splash Image:** 
   * Minor revision.
 
-* **Installer:** 
-  * Improved update by retaining user custom auxilliary data (in ~/.seadas9) and archiving the rest (in ~/.seadas_archive).
-  * Removed "Modify installation" step in installer.
 
 * **SNAP Integration:** 
   * Uses a modification of SNAP 11.x (Aug 8, 2024) development code.
