@@ -44,153 +44,100 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
   * l2gen on OCI/OLI/OLCI/MSI works now
 
 
+## SeaDAS Installer
+>Modifications to the SeaDAS application installer.
+
+  * Now retains user custom auxiliary data (in ~/.seadas9) and archives the rest (in ~/.seadas_archive).
+  * Removed "Modify installation" step in installer.
+
+
+
+## Earthdata-Cloud Tools
+>New: Tools which use Earthdata cloud services
+
+  * Adds Harmony search tool.
 
 
 ## File Readers
 >Modifications to the file readers.
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
-  * PACE OCI files are now supported.   
-  * PACE SPEXOne L1C files are now supported (L1B files are viewable but as generic NetCDF files).
-  * PACE HARP2 L1C files are now supported (L1B files are viewable but as generic NetCDF files).
-
-* **Level-2 File Flag Masks:** _This file reader feature automatically creates masks from level-2 flags._
-  * A preference page has been added.
-  * Color and transparency of the level-2 flag masks is now fully configurable in the preferences.
-  * Sort order of the level-2 flag masks is now fully configurable in the preferences.
-  * Default sort order of the level-2 flag masks is alphabetical (except for LAND which is placed at the top of layer stack).
-  * Multi-flag composite masks are now available and configurable in the preferences.
-
+  * Bug fix: SeaWiFS L1A files is now supported
+  * PACE OCI wavelength dependent products: the actual center-wavelength (floating-point value) is now read and displayed.  The integerized band name is retained.
 
 
 
 ## General Tools
 >Modifications to the general tools.
 
-* **Angular View Tool:** _This tool enables a plot of values across data at different angles (view angle, sensor zenith angle, sensor azimuth angle and scattering angle)._
-  * First official release (previously a Beta version).
-  * Refinements with minor bugs fixes and organization.  
-  * Band groupings added for PACE sensors.
-  * System performance improved with bug fixes which will reduce the chance of freeze events.  
-  * Progress monitor added which will be helpful for the longer run durations of files containing a lot of angular bands.  
 
 
 * **Annotation Metadata Tool:** _This tool enables adding metadata and custom annotations to a scene image._  
-  * First official release (previously a Beta version).
-  * Refinements with minor bugs fixes and organization.  
-  * RGB images can now be annotated.  
+  * Help pages - minor update 
 
 
-* **Bathymetry Mask Tool:** _This tool create a bathymetry band and mask in a file._
-  * System performance improved by limiting default behavior to create only a bathymetry band and mask.
-  * Topography and elevation bands are now optionally created.
+* **Bathymetry Mask Tool:** _This tool creates a bathymetry band and mask in a file._
+  * Modified to set units and description of the bathymetry, topography and elevation bands.
 
 
 * **Color Bar Legend Tool:**  _This tool creates a legend of the color palette and it's corresponding data values._
-  * Layer editor has been slightly reorganization with some lesser used fields being moved to the preferences.
-  * Title and units fields incorrect enablement issue has been fixed.
+  * Help pages - minor update 
   
 
 * **Color Manager Tool:** _This tool controls the color palette, along with its range and scaling, being applied to an image._
-  * Performance issues in the colorbar image selector are improved by reducing the number of color palettes images displayed by default.
-  * CYAN color palette has been added.
-  * Color schemes configurations added for several PACE OCI data products
+  * Preferences now supports setting value of UNIVERSAL and STANDARD palette.
 
 
-* **Image Animator Tool:** _This tool can create an animation of: scene images, Angular View plots and Spectrum View plots._  
-  * First official release (previously a Beta version).
-  * Band groupings added for PACE HARP2 and PACE SPEXone.
-  * Animation movie can be exported.
+
+* **Help:** 
+  * Bug fix: fixed Menu link to point to SeaDAS help pages.
 
 
-* **Image Export:** _This tool exports scene view images to a file._
-  * Bug fixed where export of image to full size was sometimes off by one pixel. 
-  * Bug fixed where export of image view region was falsely allowing full resolution.
+* **Launcher Splash Image:** 
+  * Minor revision.
 
 
-* **Image View:** _This tool creates a scene image view window of a band._ 
-  * Image zoom and image positioning can now be configured in the preferences to be automatically applied when an image is opened. 
-  * Several layer tools can now be configured in preferences to be automatically applied when an image is opened.
+* **Mask Manager:** _This tool creates and manages masks._
+  * Minor reorganization of masks table.
 
 
-* **Land Mask Tool:** _This tool creates a land band and mask in a file._
-  * System performance improved by limiting default behavior to create only a land band and mask.
-  * Coastline mask is now optionally created.
-  * Preference page added.
-
-
-* **No-Data Layer Tool:** _This tool adds a color to pixels which have a value equal to the No-Data value._
-  * Preference added to specify whether or not pixels which do not contain geocoding are flagged as No-Data. 
-
-
-* **RGB Image Tool:** __This tools creates "true color" and "false color" images derived from red, green and blue channels.
-  * A primary "valid pixel expression" has been added to optionally enable override any band dependent "valid pixel expressions".  
-  * Band level No-Data values are retained.
-  * Color range can be now be configured in the preferences to automatically be applied.
-  * True Color RGB profiles added for PACE OCI.
-
-
-* **Soft Button Tool:** _This feature enables multiple tools to be assigned to a single one-click button._  
-  * First official release (previously a Beta version).
-  * Refinements with minor bugs fixes and organization.
-  * Image positioning and zoom is now supported.
-  * Toggle behavior can now be applied simultaneously to all open band view windows.
+* **Performance/Memory:**
+  * Modified GPT default virtual memory allocation to 8G
 
 
 * **Spectrum View Tool:** _This tool enables a plot of values across data at different wavelengths._
-  * System performance improved with bug fixes which will reduce the chance of freeze events.  
-  * Progress monitor added which will be helpful for the longer run durations of files containing a lot of spectral bands 
-  * Plot boundary fields added to help the user readily define a specific range of values for the x-axis and the y-axis.  
-  * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
+  * Bug fix: improvements to progress monitor.
 
 
 * **Statistics Tool:** _This tool computes statistical information, including histogram plots, for any bands in a file._
-  * ROI masking and flag masking are more clearly delineated with their logical expressions. 
-  * ROI masking and flag masking each now support all masks contained within the file.
+  * Bug fix: Spreadsheet can now display rows for all bands in a file.
+  * Spreadsheet now includes wavelength (for wavelength dependent bands).
+  * Spreadsheet now includes view angle (for polarimeter instruments - can be enabled in the Preferences).
 
- 
+
+
+* **Version Checker:** 
+  * Bug fix: no longer directs users to update center. SeaDAS updates should be done via a full download installation.
+  * Version check message only displays if a new version is available.
+
 
 
 
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
-* **Science processor support:** 
-  * PACE OCI is now fully supported.
+
+* **OCSSW: Installer:** 
+  * Bug fix: now correctly displays tags selector when launched from a Mac dock.
 
 
 * **Georegion_gen:** _This tool creates a raster region mask file based on either a Shapefile or WKT file._
-  * GUI support has been added.
-
-
-* **L2merge:** _This tool merges multiple level-2 files into a single level-2 file._
-  * GUI support has been added.
-
-
-* **L2bin:** _This tool creates a level-3 binned file from an input level-2 file or list of input level-2 files._
-  * Fields added: "area_weighting", "composite_scheme", "composite_prod" and geographic boundary fields.
-  * Text entry fields made wider for applicable parameters (including "flaguse").
-  * Parameter "flaguse" now interacts correctly with its checkbox selector popup user interface.
-  * Preferences page added.
-
-
-* **L3bin:** _This tool creates a level-3 binned file from an input level-3 file or list of input level-3 files._
-  * Fields added: "reduce_fac", "composite_scheme" and "composite_prod".
-
-
-* **L3binmerge:** _This tool merges multiple level-3 binned files into a single level-3 binned file._
-  * GUI support has been added.
-
-
-* **L3mapgen:** _This tool creates a mapped file from an input level-3 file._
-  * Text entry fields made wider for applicable parameters.
-  * Parameter added: "num_cache".
-  * Preferences page added.
+  * Bug fix: GUI support has been added.
 
 
 * **L2Gen:** _This tool creates a level-2 file from an input level-1 file._
-  * Issue fixed where product selector only functioned for OC suite.   
-  * Supports PACE OCI.
+  * Bug fix: field "l2prod" now sorts wavelength dependent products correctly by wavelength.
+
 
 
 
