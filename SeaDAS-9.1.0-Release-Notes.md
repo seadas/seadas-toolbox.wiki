@@ -141,20 +141,6 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 
 
 
-## Minor Release SeaDAS 9.0.1
-* Release Date: May 14, 2024
-
-* **Application Launcher**
-  * MacOS: SeaDAS Application now launches by clicking on SeaDAS app icon
-* **Level-2 File Reader:** 
-  * Level-2 flags and corresponding masks are now dynamically named from the value stored in the level-2 file metadata.
-* **Level-3 File Reader:** 
-  * 3D array products are now supported.
-  * General map projections are now supported enabling use of tools such as Spectrum View tool.  Previously, only smi (plate carree) projection was supported.
-* **Band Properties GUI:** 
-  * "View Angle" field is only displayed for relevant missions (currently used only by PACE polarimeters)
-* **SNAP Integration:** 
-  * Uses SNAP development code dated April 30, 2024
 
 
 
@@ -180,7 +166,7 @@ To get started see: [SeaDAS Download, Installation, and Run Instructions](https:
 
 
 ## SeaDAS General Overview
-SeaDAS 9.0.0 is an open-source comprehensive software package for the processing, display, analysis, and quality control of remote-sensing Earth data. SeaDAS serves as the official distribution point of the NASA OBPG Science Software. The science processing component of SeaDAS applies the OBPG algorithms to satellite data in order to characterize and calibrate the data and generate science quality OBPG products. 
+SeaDAS 9.1.0 is an open-source comprehensive software package for the processing, display, analysis, and quality control of remote-sensing Earth data. SeaDAS serves as the official distribution point of the NASA OBPG Science Software. The science processing component of SeaDAS applies the OBPG algorithms to satellite data in order to characterize and calibrate the data and generate science quality OBPG products. 
 
 The SeaDAS 9 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Optical Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Optical Toolbox.
 
