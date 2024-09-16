@@ -67,8 +67,24 @@
 * **L1A File Reader:** 
   * Bug fix: supports SeaWiFS L1A files
 
+* **Help:** 
+  * Bug fix: fixed Menu link to point to SeaDAS help pages.
+
+
+* **OCSSW Installer:** 
+  * Bug fix: now correctly displays tags selector when launched from a Mac dock.
+
+* **Version Checker:** 
+  * Bug fix: no longer directs users to update center. SeaDAS updates should be done via a full download installation.
+  * Version check message only displays if a new version is available.
+
+
 * **Launcher Splash Image:** 
   * Minor revision.
+
+* **Installer:** 
+  * Improved update by retaining user custom auxilliary data (in ~/.seadas9) and archiving the rest (in ~/.seadas_archive).
+  * Removed "Modify installation" step in installer.
 
 * **SNAP Integration:** 
   * Uses a modification of SNAP 11.x (Aug 8, 2024) development code.
