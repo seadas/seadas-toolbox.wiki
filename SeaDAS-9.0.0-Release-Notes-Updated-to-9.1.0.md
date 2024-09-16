@@ -34,11 +34,8 @@
 ## Minor Release SeaDAS 9.1.0
 * Release Date: TBD
 
-* **Earthdata-Cloud Tools**  _This new set of tools uses Earthdata cloud services_
-  * Adds Harmony search tool.
 
-
-* **SeaDAS Application Installer**
+* **Application Installer**
   * Now retains user custom auxiliary data (in ~/.seadas9) and archives the rest (in ~/.seadas_archive).
   * Removed "Modify installation" step in installer.
 
@@ -48,6 +45,10 @@
 
 * **Color Manager:** 
   * Preferences now supports setting value of UNIVERSAL and STANDARD palette.
+
+* **Earthdata-Cloud Tools**  _This new set of tools uses Earthdata cloud services_
+  * Adds Harmony search tool.
+
 
 
 * **File Reader:** 
