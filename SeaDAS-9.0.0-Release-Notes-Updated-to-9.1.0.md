@@ -43,53 +43,63 @@
   * Removed "Modify installation" step in installer.
 
 
-* **Statistics:** 
-  * Bug fix: Spreadsheet can now display rows for all bands in a file.
-  * Spreadsheet now includes wavelength (for wavelength dependent bands).
-  * Spreadsheet now includes view angle (for polarimeter instruments - can be enabled in the Preferences).
-
-* **L2Gen GUI:** 
-  * Bug fix: field "l2prod" now sorts wavelength dependent products correctly by wavelength.
-
-* **File Reader:** 
-  * For PACE OCI wavelength dependent products: the actual center-wavelength (floating-point value) is now read and displayed.  The integerized band name is retained.
+* **Bathymetry Tool:** 
+  * Modified to set units and description of the bathymetry, topography and elevation bands.
 
 * **Color Manager:** 
   * Preferences now supports setting value of UNIVERSAL and STANDARD palette.
 
-* **Spectrum View:** 
-  * Bug fix: improvements to progress monitor.
 
-* **Mask Manager:** 
-  * Minor reorganization of masks table.
-
-* **Bathymetry Tool:** 
-  * Modified to set units and description of the bathymetry, topography and elevation bands.
-
-* **L1A File Reader:** 
+* **File Reader:** 
   * Bug fix: supports SeaWiFS L1A files
+  * For PACE OCI wavelength dependent products: the actual center-wavelength (floating-point value) is now read and displayed.  The integerized band name is retained.
+
+
 
 * **Help:** 
   * Bug fix: fixed Menu link to point to SeaDAS help pages.
-
-
-* **OCSSW Installer:** 
-  * Bug fix: now correctly displays tags selector when launched from a Mac dock.
-
-* **Version Checker:** 
-  * Bug fix: no longer directs users to update center. SeaDAS updates should be done via a full download installation.
-  * Version check message only displays if a new version is available.
 
 
 * **Launcher Splash Image:** 
   * Minor revision.
 
 
-* **SNAP Integration:** 
-  * Uses a modification of SNAP 11.x (Aug 8, 2024) development code.
+* **Mask Manager:** 
+  * Minor reorganization of masks table.
+
+
+
+
+* **OCSSW: Installer:** 
+  * Bug fix: now correctly displays tags selector when launched from a Mac dock.
+
+* **OCSSW: L2Gen GUI:** 
+  * Bug fix: field "l2prod" now sorts wavelength dependent products correctly by wavelength.
+
 
 * **Performance/Memory:**
   * Modified GPT default virtual memory allocation to 8G
+
+
+* **Spectrum View:** 
+  * Bug fix: improvements to progress monitor.
+
+* **Statistics:** 
+  * Bug fix: Spreadsheet can now display rows for all bands in a file.
+  * Spreadsheet now includes wavelength (for wavelength dependent bands).
+  * Spreadsheet now includes view angle (for polarimeter instruments - can be enabled in the Preferences).
+
+
+
+
+* **Version Checker:** 
+  * Bug fix: no longer directs users to update center. SeaDAS updates should be done via a full download installation.
+  * Version check message only displays if a new version is available.
+
+
+
+* **SNAP Integration:** 
+  * Uses a modification of SNAP 11.x (Aug 8, 2024) development code.
 
 
 
