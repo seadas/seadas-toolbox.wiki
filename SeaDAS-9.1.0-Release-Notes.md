@@ -123,6 +123,7 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 
 * **OCSSW: Installer:** 
   * Bug fix: now correctly displays tags selector when launched from a Mac dock.
+  * Bug fix: the currently installed tag is now displayed in the tag selector.
 
 
 * **Georegion_gen:** _This tool creates a raster region mask file based on either a Shapefile or WKT file._
