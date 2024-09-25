@@ -7,7 +7,7 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 # Release Notes
 
 
->These release notes depict the primary changes which have occurred since the previous release (SeaDAS 9.0.0).
+>These release notes depict the primary changes which have occurred since the previous release (SeaDAS 9.0.1).
 
 
 
@@ -28,7 +28,7 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
   * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.1.0 
 
 * SNAP Integration:
-  * SeaDAS 9.1.0 uses a modification of SNAP 11.x (Aug 1, 2024) development code.
+  * SeaDAS 9.1.0 uses a modification of SNAP (Apr 30, 2024) development code (essentially is SNAP 10)
 
 
 
@@ -64,7 +64,9 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 ## General Tools
 >Modifications to the general tools.
 
-
+* **Angular View Tool:** _This tool enables a plot of values across data at different view angles._
+  * Bug fix: improvements to progress monitor.
+  * By default only the band grouping tied to the currently selected band is selected.
 
 * **Annotation Metadata Tool:** _This tool enables adding metadata and custom annotations to a scene image._  
   * Help pages - minor update 
@@ -98,9 +100,14 @@ SeaDAS 9.0.0 supports the visualization and analysis of PACE data (OCI, SPEXone,
 * **Performance/Memory:**
   * Modified GPT default virtual memory allocation to 8G
 
+* **Software & System Info:** _This GUI shows system environment and configurations which SeaDAS is using_
+  * Added checks for Python including checking for installation of the Python requests module
+  * Added a check for Earthdata login setup in the .netrc file
+
 
 * **Spectrum View Tool:** _This tool enables a plot of values across data at different wavelengths._
   * Bug fix: improvements to progress monitor.
+  * By default only the band grouping tied to the currently selected band is selected.
 
 
 * **Statistics Tool:** _This tool computes statistical information, including histogram plots, for any bands in a file._
