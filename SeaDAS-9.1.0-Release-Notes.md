@@ -45,12 +45,12 @@ SeaDAS 9.1.0 adds Earthcloud (details TBD).  For the PACE OCI wavelength depende
   * Removed "Modify installation" step in installer.
 
 
-
+<!--
 ## Earthdata-Cloud Tools
 >New: Tools which use Earthdata cloud services
 
   * Adds Harmony search tool.
-
+-->
 
 ## File Readers
 >Modifications to the file readers.
