@@ -15,6 +15,6 @@ Added a check for Earthdata login setup in the .netrc file
 * Spectrum View Tool: By default only the band grouping tied to the currently selected band is selected.
 * Statistics Tool: Spreadsheet now includes wavelength (for wavelength dependent bands).
 Spreadsheet now includes view angle (for polarimeter instruments - can be enabled in the Preferences).
-* Supports V2024.1 OCSSW release tag.
+* Supports V2024.5 OCSSW release tag.
 
 For more details, please visit https://seadas.gsfc.nasa.gov/release-notes/.
