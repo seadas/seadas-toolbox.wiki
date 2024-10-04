@@ -1,7 +1,7 @@
 
 
 # Release blurb for Software History webpage
-SeaDAS 9.1.0 adds Earthcloud (details TBD).  For the PACE OCI wavelength dependent products, the actual center-wavelength (floating-point value) is now read and displayed.  Software & System Info GUI now checks for installation of the Python requests module as well as for Earthdata login setup.  OCSSW Installer GUI nows displays the currently installed OCSSW tag in the tag selector.  Mac OS bug fix: OCSSW Installer GUI tag selector now shows are available tags.  Improvements to the SeaDAS installer to retains user custom auxiliary data (in ~/.seadas9) and archives the rest (in ~/.seadas_archive). Improvements to SeaDAS version update checker.  Many bug fixes to tools including: Spectrum View, Bathymetry, Color Manager, Statistics and more.  Supports V2024.5 OCSSW release tag.
+For the PACE OCI wavelength dependent products, the actual center-wavelength (floating-point value) is now read and displayed.  Software & System Info GUI now checks for installation of the Python requests module as well as for Earthdata login setup.  OCSSW Installer GUI nows displays the currently installed OCSSW tag in the tag selector.  Mac OS bug fix: OCSSW Installer GUI tag selector now shows are available tags.  Improvements to the SeaDAS installer to retains user custom auxiliary data (in ~/.seadas9) and archives the rest (in ~/.seadas_archive). Improvements to SeaDAS version update checker.  Many bug fixes to tools including: Spectrum View, Bathymetry, Color Manager, Statistics and more.  Supports V2024.5 OCSSW release tag.
 
 
 # Release Notes
