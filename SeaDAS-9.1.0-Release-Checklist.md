@@ -102,7 +102,7 @@ https://seadas.gsfc.nasa.gov/announcement/
 *  snap-engine, snap-desktop and optical-toolbox
 branch SEADAS-9.1.0-SNAP-11.0.0-04-30-24
         
-        git tag -a SEADAS-9.0.0 -m "Released in SeaDAS 9.0.0 Platform (modification of unreleased SNAP 10.x development code)"
+        git tag -a SEADAS-9.1.0 -m "Released in SeaDAS 9.1.0 Platform (modification of unreleased SNAP 10.x development code)"
 
 
 * seadas-toolbox
