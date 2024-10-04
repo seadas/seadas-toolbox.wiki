@@ -1,6 +1,6 @@
-Release Date: April 11, 2024
+Release Date: October 04, 2024
 
-We are pleased to announce the release of SeaDAS 9.0.0.
+We are pleased to announce the release of SeaDAS 9.1.0.
 
 
 Highlights of what's new to SeaDAS 9.0.0:
