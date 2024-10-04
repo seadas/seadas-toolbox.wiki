@@ -67,7 +67,7 @@ Add following brief announcement to https://seadas.gsfc.nasa.gov/history/
 ## Help Pages
 
 * Update command line help for SeaDAS processors in GUI
-* Update with 9.0.0 Help
+* Update with 9.1.0 Help
 
 https://seadas.gsfc.nasa.gov/help/
 
