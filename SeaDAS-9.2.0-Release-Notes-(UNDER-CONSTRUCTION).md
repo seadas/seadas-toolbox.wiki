@@ -76,6 +76,7 @@ Supports V2025.0 OCSSW release tag.
   * Fields Removed: oformat
   * Bug fix: some tooltips were displayed incorrectly.
   * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
+  * Slightly reorganized GUI layout.
 
 
 * **OCSSW: L2mapgen:** 
@@ -83,12 +84,16 @@ Supports V2025.0 OCSSW release tag.
   * Added User Configurable Favorite Map Projections in Preferences
   * Bug fix: some tooltips were displayed incorrectly.
   * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
+  * Slightly reorganized GUI layout.
+
 
 
 * **OCSSW: L3bin:** 
   * Fields Added: resolve
   * Bug fix: some tooltips were displayed incorrectly.
   * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
+  * Slightly reorganized GUI layout.
+
 
 
 
