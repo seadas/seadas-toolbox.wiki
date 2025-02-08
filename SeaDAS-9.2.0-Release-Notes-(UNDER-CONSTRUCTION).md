@@ -40,16 +40,17 @@ Supports V2025.0 OCSSW release tag.
 
 ## SeaDAS Installer
 >Modifications to the SeaDAS application installer.
+* No modifications
 
 
 
 
-<!--
+
 ## Earthdata-Cloud Tools
 >New: Tools which use Earthdata cloud services
 
   * Adds Harmony search tool.
--->
+
 
 ## File Readers
 >Modifications to the file readers.
@@ -62,6 +63,7 @@ Supports V2025.0 OCSSW release tag.
 
 ## General Tools
 >Modifications to the general tools.
+* No modifications
 
 
 
