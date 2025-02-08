@@ -127,18 +127,19 @@ For the PACE OCI wavelength dependent products, the actual center-wavelength (fl
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
+* **OCSSW: L2bin:** 
+  * Fields Added: .
+  * Bug fix: some tooltips were displayed incorrectly.
 
-* **OCSSW: Installer:** 
-  * Bug fix: now correctly displays tags selector when launched from a Mac dock.
-  * Bug fix: the currently installed tag is now displayed in the tag selector.
+* **OCSSW: L2mapgen:** 
+  * Fields Added: 
+  * User Configurable Favorite Map Projections in Preferences
+  * Bug fix: some tooltips were displayed incorrectly.
 
+* **OCSSW: L3bin:** 
+  * Fields Added: .
+  * Bug fix: some tooltips were displayed incorrectly.
 
-* **Georegion_gen:** _This tool creates a raster region mask file based on either a Shapefile or WKT file._
-  * Bug fix: GUI support has been added.
-
-
-* **L2Gen:** _This tool creates a level-2 file from an input level-1 file._
-  * Bug fix: field "l2prod" now sorts wavelength dependent products correctly by wavelength.
 
 
 
