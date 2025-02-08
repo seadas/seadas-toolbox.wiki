@@ -72,17 +72,24 @@ Supports V2025.0 OCSSW release tag.
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
 * **OCSSW: L2bin:** 
-  * Fields Added: .
+  * Fields Added: output_wavelengths
+  * Fields Removed: oformat
   * Bug fix: some tooltips were displayed incorrectly.
+  * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
+
 
 * **OCSSW: L2mapgen:** 
-  * Fields Added: 
-  * User Configurable Favorite Map Projections in Preferences
+  * Fields Added: wavelength_3D, suite
+  * Added User Configurable Favorite Map Projections in Preferences
   * Bug fix: some tooltips were displayed incorrectly.
+  * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
+
 
 * **OCSSW: L3bin:** 
-  * Fields Added: .
+  * Fields Added: resolve
   * Bug fix: some tooltips were displayed incorrectly.
+  * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
+
 
 
 
