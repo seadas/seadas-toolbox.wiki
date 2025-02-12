@@ -87,7 +87,7 @@ Supports V2025.0 OCSSW release tag.
   * Slightly reorganized GUI layout.
 
 
-* **OCSSW: L2mapgen:** 
+* **OCSSW: L3mapgen:** 
   * Fields Added: wavelength_3D, suite
   * Added User Configurable Favorite Map Projections in Preferences
   * Bug fix: some tooltips were displayed incorrectly.
