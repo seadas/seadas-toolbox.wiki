@@ -56,7 +56,15 @@ Supports V2025.0 OCSSW release tag.
 >Modifications to the file readers.
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
-  * Bug fix: SeaWiFS L1A files is now supported
+  * Modification: Reprocessed SeaWiFS L1A files now supported
+  * Modification: Reprocessed OCTS L1A files now supported
+  * Modification: Reprocessed CZCS L1A files now supported
+  * Modification: HARP2 L2 files now supported
+  * Modification: SPEXONE L2 files now supported
+
+
+
+
 
 
 
