@@ -61,6 +61,7 @@ Supports V2025.0 OCSSW release tag.
   * Modification: Reprocessed CZCS L1A files now supported
   * Modification: HARP2 L2 files now supported
   * Modification: SPEXONE L2 files now supported
+  * Modification: PACE OCI L1B Version 3 files now supported
 
 
 
