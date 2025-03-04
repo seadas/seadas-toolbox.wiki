@@ -91,6 +91,12 @@ Supports V2025.0 OCSSW release tag.
     * TBD - is now initialized to use the flags found in the metadata of the level-2 file.
     * TBD - is now auto-populated with the default flags of the selected "suite".
     * TBD - now supports use of the logical complement of each of the flags.
+  * Field "suite": 
+    * TBD - is now auto-populated with the suite configurations found within the OCDATAROOT directory heirarchy on the users computer.
+  * Field "l3bprod": 
+    * TBD - is now auto-populated with the products found in the level-2 file.
+  * Field "composite_prod": 
+    * TBD - is now auto-populated with the products found in the level-2 file.
 
 
   * Fields Added: output_wavelengths
@@ -98,6 +104,7 @@ Supports V2025.0 OCSSW release tag.
   * Bug fix: some tooltips were displayed incorrectly.
   * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
   * Slightly reorganized GUI layout.
+  * Preferences: user can now store and load groupings of favorite settings. 
 
 
 * **OCSSW: L3mapgen:** 
