@@ -98,13 +98,13 @@ Supports V2025.0 OCSSW release tag.
   * Field "composite_prod": 
     * TBD - is now auto-populated with the products found in the level-2 file.
 
+  * TBD Preferences: user can now store and load groupings of favorite settings. 
 
   * Fields Added: output_wavelengths
   * Fields Removed: oformat
   * Bug fix: some tooltips were displayed incorrectly.
   * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
   * Slightly reorganized GUI layout.
-  * Preferences: user can now store and load groupings of favorite settings. 
 
 
 * **OCSSW: L3mapgen:** 
