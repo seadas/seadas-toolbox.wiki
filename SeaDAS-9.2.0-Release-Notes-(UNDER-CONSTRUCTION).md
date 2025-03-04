@@ -72,7 +72,10 @@ Supports V2025.0 OCSSW release tag.
 
 ## General Tools
 >Modifications to the general tools.
-* No modifications
+
+* **Image Export:** 
+  * Fields Added: Alpha Channel
+
 
 
 
