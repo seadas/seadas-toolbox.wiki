@@ -108,6 +108,12 @@ Supports V2025.0 OCSSW release tag.
 
 
 * **OCSSW: L3mapgen:** 
+  * TBD Preferences: user can now store and load groupings of favorite settings. 
+  * TBD Preferences: user can now choose an ofile auto-naming scheme. 
+  * Field "suite": 
+    * TBD - is now auto-populated with the suite configurations found within the OCDATAROOT directory heirarchy on the users computer.
+  * Field "product": 
+    * TBD - is now auto-populated with the products found in the level-2 file.
   * Fields Added: wavelength_3D, suite
   * Added User Configurable Favorite Map Projections in Preferences
   * Bug fix: some tooltips were displayed incorrectly.
