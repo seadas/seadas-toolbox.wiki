@@ -87,6 +87,11 @@ Supports V2025.0 OCSSW release tag.
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
 * **OCSSW: L2bin:** 
+  * Field "flaguse": is 
+    * now initialized to use the flags found in the metadata of the level-2 file. TBD
+    * now auto-populated with the default flags of the selected "suite". TBD
+
+
   * Fields Added: output_wavelengths
   * Fields Removed: oformat
   * Bug fix: some tooltips were displayed incorrectly.
