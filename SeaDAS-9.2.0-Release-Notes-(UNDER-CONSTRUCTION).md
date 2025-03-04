@@ -77,6 +77,9 @@ Supports V2025.0 OCSSW release tag.
   * Fields Added: Alpha Channel
 
 
+* **Toolbar:** 
+  * Toolbars: “Open File”, “Geometry Lines”, and “Range Finder” are now displayed by default.
+
 
 
 
