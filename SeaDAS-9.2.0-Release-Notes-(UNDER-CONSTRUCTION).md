@@ -88,8 +88,9 @@ Supports V2025.0 OCSSW release tag.
 
 * **OCSSW: L2bin:** 
   * Field "flaguse": is 
-    * now initialized to use the flags found in the metadata of the level-2 file. TBD
-    * now auto-populated with the default flags of the selected "suite". TBD
+    * TBD - now initialized to use the flags found in the metadata of the level-2 file.
+    * TBD - now auto-populated with the default flags of the selected "suite".
+    * TBD - now supports use of the logical complement of each of the flags.
 
 
   * Fields Added: output_wavelengths
