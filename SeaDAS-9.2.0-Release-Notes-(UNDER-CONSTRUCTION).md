@@ -87,9 +87,9 @@ Supports V2025.0 OCSSW release tag.
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
 * **OCSSW: L2bin:** 
-  * Field "flaguse": is 
-    * TBD - now initialized to use the flags found in the metadata of the level-2 file.
-    * TBD - now auto-populated with the default flags of the selected "suite".
+  * Field "flaguse": 
+    * TBD - is now initialized to use the flags found in the metadata of the level-2 file.
+    * TBD - is now auto-populated with the default flags of the selected "suite".
     * TBD - now supports use of the logical complement of each of the flags.
 
 
