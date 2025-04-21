@@ -56,9 +56,14 @@ Supports V2025.0 OCSSW release tag.
 >Modifications to the file readers.
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
-  * Modification: Reprocessed SeaWiFS L1A files now supported
-  * Modification: Reprocessed OCTS L1A files now supported
-  * Modification: Reprocessed CZCS L1A files now supported
+  * Preferences: 
+    * Added Image Flip controls for:
+      * All L2 files, L1B files (PACE OCI), L1C files (PACE OCI, PACE HARP2)
+    * Added Band Grouping controls for:
+      * All L2 files, L1B files (PACE OCI), L1C files (PACE OCI, PACE HARP2)
+  * SeaWiFS L1A files: (processing version V3) files now supported
+  * OCTS L1A files: (processing version V3) files now supported
+  * CZCS L1A files: (processing version V3)files now supported
   * Modification: HARP2 L2 files now supported
   * Modification: SPEXONE L2 files now supported
   * Modification: PACE OCI L1B Version 3 files now supported
@@ -88,17 +93,17 @@ Supports V2025.0 OCSSW release tag.
 
 * **OCSSW: L2bin:** 
   * Field "flaguse": 
-    * TBD - is now initialized to use the flags found in the metadata of the level-2 file.
-    * TBD - is now auto-populated with the default flags of the selected "suite".
-    * TBD - now supports use of the logical complement of each of the flags.
+    * Configuration is based on the flags found in the metadata of the input level-2 file.
+    * Flags are auto-populated based on the default flags of the selected "suite".
+    * Supports use of the logical complement of each of the flags.
   * Field "suite": 
-    * TBD - is now auto-populated with the suite configurations found within the OCDATAROOT directory heirarchy on the users computer.
+    * Configuration is based on the OCDATAROOT directory heirarchy on the users computer.
   * Field "l3bprod": 
-    * TBD - is now auto-populated with the products found in the level-2 file.
+    * Auto-populated with the products found in the level-2 file.
   * Field "composite_prod": 
-    * TBD - is now auto-populated with the products found in the level-2 file.
+    * Auto-populated with the products found in the level-2 file.
 
-  * TBD Preferences: user can now store and load groupings of favorite settings. 
+  * Preferences: user can now store and load groupings of favorite settings. 
 
   * Fields Added: output_wavelengths
   * Fields Removed: oformat
