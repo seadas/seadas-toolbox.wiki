@@ -12,7 +12,9 @@ Supports V2025.0 OCSSW release tag.
 
 
 ## Versioning
-* SeaDAS 9.2.0 (containing SeaDAS Toolbox 2.2.0) released TBD
+* SeaDAS 9.2.0 (containing SeaDAS Toolbox 2.2.0) released April 30, 2025
+
+
 
 
 
