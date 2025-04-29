@@ -1,3 +1,7 @@
+
+
+
+
 # UNDER CONSTRUCTION
 
 # Release blurb for Software History webpage
@@ -97,31 +101,27 @@ Supports V2025.0 OCSSW release tag.
   * Added a menu in SeaDAS which provides convenient access to all the SeaDAS video tutorials and playlists which are posted on the NASA Ocean channel.
 
 
+## Science Processors
+> Modifications to the GUI support of the SeaDAS science processors (OCSSW)
+* **L2bin GUI:** 
+  * Fields dependent on suite are now auto-populated with default values.
+  * Field "flaguse" has been improved: 
+    * Configuration is based on the flags found in the metadata of the input level-2 file.
+    * Supports the use of the logical complement of each of the flags.
+  * Fields Added: output_wavelengths
+  * Fields Removed: oformat
+  * Layout was reorganized to better accommodate the fields.
+  * Preferences Options:
+    * User can now store and load groupings of favorite settings.
+    * User can force all values to be sent when run (the default is to only send non-default values).
+
+
 
 
 
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
-* **OCSSW: L2bin:** 
-  * Field "flaguse": 
-    * Configuration is based on the flags found in the metadata of the input level-2 file.
-    * Flags are auto-populated based on the default flags of the selected "suite".
-    * Supports use of the logical complement of each of the flags.
-  * Field "suite": 
-    * Configuration is based on the OCDATAROOT directory heirarchy on the users computer.
-  * Field "l3bprod": 
-    * Auto-populated with the products found in the level-2 file.
-  * Field "composite_prod": 
-    * Auto-populated with the products found in the level-2 file.
-
-  * Preferences: user can now store and load groupings of favorite settings. 
-
-  * Fields Added: output_wavelengths
-  * Fields Removed: oformat
-  * Bug fix: some tooltips were displayed incorrectly.
-  * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
-  * Slightly reorganized GUI layout.
 
 
 * **OCSSW: L3mapgen:** 
