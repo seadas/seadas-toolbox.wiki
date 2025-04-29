@@ -18,14 +18,21 @@ Supports V2025.0 OCSSW release tag.
 
 * SeaDAS Download:
   * Windows: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.2.0_windows64_installer.exe
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.2.0_mac_installer.sh
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.2.0_mac_x64_installer.sh
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.2.0_mac_x64_installer.dmg
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.2.0_mac_aarch_installer.sh
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.2.0_mac_aarch_installer.dmg
   * Linux: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.0.0/seadas_9.2.0_linux64_installer.sh
+
 
 * Code Repositories:
   * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-9.2.0 
-  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-9.2.0 
-  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-9.2.0 
-  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.2.0 
+  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-9.2.0-x64 
+  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-9.2.0-aarch64 
+  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-9.2.0-x64
+  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-9.2.0-aarch64
+  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.2.0-x64
+  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.2.0-aarch64
 
 * SNAP Integration:
   * SeaDAS 9.2.0 uses a modification of SNAP (Apr 30, 2024) development code (essentially using SNAP 10)
