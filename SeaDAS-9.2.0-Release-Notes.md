@@ -44,7 +44,7 @@ Supports V2025.0 OCSSW release tag.
 
 ## Operating Systems and Platform
 >Modifications to add/improve platform dependent support
-* No modifications
+* Separate SeaDAS download installers are provided for Mac Intel Chip and for the Mac 'm' chips.
 
 
 ## SeaDAS Installer
@@ -58,7 +58,19 @@ Supports V2025.0 OCSSW release tag.
 ## Earthdata-Cloud Tools
 >New: Tools which use Earthdata cloud services
 
-  * Adds Harmony search tool.
+  * Adds the new tool "OB_CLOUD Data Browser".
+
+* **OB_CLOUD Data Browser:** _A browser for the Ocean Biology OB.DAAC satellite data in the NASA Earthdata cloud_
+> This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.
+  * Features:
+    * Mission-aware metadata filtering using satellite/instrument, data level, and product names.
+    * Integrated spatial and temporal filters, with automatic date validation based on mission-specific coverage.
+    * Spatial filters, with pre-defined and custom geographic locations and regions
+    * Day/Night granule selection, supporting all CMR day_night_flag values.
+    * Granule preview support, with hover-based thumbnail loading from browse_images, and full-resolution image viewing.
+    * Granule pagination and result management, decoupling total fetch limit from per-page display.
+    * Secure file downloads with Earthdata login support and progress monitoring.
+
 
 
 ## File Readers
