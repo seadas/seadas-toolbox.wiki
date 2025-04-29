@@ -73,9 +73,9 @@ Supports V2025.0 OCSSW release tag.
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * Preferences: 
     * Added Image Flip controls for:
-      * All L2 files, L1B files (PACE OCI), L1C files (PACE OCI, PACE HARP2)
+      * All L2 files, L1B files (PACE OCI, VIIRS, MODIS), L1C files (PACE OCI, PACE HARP2)
     * Added Band Grouping controls for:
-      * All L2 files, L1B files (PACE OCI), L1C files (PACE OCI, PACE HARP2)
+      * All L2 files, L1B files (PACE OCI, VIIRS, MODIS), L1C files (PACE OCI, PACE HARP2)
   * SeaWiFS L1A files: (processing version V3) files now supported
   * OCTS L1A files: (processing version V3) files now supported
   * CZCS L1A files: (processing version V3)files now supported
