@@ -86,22 +86,17 @@ Supports V2025.0 OCSSW release tag.
 
 
 
-
-
-
-
 ## General Tools
 >Modifications to the general tools.
 
-* **Image Export:** 
+* **Image Export:** _Tool for exporting images._ 
   * Fields Added: Alpha Channel
-
-
-* **Toolbar:** 
+* **Toolbars:** 
   * Toolbars: “Open File”, “Geometry Lines”, and “Range Finder” are now displayed by default.
-
 * **Video-Tutorials Menu:** 
   * Added a menu in SeaDAS which provides convenient access to all the SeaDAS video tutorials and playlists which are posted on the NASA Ocean channel.
+
+
 
 
 
