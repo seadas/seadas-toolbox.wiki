@@ -1,4 +1,50 @@
 
+## Science Processors
+> Modifications to the GUI support of the SeaDAS science processors (OCSSW)
+* **L2bin GUI:** 
+  * Fields dependent on input file and suite are now auto-populated with default values.
+  * Field "flaguse" has been improved: 
+    * Configuration is based on the flags found in the metadata of the input level-2 file.
+    * Supports the use of the logical complement of each of the flags.
+  * Fields Added: output_wavelengths
+  * Fields Removed: oformat and pversion
+  * Layout was reorganized to better accommodate the fields.
+  * Preferences Options:
+    * User can now store and load groupings of favorite settings.
+    * User can force all values to be sent when run (the default is to only send non-default values).
+    * Custom naming schemes for output file available
+* **L3mapgen GUI:** 
+  * Fields dependent on input file and suite are now auto-populated with default values.
+  * Many fields were added.
+  * Fields Removed: pversion and palette_dir
+  * Layout was reorganized to better accommodate the fields.
+  * Preferences Options:
+    * User can now store and load groupings of favorite projections.
+    * User can force all values to be sent when run (the default is to only send non-default values).
+    * Custom naming schemes for output file available
+    * User can optionally override projection 'smi' (default is to override 'smi' with 'platecarree')
+
+
+
+
+## Science Processors
+> Modifications to the GUI support of the SeaDAS science processors (OCSSW)
+
+
+
+* **OCSSW: L3mapgen:** 
+  * TBD Preferences: user can now store and load groupings of favorite settings. 
+  * TBD Preferences: user can now choose an ofile auto-naming scheme. 
+  * Field "suite": 
+    * TBD - is now auto-populated with the suite configurations found within the OCDATAROOT directory heirarchy on the users computer.
+  * Field "product": 
+    * TBD - is now auto-populated with the products found in the level-2 file.
+  * Fields Added: wavelength_3D, suite
+  * Added User Configurable Favorite Map Projections in Preferences
+  * Bug fix: some tooltips were displayed incorrectly.
+  * Bug fix: removed any GUI hard-coded defaults. Now all values set by the GUI are passed to the processors and written to the output parfile.
+  * Slightly reorganized GUI layout.
+
 
 
 
