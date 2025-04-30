@@ -43,8 +43,12 @@ A new tool "OB_CLOUD Data Browser" is added which can search, preview and downlo
 
 
 ## Operating Systems and Platform
->Modifications to add/improve platform-dependent support
-* Separate SeaDAS installers are provided for Mac Intel-chip and Mac ‘M’-chip architectures.
+>Modifications for Platform-Specific Support  
+- Separate SeaDAS installers are provided for Intel-based and Apple-Silicon (“M”-chip) Macs:  
+  - **Intel Mac (.dmg & .sh)** — Last release supporting Intel-based macOS  
+  - **Apple-Silicon Mac (.dmg & .sh)**  
+
+> **Deprecation Notice:** SeaDAS 9.2.0 is the final version to support Intel-based Macs. All future releases will run only on Apple Silicon.
 
 
 ## SeaDAS Installer
