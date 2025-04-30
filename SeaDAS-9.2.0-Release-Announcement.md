@@ -8,7 +8,8 @@ Highlights of what’s new to SeaDAS 9.2.0:
 - **File/Sensor Support**: Read SeaWiFS, OCTS, CZCS L1A (v3), HARP2 & SpexONE L2, PACE OCI L1B v3; image-flip and band-group controls in Preferences.  
 - **Science-Processor GUIs** (L2bin, L3bin, L3mapgen): Auto-populate mission/suite defaults; added fields and preference options; custom naming schemes; save/load favorite settings.  
 - **General Tools**: Alpha-channel support for PNG/TIFF exports; “Open File,” “Geometry Lines” and “Range Finder” toolbars visible by default; direct access to SeaDAS video tutorials via the SeaDAS menu.  
-- **SNAP Integration**: Built on modified SNAP development code (SNAP 10); separate Intel- and Apple-Silicon Mac installers.  
+- **SNAP Core**: Built on modified SNAP development code (SNAP 10).  
+- **Mac Installers**: Separate installers provided for Intel and Apple-Silicon (“M”-chip) Macs.  
 - **Supports OCCSW release tag V2025.1**.  
 
 Known Issues:
