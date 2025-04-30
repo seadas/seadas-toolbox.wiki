@@ -1,5 +1,4 @@
 
-# UNDER CONSTRUCTION
 
 # Release blurb for Software History webpage
 Supports V2025.0 OCSSW release tag.
