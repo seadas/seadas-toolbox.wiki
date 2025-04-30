@@ -20,10 +20,9 @@ Known Issues:
 - Layer Editor may lag one click behind (re-click to update).  
 - OB_CLOUD Data Browser may slow down if the image web service is busy.  
 
-For more details, please visit 
-SeaDAS main website: https://seadas.gsfc.nasa.gov/
-
-Release Notes: https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes.
+For more details, please visit: 
+- SeaDAS main website: https://seadas.gsfc.nasa.gov/
+- Release Notes: https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes.
 
 
 --SeaDAS Team
