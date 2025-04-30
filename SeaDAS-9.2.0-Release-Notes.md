@@ -135,15 +135,19 @@ Supports V2025.0 OCSSW release tag.
 
 
 
+## Known Issues (new and specfic to SeaDAS 9.2.0)
+> Highlights some known issues or helpful hints to user stumbling blocks
+* Science Processors
+    * modis_GEO: does not auto-fill an output GEO file name, so the user will need to specify a name.
+    * modis_L1B: does not auto-fill an input GEO file name, so the user will need to specify a name.
 
 
-
-
-## Known Issues
+## Known Issues (recurring)
 > Highlights some known issues or helpful hints to user stumbling blocks
 
 * General
-  * Layer Editor can get out of sync with selected layer in Layer Manager (user workaround: the layer editor still works, but it is one-layer click event behind, and the user can activate the desired layer by clicking another layer in Layer Manager) 
+  * Open File/Product: seems to not open a file if the directory has 400+ files with some of the files not being netCDF files.  
+  * Layer Editor: can get out of sync with selected layer in Layer Manager (user workaround: the layer editor still works, but it is one-layer click event behind, and the user can activate the desired layer by clicking another layer in Layer Manager) 
   * Clicking a view window tab selects the view window as the active view, but does not auto-select the corresponding band as the active band.  This can lead to confusion when run band-based tools.  (user workaround: click the band in the File Manager will auto-select both the band and its view window and will avoid this issue).
 
   * System performance is a concern with large files and the user should adjust the settings in the "Performance" preferences page which defaults VM to 8Gig.  But 8Gig virtual memory may not ideally be enough for some files, so if the user has a computer with sufficient RAM then this VM can be increased if needed.
