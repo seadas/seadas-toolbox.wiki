@@ -22,6 +22,7 @@ Known Issues:
 
 For more details, please visit 
 SeaDAS main website: https://seadas.gsfc.nasa.gov/
+
 Release Notes: https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes.
 
 
