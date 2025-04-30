@@ -11,7 +11,6 @@ Highlights of what’s new to SeaDAS 9.2.0:
 - **SNAP Core**: Built on modified SNAP development code (SNAP 10).   
 - **Mac Installers**: Separate installers provided for Intel and Apple-Silicon (“M”-chip) Macs.  
 - **Intel-Mac Deprecation**: SeaDAS 9.2.0 is the last release that supports Intel-based macOS.
-
 - **Supports OCCSW release tag V2025.1**.  
 
 Known Issues:
