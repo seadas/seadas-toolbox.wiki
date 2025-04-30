@@ -1,7 +1,7 @@
 
 
 # Release blurb for Software History webpage
-A new OB_CLOUD Data Browser now enables search, preview, and download of OB.DAAC Reprocessed V3, HARP2, and SpexONE Level-2 satellite data in the NASA Earthdata cloud. GUI enhancements to L2Bin, L3Bin, and L3Mapgen include auto-filled mission defaults, additional form fields, image-flip and band-grouping controls, plus direct access to SeaDAS video tutorials via the menu. OCCSW release tag V2025.1 is supported.
+A new OB_CLOUD Data Browser lets users search, preview, and download OB.DAAC Reprocessed V3, HARP2, and SpexONE Level-2 satellite data in the NASA Earthdata cloud. GUI upgrades to L2Bin, L3Bin, and L3Mapgen offer auto-filled mission defaults, extra fields, image-flip and band-grouping controls, and one-click access to SeaDAS video tutorials. OCCSW release tag V2025.1 is supported.
 
 # Release Notes
 
