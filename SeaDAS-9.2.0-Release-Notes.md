@@ -136,7 +136,7 @@ Supports V2025.0 OCSSW release tag.
 
 
 ## Known Issues (New and Specific to SeaDAS 9.2.0)
-> Highlights some known issues specific of SeaDAS 9.2.0 or helpful hints to user stumbling blocks
+> Highlights some known issues specific to SeaDAS 9.2.0 or offers helpful hints for users encountering stumbling blocks
 * Science Processor GUIs:
     * modis_GEO: 
       * Does not auto-fill an output GEO file name, so the user will need to specify a name.  
@@ -149,7 +149,7 @@ Supports V2025.0 OCSSW release tag.
 
 
 ## Known Issues (Recurring)
-> Highlights some known issues specific to SeaDAS 9.2.0, and offers helpful hints for users encountering stumbling blocks
+> Highlights some known issues and offers helpful hints for users encountering stumbling blocks
 * General:
   * Open File/Product: 
     * Seems to not open a file if the directory has 400+ files with some of the files not being netCDF files.  
