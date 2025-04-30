@@ -137,9 +137,11 @@ Supports V2025.0 OCSSW release tag.
 
 ## Known Issues (new and specfic to SeaDAS 9.2.0)
 > Highlights some known issues or helpful hints to user stumbling blocks
-* Science Processors
-    * modis_GEO: does not auto-fill an output GEO file name, so the user will need to specify a name.
+* Science Processor GUIs:
+    * modis_GEO: does not auto-fill an output GEO file name, so the user will need to specify a name.  
     * modis_L1B: does not auto-fill an input GEO file name, so the user will need to specify a name.
+    * l2bin: takes a couple seconds to load an ifile or change a suite (this is due to the improvement that it now auto-fills the form with mission/suite dependent defaults).  This is a big improvement in functionality, but time-efficiency will be addressed in a future release.
+    * l3mapgen: takes a couple seconds to load an ifile or change a suite (this is due to the improvement that it now auto-fills the form with mission/suite dependent defaults).  This is a big improvement in functionality, but time-efficiency will be addressed in a future release.
 
 
 ## Known Issues (recurring)
