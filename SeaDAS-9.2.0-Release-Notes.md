@@ -1,7 +1,7 @@
 
 
 # Release blurb for Software History webpage
-Supports V2025.0 OCSSW release tag.
+The "OB_CLOUD Data Browser" tool has been added which can search, preview and download Ocean Biology OB.DAAC satellite data in the NASA Earthdata cloud. OB.DAAC reprocessed version-3 files are supported.  HARP2 and SpexONE level-2 files are supported.  The GUI interface for the science processors L2Bin, L3Bin and L3Mapgen is improved as follows: the form is auto-filled with the specific mission/suite defaults, fields have been added and preference options have been added.  Image flig and band grouping controls have been added to the preferences.  SeaDAS video tutorials and playlists are directly available through the SeaDAS menu system.  Release tag V2025.1 is supported.
 
 
 # Release Notes
