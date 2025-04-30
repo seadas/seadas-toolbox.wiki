@@ -13,7 +13,7 @@ Supports V2025.0 OCSSW release tag.
 
 
 ## Versioning
-* SeaDAS 9.2.0 (containing SeaDAS Toolbox 2.2.0) released April 30, 2025
+* SeaDAS 9.2.0 (containing SeaDAS Toolbox 2.2.0), released April 30, 2025
 
 
 
@@ -44,8 +44,8 @@ Supports V2025.0 OCSSW release tag.
 
 
 ## Operating Systems and Platform
->Modifications to add/improve platform dependent support
-* Separate SeaDAS download installers are provided for Mac Intel Chip and for the Mac 'm' chips.
+>Modifications to add/improve platform-dependent support
+* Separate SeaDAS installers are provided for Mac Intel-chip and Mac ‘M’-chip architectures.
 
 
 ## SeaDAS Installer
@@ -74,7 +74,7 @@ Supports V2025.0 OCSSW release tag.
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * SeaWiFS L1A files: (processing version V3) files now supported
   * OCTS L1A files: (processing version V3) files now supported
-  * CZCS L1A files: (processing version V3)files now supported
+  * CZCS L1A files: (processing version V3) files now supported
   * Modification: HARP2 L2 files now supported
   * Modification: SPEXONE L2 files now supported
   * Modification: PACE OCI L1B Version 3 files now supported
@@ -149,7 +149,7 @@ Supports V2025.0 OCSSW release tag.
 
 
 ## Known Issues (Recurring)
-> Highlights some recurring known issues or helpful hints to user stumbling blocks
+> Highlights some known issues specific to SeaDAS 9.2.0, and offers helpful hints for users encountering stumbling blocks
 * General:
   * Open File/Product: 
     * Seems to not open a file if the directory has 400+ files with some of the files not being netCDF files.  
