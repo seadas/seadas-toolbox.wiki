@@ -159,8 +159,7 @@ Supports V2025.0 OCSSW release tag.
     * Clicking a view window tab selects the view window as the active view, but does not auto-select the corresponding band as the active band.  This can lead to confusion when run band-based tools.  (user workaround: click the band in the File Manager will auto-select both the band and its view window and will avoid this issue).
   * System performance:
     * This is a concern with large files and the user should adjust the settings in the "Performance" preferences page which defaults VM to 8Gig.  But 8Gig virtual memory may not ideally be enough for some files, so if the user has a computer with sufficient RAM then this VM can be increased if needed.
-
-* GPT
+* GPT:
   * gpt (graph processing tool) command line entries require full file path.
   * Coastline, Land and Water mask tool operator not available at gpt command line.
   * Bathymetry tool operator not available in gpt.
