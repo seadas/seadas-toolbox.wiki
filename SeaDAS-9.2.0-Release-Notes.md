@@ -22,8 +22,8 @@ A new tool "OB_CLOUD Data Browser" is added which can search, preview and downlo
   * Windows: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_windows64_installer.exe
   * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_x64_installer.sh
   * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_x64_installer.dmg
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_aarch_installer.sh
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_aarch_installer.dmg
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_aarch64_installer.sh
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_aarch64_installer.dmg
   * Linux: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_linux64_installer.sh
 
 
