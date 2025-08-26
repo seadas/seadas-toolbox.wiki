@@ -5,54 +5,50 @@
 
 
 # Release blurb for Software History webpage
-A new tool "OB_CLOUD Data Browser" is added which can search, preview and download Ocean Biology OB.DAAC satellite data in the NASA Earthdata cloud. OB.DAAC reprocessed version-3 files, including PACE OCI, are supported. HARP2 and SpexONE level-2 files are supported.  The GUI interfaces for the science processors L2Bin, L3Bin and L3Mapgen are significantly improved. SeaDAS video tutorials and playlists are directly available through the SeaDAS menu system.  OCSSW release tag V2025.1 is supported.
+TBD
 
 
 # Release Notes
 
 
->These release notes depict the primary changes which have occurred since the previous release (SeaDAS 9.1.0).
+>These release notes depict the primary changes which have occurred since the previous release (SeaDAS 9.2.0).
 
 
 
 ## Versioning
-* SeaDAS 9.2.0 (containing SeaDAS Toolbox 2.2.0), released April 30, 2025
+* SeaDAS 10.0.0 (containing SeaDAS Toolbox 10.0.0), released Sept 30, 2025. TBD
 
 
 
 
 
 * SeaDAS Download:
-  * Windows: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_windows64_installer.exe
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_x64_installer.sh
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_x64_installer.dmg
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_aarch64_installer.sh
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_aarch64_installer.dmg
-  * Linux: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_linux64_installer.sh
+  * Windows: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_windows64_installer.exe
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.sh
+  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.dmg
+  * Linux: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_linux64_installer.sh
 
 
 * Code Repositories:
-  * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-9.2.0 
-  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-9.2.0-x64 
-  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-9.2.0-aarch64 
-  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-9.2.0-x64
-  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-9.2.0-aarch64
-  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.2.0-x64
-  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-9.2.0-aarch64
+  * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-10.0.0 
+  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-10.0.0
+  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-10.0.0
+  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-10.0.0
 
 * SNAP Integration:
-  * SeaDAS 9.2.0 uses a modification of SNAP (Apr 30, 2024) development code (essentially using SNAP 10)
+  * SeaDAS 10.0.0 uses a modification of SNAP 12.0.1 
 
 
 
 
 ## Operating Systems and Platform
 >Modifications for Platform-Specific Support  
-- Separate SeaDAS installers are provided for Intel-based and Apple-Silicon (“M”-chip) Macs:  
-  - **Intel Mac (.dmg & .sh)** — Last release supporting Intel-based macOS  
-  - **Apple-Silicon Mac (.dmg & .sh)**  
+- Separate SeaDAS installers are provided for Mac, Unix and Windows Intel-based and Apple-Silicon (“M”-chip) Macs:  
+  - **Apple-Silicon Mac (seadas_10.0.0_mac_aarch64_installer.dmg & seadas_10.0.0_mac_aarch64_installer.sh)**  
+  - **Linux (seadas_10.0.0_linux64_installer.sh)**  
+  - **Windows (seadas_10.0.0_windows64_installer.exe)**  
 
-> **Deprecation Notice:** SeaDAS 9.2.0 is the final version to support Intel-based Macs. All future releases will run only on Apple Silicon.
+> **Deprecation Notice:** SeaDAS 9.2.0 was the final version to support Intel-based Macs. All future releases will run only on Apple Silicon.
 
 
 ## SeaDAS Installer
@@ -64,15 +60,11 @@ A new tool "OB_CLOUD Data Browser" is added which can search, preview and downlo
 ## Earthdata-Cloud Tools
 >Tools which use Earthdata cloud services.
 
-* **OB_CLOUD Data Browser:** _A browser for the Ocean Biology OB.DAAC satellite data in the NASA Earthdata cloud.  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.  This is a new tool to SeaDAS 9.2.0_ 
+TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes for sample entry)
+* **OB_CLOUD Subset Tool:** _Description (TBD)  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.  This is a new tool to SeaDAS 10.0.0_ 
   * Features: 
-    * Mission-aware metadata filtering using satellite/instrument, data level, and product names.
-    * Integrated spatial and temporal filters, with automatic date validation based on mission-specific coverage.
-    * Spatial filters, with pre-defined and custom geographic locations and regions
-    * Day/Night granule selection, supporting all CMR day_night_flag values.    
-    * Granule preview support, with hover-based thumbnail loading from browse_images, and full-resolution image viewing.
-    * Granule pagination and result management, decoupling total fetch limit from per-page display.
-    * Secure file downloads with Earthdata login support and progress monitoring.
+    * feature entry
+    * feature entry
 
 
 ## File Readers
