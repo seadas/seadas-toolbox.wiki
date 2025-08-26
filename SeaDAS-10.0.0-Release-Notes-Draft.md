@@ -66,8 +66,6 @@ TBD.   Uses JAVA 21
     * Fixed issue where mouse hover gets slow and seemingly frozen (especially when poor network connection or slow website occurs).
     * Fixed issue where the preference field for ‘region’ does not get retained.
 
-
-TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes for sample entry)
 * **OB_CLOUD Subset Tool:** _Description (TBD)  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.  This is a new tool to SeaDAS 10.0.0_ 
   * Features: 
     * feature entry
@@ -76,8 +74,6 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 
 ## File Readers
 >Modifications to the file readers.
-
-TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes for sample entry)
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * TBD files: (processing version V3) files now supported
