@@ -133,18 +133,29 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
   * Progress monitor refined to better track processing progress in Pins Mode.
 
 
+* **Help:**
+  * Fixed bug where the help "question mark" links in many of the tools did not work.
+  * Fixed bug where the help links on the preferences tools did not work.
 
 * **File Properties Editor:** 
-Band grouping now better supports wildcard expressions.
+  * Band grouping now better supports wildcard expressions.
 
-* **TBD:** 
-Bug fix SeaDAS GUI no longer freezes when closing with files that are still open.
-Help "question mark" links now work 
-Help in preferences now works
-Layer Editor gets out of sync
-Add progress monitor to Software & System Info GUI
-Duplicate menu entries of Tile Horozontally and Tile Vertically have been removed
-Mouse Zoom direction now matches in World Map, World View, and Image View tools.
+* **Layer Editor:** 
+  * Fixed bug where the Layer Editor tool gets out of sync with selected layer in Layer Manager
+  * Band grouping now better supports wildcard expressions.
+
+* **General GUI:** 
+  * Fixed bug where the SeaDAS GUI would freezes when closing with files that are still open.
+  * Mouse Zoom direction now matches in World Map, World View, and Image View tools.
+  * Fixed bug which caused duplicate menu system entries of 'Tile Horozontally' and 'Tile Vertically'
+
+* **Software & System Info GUI:** 
+  * Added a progress monitor when opening since initialization can sometime take many seconds.
+
+
+
+
+
 
 
 ## Science Processors
