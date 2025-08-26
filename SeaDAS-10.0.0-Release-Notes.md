@@ -82,6 +82,11 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
     * Added Band Grouping controls for:
       * All L2 files, L1B files (PACE OCI, VIIRS, MODIS), L1C files (PACE OCI, PACE HARP2)
 
+* **SeaDAS File Readers Preferences Tool:** _This preferences tool enables the user to set default behavior regarding the how SeaDAS loads into its interface, the files produced by the NASA OB.DAAC and those produced by the SeaDAS-OCSSW Science Processors.
+  * This tool is new to SeaDAS 10.0.0.
+  * Flip options have been moved into this tool (previously in Flip Preferences).
+  * Band Grouping options have been moved into this tool (previously in Band Grouping Preferences)
+  * Valid Pixel Expression Significant Figures has been added.
 
 
 
