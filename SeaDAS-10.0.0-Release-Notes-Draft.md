@@ -134,72 +134,46 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 
 
 
+Bug 1: Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
+Affects: all OCSSW processor GUIs (l2bin, l2gen, l3mapgen, etc. ):
  
+Bug 2: ofile does not get autofilled for processors
+Affects: OCSSW processor GUIs (modis_GEO, geolocate_viirs, geolocate_hawkeye, l3bin)
+
 
 
 
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 * **L2bin GUI:** 
-  * Fields dependent on input file and suite are now auto-populated with default values.
-  * Field "flaguse" has been improved: 
-    * Configuration is based on the flags found in the metadata of the input level-2 file.
-    * Supports the use of the logical complement of each of the flags.
-  * Fields Added: output_wavelengths
-  * Fields Removed: oformat and pversion
-  * Layout was reorganized to better accommodate the fields.
-  * Preferences Options:
-    * Custom naming schemes for output file available
-    * User can now store and load groupings of favorite settings.
-    * User can force all values to be sent when run (the default is to only send non-default values).
+  * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
+  * Fixed bug where GUI reloads slowly when changing suite.
+  * Fixed bug where the textfield ‘suite’ was not being autofilled with the value defined in the preferences.
 * **L3bin GUI:** 
-  * Several fields were added.
-  * Layout was reorganized to better accommodate the fields.
-  * Preferences Options:
-    * Custom naming schemes for output file available
-    * User can force all values to be sent when run (the default is to only send non-default values).
+  * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
+  * Fixed bug where ofile does not get auto-filled when selecting an ifile.
 * **L3mapgen GUI:** 
-  * Fields dependent on input file and suite are now auto-populated with default values.
-  * Many fields were added.
-  * Fields Removed: pversion and palette_dir
-  * Layout was reorganized to better accommodate the fields.
-  * Preferences Options:
-    * Custom naming schemes for output file available
-    * User can now store and load groupings of favorite projections.
-    * User can force all values to be sent when run (the default is to only send non-default values).
-    * User can optionally override projection 'smi' (default is to override 'smi' with 'platecarree')
-
-
-Bug 1: Ifile selector goes unresponsive after reselecting an ifile.
-Affects: all OCSSW processor GUIs (l2bin, l2gen, l3mapgen, etc. ):
-
-Bug 2: ofile does not get autofilled for processors
-Affects: OCSSW processor GUIs (modis_GEO, geolocate_viirs, geolocate_hawkeye, l3bin)
-
-Bug 3: ‘Update LUTS’ button is missing
-Affects: OCSSW processor GUIs (modis_GEO, modis_L1B)
-
-Bug 4: GUI reloads slowly when changing suite. (takes roughly 2-3 seconds)
-Affects: OCSSW processor GUIs (l2bin, l3mapgen)
-
-Bug 5: field ‘suite’ is not autoloaded from preferences
-Affects: OCSSW processor GUIs (l2bin, l3mapgen)
+  * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
+  * Fixed bug where GUI reloads slowly when changing suite.
+  * Fixed bug where the textfield ‘suite’ was not being autofilled with the value defined in the preferences.
+* **modis_GEO GUI:** 
+  * Fixed bug where ofile does not get auto-filled when selecting an ifile.
+  * Fixed bug where 'Update LUTS' button was not available.
+* **geolocate_viirs GUI:** 
+  * Fixed bug where ofile does not get auto-filled when selecting an ifile.
+* **geolocate_hawkeye GUI:** 
+  * Fixed bug where ofile does not get auto-filled when selecting an ifile.
+* **modis_L1B GUI:** 
+  * Fixed bug where 'Update LUTS' button was not available.
 
 
 
 
 
-## Known Issues (New and Specific to SeaDAS 9.2.0)
-> Highlights some known issues specific to SeaDAS 9.2.0 or offers helpful hints for users encountering stumbling blocks
-* Science Processor GUIs:
-    * modis_GEO: 
-      * Does not auto-fill an output GEO file name, so the user will need to specify a name.  
-    * modis_L1B: 
-      * Does not auto-fill an input GEO file name, so the user will need to specify a name.
-    * l2bin: 
-      * Takes a couple seconds to load an ifile or change a suite (this is due to the improvement that it now auto-fills the form with mission/suite dependent defaults).  This is a big improvement in functionality, but time-efficiency will be addressed in a future release.
-    * l3mapgen: 
-      * Takes a couple seconds to load an ifile or change a suite (this is due to the improvement that it now auto-fills the form with mission/suite dependent defaults).  This is a big improvement in functionality, but time-efficiency will be addressed in a future release.
+## Known Issues (New and Specific to SeaDAS 10.0.0)
+> Highlights some known issues specific to SeaDAS 10.0.0 
+* **Time Series Tool:** _This tool collocated a set of files and provides tools for analysis of time series._
+  * This tool is currently unavailable.  This is due to the merge with SNAP 12.0, where this tool has compatibility issues.  We do hope to restore this tool in a future SeaDAS release.
 
 
 ## Known Issues (Recurring)
