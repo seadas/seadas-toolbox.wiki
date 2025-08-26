@@ -61,12 +61,13 @@ TBD.   Uses JAVA 21
 ## Earthdata-Cloud Tools
 >Tools which use Earthdata cloud services.
 
-* **OB_CLOUD Data Browser:** _A browser for the Ocean Biology OB.DAAC satellite data in the NASA Earthdata cloud.  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.  This is a new tool to SeaDAS 9.2.0_ 
+* **OB_CLOUD Data Browser:** _A browser for the Ocean Biology OB.DAAC satellite data in the NASA Earthdata cloud.  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval_ 
   * Features: 
     * Fixed issue where mouse hover gets slow and seemingly frozen (especially when poor network connection or slow website occurs).
     * Fixed issue where the preference field for ‘region’ does not get retained.
 
-* **OB_CLOUD Subset Tool:** _Description (TBD)  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.  This is a new tool to SeaDAS 10.0.0_ 
+* **OB_CLOUD Subset Tool:** _Description (TBD)  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval._ 
+  * This is a new tool to SeaDAS 10.0.0
   * Features: 
     * feature entry (TBD)
     * feature entry (TBD)
