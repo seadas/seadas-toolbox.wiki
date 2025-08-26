@@ -164,6 +164,26 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
     * User can optionally override projection 'smi' (default is to override 'smi' with 'platecarree')
 
 
+Bug 1: Ifile selector goes unresponsive after reselecting an ifile.
+Affects: all OCSSW processor GUIs (l2bin, l2gen, l3mapgen, etc. ):
+
+Bug 2: ofile does not get autofilled for processors
+Affects: OCSSW processor GUIs (modis_GEO, geolocate_viirs, geolocate_hawkeye, l3bin)
+
+Bug 3: ‘Update LUTS’ button is missing
+Affects: OCSSW processor GUIs (modis_GEO, modis_L1B)
+
+Bug 4: GUI reloads slowly when changing suite. (takes roughly 2-3 seconds)
+Affects: OCSSW processor GUIs (l2bin, l3mapgen)
+
+Bug 5: field ‘suite’ is not autoloaded from preferences
+Affects: OCSSW processor GUIs (l2bin, l3mapgen)
+
+Bug 6: OB_CLOUD Data Browser mouse hover gets slow and seemingly frozen with poor network or slow website.
+
+Bug 7: OB_CLOUD Data Browser Preference ‘region’ is does not get retained.
+
+
 
 
 
