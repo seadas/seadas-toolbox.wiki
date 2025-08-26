@@ -165,7 +165,7 @@ TBD.   Uses JAVA 21
 * **Geolocate Hawkeye GUI:** _This tool 'geolocate_hawkeye' does this TBD._
   * Fixed bug where ofile does not get auto-filled when selecting an ifile.
 
-* **L1extract OCI GUI:** _This tool 'l1bextract_oci' does this TBD._
+* **L1bextract OCI GUI:** _This tool 'l1bextract_oci' does this TBD._
   * This tool is new to SeaDAS 10.0.0
 
 * **L2bin GUI:** _This tool 'l2bin' does this TBD._
