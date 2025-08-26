@@ -109,7 +109,6 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
   * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
 
 
-
 * **Bathymetry Mask Tool:** _This tool create a bathymetry band and mask in a file._
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
 
@@ -118,6 +117,10 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
   * Many new color schemes have been added to support PACE products.
   * Better handle null units with options in the preferences regarding how to display null units.
   
+
+* **Color Manager Tool:** _This tool controls the color palette, along with its range and scaling, being applied to an image._
+  * Many new color schemes have been added to support PACE products.
+
 
 * **Image Animator Tool:** _This tool can create an animation of: scene images, Angular View plots and Spectrum View plots._  
   * Band groupings modified added for PACE HARP2 and PACE SPEXone.
