@@ -60,6 +60,12 @@ TBD
 ## Earthdata-Cloud Tools
 >Tools which use Earthdata cloud services.
 
+* **OB_CLOUD Data Browser:** _A browser for the Ocean Biology OB.DAAC satellite data in the NASA Earthdata cloud.  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.  This is a new tool to SeaDAS 9.2.0_ 
+  * Features: 
+    * Fixed issue where mouse hover gets slow and seemingly frozen (especially when poor network connection or slow website occurs).
+    * Fixed issue where the preference field for ‘region’ does not get retained.
+
+
 TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes for sample entry)
 * **OB_CLOUD Subset Tool:** _Description (TBD)  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.  This is a new tool to SeaDAS 10.0.0_ 
   * Features: 
@@ -178,11 +184,6 @@ Affects: OCSSW processor GUIs (l2bin, l3mapgen)
 
 Bug 5: field ‘suite’ is not autoloaded from preferences
 Affects: OCSSW processor GUIs (l2bin, l3mapgen)
-
-Bug 6: OB_CLOUD Data Browser mouse hover gets slow and seemingly frozen with poor network or slow website.
-
-Bug 7: OB_CLOUD Data Browser Preference ‘region’ is does not get retained.
-
 
 
 
