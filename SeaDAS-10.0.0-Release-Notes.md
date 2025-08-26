@@ -91,7 +91,7 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 >Modifications to the general tools.
 
 * **Angular View Tool:** _This tool enables a plot of values across data at different angles (view angle, sensor zenith angle, sensor azimuth angle and scattering angle)._
-  * Band groupings refined for PACE sensors.
+  * Band groupings refined for PACE HARP2 and PACE SPEXone. sensors.
   * System performance further improved with bug fixes which will reduce the chance of freeze events. 
   * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
   * Progress monitor refined to better track processing progress in Pins Mode.
@@ -121,7 +121,7 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 
 
 * **Spectrum View Tool:** _This tool enables a plot of values across data at different wavelengths._
-  * Band groupings refined for PACE sensors.
+  * Band groupings refined for PACE HARP2 and PACE SPEXone sensors.
   * System performance further improved with bug fixes which will reduce the chance of freeze events. 
   * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
   * Progress monitor refined to better track processing progress in Pins Mode.
