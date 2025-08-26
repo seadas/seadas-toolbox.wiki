@@ -158,28 +158,39 @@ TBD.   Uses JAVA 21
 
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
-* **L2bin GUI:** 
-  * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
-  * Fixed bug where GUI reloads slowly when changing suite.
-  * Fixed bug where the textfield ‘suite’ was not being autofilled with the value defined in the preferences.
-* **L3bin GUI:** 
-  * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
+
+* **Geolocate VIIRS GUI:** _This tool 'geolocate_viirs' does this TBD._
   * Fixed bug where ofile does not get auto-filled when selecting an ifile.
-* **L3mapgen GUI:** 
-  * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
-  * Fixed bug where GUI reloads slowly when changing suite.
-  * Fixed bug where the textfield ‘suite’ was not being autofilled with the value defined in the preferences.
-* **modis_GEO GUI:** 
+
+* **Geolocate Hawkeye GUI:** _This tool 'geolocate_hawkeye' does this TBD._
   * Fixed bug where ofile does not get auto-filled when selecting an ifile.
-  * Fixed bug where 'Update LUTS' button was not available.
-* **geolocate_viirs GUI:** 
-  * Fixed bug where ofile does not get auto-filled when selecting an ifile.
-* **geolocate_hawkeye GUI:** 
-  * Fixed bug where ofile does not get auto-filled when selecting an ifile.
-* **modis_L1B GUI:** 
-  * Fixed bug where 'Update LUTS' button was not available.
-* **l1bextract_oci:**
+
+* **L1extract OCI GUI:** _This tool 'l1bextract_oci' does this TBD._
   * This tool is new to SeaDAS 10.0.0
+
+* **L2bin GUI:** _This tool 'l2bin' does this TBD._
+  * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
+  * Fixed bug where GUI reloads slowly when changing suite.
+  * Fixed bug where the textfield ‘suite’ was not being autofilled with the value defined in the preferences.
+
+* **L3bin GUI:** _This tool 'l3bin' does this TBD._
+  * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
+  * Fixed bug where ofile does not get auto-filled when selecting an ifile.
+
+* **L3mapgen GUI:** _This tool 'l3mapgen' does this TBD._
+  * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
+  * Fixed bug where GUI reloads slowly when changing suite.
+  * Fixed bug where the textfield ‘suite’ was not being autofilled with the value defined in the preferences.
+
+* **MODIS GEO GUI:** _This tool 'modis_GEO' does this TBD._
+  * Fixed bug where ofile does not get auto-filled when selecting an ifile.
+  * Fixed bug where 'Update LUTS' button was not available.
+
+
+* **MODIS L1B GUI:** _This tool 'modis_L1B' does this TBD._
+  * Fixed bug where 'Update LUTS' button was not available.
+
+
 
 
 
