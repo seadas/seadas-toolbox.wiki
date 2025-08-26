@@ -157,6 +157,8 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
   * Fixed bug where ofile does not get auto-filled when selecting an ifile.
 * **modis_L1B GUI:** 
   * Fixed bug where 'Update LUTS' button was not available.
+* **l1bextract_oci:**
+  * This tool is new to SeaDAS 10.0.0
 
 
 
