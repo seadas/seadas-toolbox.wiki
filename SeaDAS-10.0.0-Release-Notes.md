@@ -75,12 +75,7 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * TBD files: (processing version V3) files now supported
   * Modification: TBD files now supported
-  * Preferences: 
-    * SeaDAS Readers Preferences added
-    * Added Image Flip controls for:
-      * All L2 files, L1B files (PACE OCI, VIIRS, MODIS), L1C files (PACE OCI, PACE HARP2)
-    * Added Band Grouping controls for:
-      * All L2 files, L1B files (PACE OCI, VIIRS, MODIS), L1C files (PACE OCI, PACE HARP2)
+
 
 * **SeaDAS File Readers Preferences Tool:** _This preferences tool enables the user to set default behavior regarding the how SeaDAS loads into its interface, the files produced by the NASA OB.DAAC and those produced by the SeaDAS-OCSSW Science Processors.
   * This tool is new to SeaDAS 10.0.0.
