@@ -68,8 +68,8 @@ TBD.   Uses JAVA 21
 
 * **OB_CLOUD Subset Tool:** _Description (TBD)  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.  This is a new tool to SeaDAS 10.0.0_ 
   * Features: 
-    * feature entry
-    * feature entry
+    * feature entry (TBD)
+    * feature entry (TBD)
 
 
 ## File Readers
