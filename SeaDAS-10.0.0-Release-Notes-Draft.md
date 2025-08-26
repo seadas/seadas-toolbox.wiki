@@ -48,6 +48,7 @@ TBD.   Uses JAVA 21
   - **Linux (seadas_10.0.0_linux64_installer.sh)**  
   - **Windows (seadas_10.0.0_windows64_installer.exe)**  
 
+- Uses JAVA 21
 > **Deprecation Notice:** SeaDAS 9.2.0 was the final version to support Intel-based Macs. All future releases will run only on Apple Silicon.
 
 
