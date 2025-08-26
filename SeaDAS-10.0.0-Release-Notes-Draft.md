@@ -133,6 +133,8 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
   * Progress monitor refined to better track processing progress in Pins Mode.
 
 
+* **File Properties Editor:** 
+Band grouping now better supports wildcard expressions.
 
 
 ## Science Processors
