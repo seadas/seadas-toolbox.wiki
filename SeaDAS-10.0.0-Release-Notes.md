@@ -85,16 +85,6 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 
 
 
-## General Tools
->Modifications to the general tools.
-
-* **Image Export:** _Tool for exporting images._ 
-  * Fields Added: Alpha Channel
-* **Toolbars:** 
-  * Toolbars: “Open File”, “Geometry Lines”, and “Range Finder” are now displayed by default.
-* **Video-Tutorials Menu:** 
-  * Menu added in SeaDAS which provides convenient access to all the SeaDAS video tutorials and playlists which are posted on the NASA Ocean channel.
-
 
 
 ## General Tools
