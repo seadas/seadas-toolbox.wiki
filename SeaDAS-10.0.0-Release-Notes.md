@@ -70,14 +70,13 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 ## File Readers
 >Modifications to the file readers.
 
+TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes for sample entry)
+
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
-  * SeaWiFS L1A files: (processing version V3) files now supported
-  * OCTS L1A files: (processing version V3) files now supported
-  * CZCS L1A files: (processing version V3) files now supported
-  * Modification: HARP2 L2 files now supported
-  * Modification: SPEXONE L2 files now supported
-  * Modification: PACE OCI L1B Version 3 files now supported
+  * TBD files: (processing version V3) files now supported
+  * Modification: TBD files now supported
   * Preferences: 
+    * SeaDAS Readers Preferences added
     * Added Image Flip controls for:
       * All L2 files, L1B files (PACE OCI, VIIRS, MODIS), L1C files (PACE OCI, PACE HARP2)
     * Added Band Grouping controls for:
