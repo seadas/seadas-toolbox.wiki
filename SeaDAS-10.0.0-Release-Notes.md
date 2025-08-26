@@ -97,6 +97,48 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 
 
 
+## General Tools
+>Modifications to the general tools.
+
+* **Angular View Tool:** _This tool enables a plot of values across data at different angles (view angle, sensor zenith angle, sensor azimuth angle and scattering angle)._
+  * Band groupings refined for PACE sensors.
+  * System performance further improved with bug fixes which will reduce the chance of freeze events. 
+  * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
+  * Progress monitor refined to better track processing progress in Pins Mode.
+  * Plot boundary fields added to help the user readily define a specific range of values for the x-axis and the y-axis.  
+  * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
+
+
+
+* **Bathymetry Mask Tool:** _This tool create a bathymetry band and mask in a file._
+  * Improved to help reduce occurrence of SeaDAS application freeze events.  
+
+
+* **Color Bar Legend Tool:**  _This tool creates a legend of the color palette and it's corresponding data values._
+  * Many new color schemes have been added to support PACE products.
+  * Better handle null units with options in the preferences regarding how to display null units.
+  
+
+* **Image Animator Tool:** _This tool can create an animation of: scene images, Angular View plots and Spectrum View plots._  
+  * Band groupings modified added for PACE HARP2 and PACE SPEXone.
+
+
+* **Land Mask Tool:** _This tool creates a land band and mask in a file._
+  * Improved to help reduce occurrence of SeaDAS application freeze events.  
+
+
+* **Spectrum View Tool:** _This tool enables a plot of values across data at different wavelengths._
+  * Band groupings refined for PACE sensors.
+  * System performance further improved with bug fixes which will reduce the chance of freeze events. 
+  * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
+  * Progress monitor refined to better track processing progress in Pins Mode.
+
+
+
+ 
+
+
+
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 * **L2bin GUI:** 
