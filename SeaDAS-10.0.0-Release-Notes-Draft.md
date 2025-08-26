@@ -190,7 +190,7 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 
 ## Known Issues (New and Specific to SeaDAS 10.0.0)
 > Highlights some known issues specific to SeaDAS 10.0.0 
-* **Time Series Tool:** _This tool collocated a set of files and provides tools for analysis of time series._
+* **Time Series Tool:** _This tool collocates a set of files and provides tools for analysis of time series._
   * This tool is currently unavailable.  This is due to the merge with SNAP 12.0, where this tool has compatibility issues.  We do hope to restore this tool in a future SeaDAS release.
 
 
