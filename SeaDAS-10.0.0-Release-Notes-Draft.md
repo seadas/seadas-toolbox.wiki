@@ -134,14 +134,6 @@ TBD (see https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Note
 
 
 
-Bug 1: Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
-Affects: all OCSSW processor GUIs (l2bin, l2gen, l3mapgen, etc. ):
- 
-Bug 2: ofile does not get autofilled for processors
-Affects: OCSSW processor GUIs (modis_GEO, geolocate_viirs, geolocate_hawkeye, l3bin)
-
-
-
 
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
