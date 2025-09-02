@@ -24,9 +24,10 @@ TBD.   Uses JAVA 21
 
 * SeaDAS Download:
   * Windows: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_windows64_installer.exe
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.sh
-  * Mac OS: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.dmg
   * Linux: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_linux64_installer.sh
+  * Mac OS (Apple-Silicon): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.sh
+  * Mac OS (Apple-Silicon): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.dmg
+  * Mac OS (Intel): not available and no longer supported.  SeaDAS 9.2.0 was the final version to support Intel-based Macs. The science processors (V2025.1) was the final supported version for Intel-based Macs.
 
 
 * Code Repositories:
@@ -42,14 +43,10 @@ TBD.   Uses JAVA 21
 
 
 ## Operating Systems and Platform
->Modifications for Platform-Specific Support  
-- Separate SeaDAS installers are provided for Mac, Unix and Windows Intel-based and Apple-Silicon (“M”-chip) Macs:  
-  - **Apple-Silicon Mac (seadas_10.0.0_mac_aarch64_installer.dmg & seadas_10.0.0_mac_aarch64_installer.sh)**  
-  - **Linux (seadas_10.0.0_linux64_installer.sh)**  
-  - **Windows (seadas_10.0.0_windows64_installer.exe)**  
 
 - Uses JAVA 21
-> **Deprecation Notice:** SeaDAS 9.2.0 was the final version to support Intel-based Macs. All future releases will run only on Apple Silicon.
+
+> **Deprecation Notice:** SeaDAS 9.2.0 was the final version to support Intel-based Macs. All future Mac OS releases of SeaDAS will run only on Apple Silicon.
 
 
 ## SeaDAS Installer
