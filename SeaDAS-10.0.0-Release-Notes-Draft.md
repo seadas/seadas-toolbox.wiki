@@ -104,7 +104,7 @@ TBD.   Uses JAVA 21
 
 * **Color Bar Legend Tool:**
   * Many new color schemes have been added to support PACE products.
-  * Better handle null units with options in the preferences regarding how to display null units.
+  * Better handles null units with options in the preferences regarding how to display null units.
   
 
 * **Color Manager Tool:**
