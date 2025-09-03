@@ -16,7 +16,7 @@ TBD.   Uses JAVA 21
 
 
 ## Versioning
-* SeaDAS 10.0.0 (containing SeaDAS Toolbox 10.0.0), released Sept 30, 2025. TBD
+* SeaDAS 10.0.0 (containing SeaDAS Toolbox 10.0.0), released Sept ##, 2025.   ## Exact Date TBD
 
 
 
