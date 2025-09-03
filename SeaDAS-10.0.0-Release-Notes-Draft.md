@@ -89,6 +89,14 @@ TBD.   Uses JAVA 21
 ## General Tools
 >Modifications to the general tools.
 
+* **General Multi-Tool Features:** 
+  * Fixed bug where the SeaDAS GUI would freezes when closing with files that are still open.
+  * Mouse Zoom direction now matches in World Map, World View, and Image View tools.
+  * Fixed bug which caused duplicate menu system entries of 'Tile Horizontally' and 'Tile Vertically'
+  * Band grouping now better supports wildcard expressions.
+
+
+
 * **Angular View Tool:** 
   * Band groupings refined for PACE HARP2 and PACE SPEXone. sensors.
   * System performance further improved with bug fixes which will reduce the chance of freeze events. 
@@ -111,6 +119,11 @@ TBD.   Uses JAVA 21
   * Many new color schemes have been added to support PACE products.
 
 
+* **Help:**
+  * Fixed bug where the help "question mark" links in many of the tools did not work.
+  * Fixed bug where the help links on the preferences tools did not work.
+
+
 * **Image Animator Tool:**
   * For Angular View and Spectrum View mode - band groupings modified for PACE HARP2 and PACE SPEXone.
 
@@ -119,34 +132,20 @@ TBD.   Uses JAVA 21
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
 
 
-* **Spectrum View Tool:**
-  * Band groupings refined for PACE HARP2 and PACE SPEXone sensors.
-  * System performance further improved with bug fixes which will reduce the chance of freeze events. 
-  * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
-  * Progress monitor refined to better track processing progress in Pins Mode.
-
-
-* **Help:**
-  * Fixed bug where the help "question mark" links in many of the tools did not work.
-  * Fixed bug where the help links on the preferences tools did not work.
-
-* **File Properties Editor:** 
-  * Band grouping now better supports wildcard expressions.
-
 * **Layer Editor:** 
   * Fixed bug where the Layer Editor tool gets out of sync with selected layer in Layer Manager
   * Band grouping now better supports wildcard expressions.
 
-* **General GUI:** 
-  * Fixed bug where the SeaDAS GUI would freezes when closing with files that are still open.
-  * Mouse Zoom direction now matches in World Map, World View, and Image View tools.
-  * Fixed bug which caused duplicate menu system entries of 'Tile Horozontally' and 'Tile Vertically'
 
 * **Software & System Info GUI:** 
   * Added a progress monitor when opening since initialization can sometime take many seconds.
 
 
-
+* **Spectrum View Tool:**
+  * Band groupings refined for PACE HARP2 and PACE SPEXone sensors.
+  * System performance further improved with bug fixes which will reduce the chance of freeze events. 
+  * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
+  * Progress monitor refined to better track processing progress in Pins Mode.
 
 
 
