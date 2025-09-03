@@ -137,7 +137,7 @@ TBD.   Uses JAVA 21
   * Band grouping now better supports wildcard expressions.
 
 
-* **Software & System Info GUI:** 
+* **Software & System Info Tool:** 
   * Added a progress monitor when opening since initialization can sometime take many seconds.
 
 
