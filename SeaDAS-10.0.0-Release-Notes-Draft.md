@@ -58,16 +58,14 @@ TBD.   Uses JAVA 21
 ## Earthdata-Cloud Tools
 >Tools which use Earthdata cloud services.
 
-* **OB_CLOUD Data Browser:** _A browser for the Ocean Biology OB.DAAC satellite data in the NASA Earthdata cloud.  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval_ 
-  * Features: 
-    * Fixed issue where mouse hover gets slow and seemingly frozen (especially when poor network connection or slow website occurs).
-    * Fixed issue where the preference field for ‘region’ does not get retained.
+* **OB_CLOUD Data Browser:**
+  * Fixed issue where mouse hover gets slow and seemingly frozen (especially when poor network connection or slow website occurs).
+  * Fixed issue where the preference field for ‘region’ does not get retained.
 
-* **OB_CLOUD Subset Tool:** _Description (TBD)  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval._ 
-  * This is a new tool to SeaDAS 10.0.0
-  * Features: 
-    * feature entry (TBD)
-    * feature entry (TBD)
+* **OB_CLOUD Subset Tool:**
+  * This is a new tool to SeaDAS 10.0.0.  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.
+  * feature entry (TBD)
+  * feature entry (TBD)
 
 
 ## File Readers
@@ -78,8 +76,8 @@ TBD.   Uses JAVA 21
   * Modification: TBD files now supported
 
 
-* **SeaDAS File Readers Preferences Tool:** _This preferences tool enables the user to set default behavior regarding the how SeaDAS loads into its interface, the files produced by the NASA OB.DAAC and those produced by the SeaDAS-OCSSW Science Processors.
-  * This tool is new to SeaDAS 10.0.0.
+* **SeaDAS File Readers Preferences Tool:**
+  * This tool is new to SeaDAS 10.0.0.  This preferences tool enables the user to set default behavior regarding the how SeaDAS loads into its interface, the files produced by the NASA OB.DAAC and those produced by the SeaDAS-OCSSW Science Processors.
   * Flip options have been moved into this tool (previously in Flip Preferences).
   * Band Grouping options have been moved into this tool (previously in Band Grouping Preferences)
   * Valid Pixel Expression Significant Figures has been added.
@@ -91,7 +89,7 @@ TBD.   Uses JAVA 21
 ## General Tools
 >Modifications to the general tools.
 
-* **Angular View Tool:** _This tool enables a plot of values across data at different angles (view angle, sensor zenith angle, sensor azimuth angle and scattering angle)._
+* **Angular View Tool:** 
   * Band groupings refined for PACE HARP2 and PACE SPEXone. sensors.
   * System performance further improved with bug fixes which will reduce the chance of freeze events. 
   * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
@@ -100,28 +98,28 @@ TBD.   Uses JAVA 21
   * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
 
 
-* **Bathymetry Mask Tool:** _This tool create a bathymetry band and mask in a file._
+* **Bathymetry Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
 
 
-* **Color Bar Legend Tool:**  _This tool creates a legend of the color palette and it's corresponding data values._
+* **Color Bar Legend Tool:**
   * Many new color schemes have been added to support PACE products.
   * Better handle null units with options in the preferences regarding how to display null units.
   
 
-* **Color Manager Tool:** _This tool controls the color palette, along with its range and scaling, being applied to an image._
+* **Color Manager Tool:**
   * Many new color schemes have been added to support PACE products.
 
 
-* **Image Animator Tool:** _This tool can create an animation of: scene images, Angular View plots and Spectrum View plots._  
-  * Band groupings modified added for PACE HARP2 and PACE SPEXone.
+* **Image Animator Tool:**
+  * For Angular View and Spectrum View mode - band groupings modified for PACE HARP2 and PACE SPEXone.
 
 
-* **Land Mask Tool:** _This tool creates a land band and mask in a file._
+* **Land Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
 
 
-* **Spectrum View Tool:** _This tool enables a plot of values across data at different wavelengths._
+* **Spectrum View Tool:**
   * Band groupings refined for PACE HARP2 and PACE SPEXone sensors.
   * System performance further improved with bug fixes which will reduce the chance of freeze events. 
   * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
@@ -156,35 +154,35 @@ TBD.   Uses JAVA 21
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
-* **Geolocate VIIRS GUI:** _This tool 'geolocate_viirs' does this TBD._
+* **Geolocate VIIRS GUI:**
   * Fixed bug where ofile does not get auto-filled when selecting an ifile.
 
-* **Geolocate Hawkeye GUI:** _This tool 'geolocate_hawkeye' does this TBD._
+* **Geolocate Hawkeye GUI:**
   * Fixed bug where ofile does not get auto-filled when selecting an ifile.
 
-* **L1bextract OCI GUI:** _This tool 'l1bextract_oci' does this TBD._
+* **L1bextract OCI GUI:**
   * This tool is new to SeaDAS 10.0.0
 
-* **L2bin GUI:** _This tool 'l2bin' does this TBD._
+* **L2bin GUI:**
   * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
   * Fixed bug where GUI reloads slowly when changing suite.
   * Fixed bug where the textfield ‘suite’ was not being autofilled with the value defined in the preferences.
 
-* **L3bin GUI:** _This tool 'l3bin' does this TBD._
+* **L3bin GUI:**
   * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
   * Fixed bug where ofile does not get auto-filled when selecting an ifile.
 
-* **L3mapgen GUI:** _This tool 'l3mapgen' does this TBD._
+* **L3mapgen GUI:**
   * Fixed bug where ifile selector goes unresponsive after reselecting an ifile.
   * Fixed bug where GUI reloads slowly when changing suite.
   * Fixed bug where the textfield ‘suite’ was not being autofilled with the value defined in the preferences.
 
-* **MODIS GEO GUI:** _This tool 'modis_GEO' does this TBD._
+* **MODIS GEO GUI:**
   * Fixed bug where ofile does not get auto-filled when selecting an ifile.
   * Fixed bug where 'Update LUTS' button was not available.
 
 
-* **MODIS L1B GUI:** _This tool 'modis_L1B' does this TBD._
+* **MODIS L1B GUI:**
   * Fixed bug where 'Update LUTS' button was not available.
 
 
