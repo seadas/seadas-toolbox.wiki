@@ -112,6 +112,8 @@ TBD.   Uses JAVA 21
 
 * **Bathymetry Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
+  * Added progress monitor for source data file installation.
+  * Fixed bug where source data file installation form was sometimes being hidden beneath the primary tool form.
 
 
 * **Color Bar Legend Tool:**
@@ -134,6 +136,8 @@ TBD.   Uses JAVA 21
 
 * **Land Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
+  * Added progress monitor for source data file installation.
+  * Fixed bug where source data file installation form was sometimes being hidden beneath the primary tool form.
 
 
 * **Layer Editor:** 
