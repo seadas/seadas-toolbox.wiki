@@ -65,6 +65,7 @@ TBD.   Uses JAVA 21
 * **OB_CLOUD Data Browser:**
   * Fixed issue where mouse hover gets slow and seemingly frozen (especially when poor network connection or slow website occurs).
   * Fixed issue where the preference field for ‘region’ does not get retained.
+  * Added help page.
 
 * **OB_CLOUD Subset Tool:**
   * This is a new tool to SeaDAS 10.0.0.  This tool interfaces with the Harmony Search Service and leverages CMR (Common Metadata Repository) for granule-level metadata retrieval.
