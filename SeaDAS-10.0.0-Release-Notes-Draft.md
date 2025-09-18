@@ -113,6 +113,7 @@ TBD.   Uses JAVA 21
 
 * **Bathymetry Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
+  * Added options to control masks and bands get created.
   * Added progress monitor for source data file installation.
   * Fixed bug where source data file installation form was sometimes being hidden beneath the primary tool form.
 
@@ -137,6 +138,7 @@ TBD.   Uses JAVA 21
 
 * **Land Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
+  * Added options to control masks and bands get created.
   * Added progress monitor for source data file installation.
   * Fixed bug where source data file installation form was sometimes being hidden beneath the primary tool form.
 
