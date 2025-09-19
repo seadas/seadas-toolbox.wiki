@@ -107,13 +107,15 @@ TBD.   Uses JAVA 21
   * System performance further improved with bug fixes which will reduce the chance of freeze events. 
   * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
   * Progress monitor refined to better track processing progress in Pins Mode.
+  * Added option to plot without the connecting lines.
+  * Added option to choose colors independently for each series grouping.
   * Plot boundary fields added to help the user readily define a specific range of values for the x-axis and the y-axis.  
   * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
 
 
 * **Bathymetry Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
-  * Added options to control masks and bands get created.
+  * Added options to control which masks and bands get created.
   * Added progress monitor for source data file installation.
   * Fixed bug where source data file installation form was sometimes being hidden beneath the primary tool form.
 
@@ -138,7 +140,7 @@ TBD.   Uses JAVA 21
 
 * **Land Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
-  * Added options to control masks and bands get created.
+  * Added options to control which masks and bands get created.
   * Added progress monitor for source data file installation.
   * Fixed bug where source data file installation form was sometimes being hidden beneath the primary tool form.
 
