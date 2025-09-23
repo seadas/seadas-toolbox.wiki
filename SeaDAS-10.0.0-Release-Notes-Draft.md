@@ -49,10 +49,9 @@ TBD.   Uses JAVA 21
 ## Operating Systems and Platform
 
 - Uses JAVA 21
+- Runs on Ubuntu 22 and up for Linux
 
 > **Deprecation Notice:** SeaDAS 9.2.0 was the final version to support Intel-based Macs. All future Mac OS releases of SeaDAS will run only on Apple Silicon.
-
-> **SeaDAS 10 runs on Ubuntu 22 and up
 
 
 ## SeaDAS Installer
