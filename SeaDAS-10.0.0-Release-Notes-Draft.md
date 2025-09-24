@@ -83,7 +83,7 @@ TBD.   Uses JAVA 21
 
 
 * **SeaDAS File Readers Preferences Tool:**
-  * This tool is new to SeaDAS 10.0.0.  This preferences tool enables the user to set default behavior regarding the how SeaDAS loads into its interface, the files produced by the NASA OB.DAAC and those produced by the SeaDAS-OCSSW Science Processors.
+  * This tool is new to SeaDAS 10.0.0.  This preferences tool enables the user to set default behavior regarding how SeaDAS loads into its interface, the files produced by the NASA OB.DAAC and those produced by the SeaDAS-OCSSW Science Processors.
   * Flip options have been moved into this tool (previously in Flip Preferences).
   * Band Grouping options have been moved into this tool (previously in Band Grouping Preferences)
   * Valid Pixel Expression Significant Figures has been added.
