@@ -104,7 +104,7 @@ TBD.   Uses JAVA 21
 
 
 * **Angular View Tool:** 
-  * Band groupings refined for PACE HARP2 and PACE SPEXone. sensors.
+  * Band groupings refined for PACE HARP2 and PACE SPEXone sensors.
   * System performance further improved with bug fixes which will reduce the chance of freeze events. 
   * Progress information is displayed in the plot during processing.  This is especially useful in Cursor Mode where a progress monitor cannot be used.
   * Progress monitor refined to better track processing progress in Pins Mode.
