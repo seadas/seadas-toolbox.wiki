@@ -74,9 +74,12 @@ TBD.   Uses JAVA 21
 >Modifications to the file readers.
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
-  * TBD files: PACE SPEXone/HAPRP2 L2 files (V3), PACE OCI L2 files (V3.01), PACE OCI L2 UAA files and TraceGas files
-  * Modification: PACE SPEXone L1C files (V3) have correct autogrouping 
-
+  * PACE OCI L2 files (V3.01) now supported
+  * PACE OCI L2 UAA files (V3) now supported
+  * PACE OCI L2 TraceGas files now supported
+  * Modification: PACE SPEXone L2 files (V3) now have correct band grouping
+  * Modification: PACE HAPRP2 L2 files (V3) now have correct band grouping
+  * Modification: PACE SPEXone L1C files (V3) have correct band grouping
 
 * **SeaDAS File Readers Preferences Tool:**
   * This tool is new to SeaDAS 10.0.0.  This preferences tool enables the user to set default behavior regarding how SeaDAS loads into its interface, the files produced by the NASA OB.DAAC and those produced by the SeaDAS-OCSSW Science Processors.
