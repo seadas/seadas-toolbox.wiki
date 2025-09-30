@@ -76,7 +76,7 @@ TBD.   Uses JAVA 21
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * PACE OCI L2 files (V3.01) now supported
   * PACE OCI L2 UAA files (V3) now supported
-  * PACE OCI L2 TraceGas files now supported
+  * PACE OCI L2 TraceGas files (yet to be released) now supported
   * Modification: PACE SPEXone L2 files (V3) now have correct band grouping
   * Modification: PACE HAPRP2 L2 files (V3) now have correct band grouping
   * Modification: PACE SPEXone L1C files (V3) have correct band grouping
