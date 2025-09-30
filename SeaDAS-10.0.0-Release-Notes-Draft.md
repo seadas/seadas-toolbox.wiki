@@ -74,8 +74,8 @@ TBD.   Uses JAVA 21
 >Modifications to the file readers.
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
-  * TBD files: (processing version V3) files now supported
-  * Modification: TBD files now supported
+  * TBD files: PACE SPEXone/HAPRP2 L2 files (V3), PACE OCI L2 files (V3.01), PACE OCI L2 UAA files and TraceGas files
+  * Modification: PACE SPEXone L1C files (V3) have correct autogrouping 
 
 
 * **SeaDAS File Readers Preferences Tool:**
