@@ -65,7 +65,7 @@ TBD.   Uses JAVA 21
 
 * **OB_CLOUD Data Browser:**
   * Fixed issue where mouse hover gets slow and seemingly frozen (especially when poor network connection or slow website occurs).
-  * Fixed issue where the preference field for ‘region’ does not get retained.
+  * Added user locations and user regions selector options (see the preferences GUI to enable this feature.)
   * Added help page.
 
 
@@ -114,6 +114,7 @@ TBD.   Uses JAVA 21
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
   * Added options to control which masks and bands get created.
   * Added progress monitor for source data file installation.
+  * Added a preference GUI.
   * Fixed bug where source data file installation form was sometimes being hidden beneath the primary tool form.
 
 
@@ -138,12 +139,12 @@ TBD.   Uses JAVA 21
 * **Land Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
   * Added options to control which masks and bands get created.
+  * Added fields to the preferences GUI.
   * Added progress monitor for source data file installation.
   * Fixed bug where source data file installation form was sometimes being hidden beneath the primary tool form.
 
 
 * **Layer Editor:** 
-  * Fixed bug where the Layer Editor tool gets out of sync with selected layer in Layer Manager
   * Band grouping now better supports wildcard expressions.
 
 
