@@ -5,7 +5,7 @@
 
 
 # Release blurb for Software History webpage
-TBD.   Uses JAVA 21.  Revisions to Spectrum View, Angular View, Bathymetry, and Land Mask tools which improve functionality and performance.
+Revisions to Spectrum View, Angular View, Bathymetry, Land Mask and OB_CLOUD Browser tools which improve functionality and performance.  Fixes issues in the OCSSW GUIs where the output file field wasn't getting auto-populated.  Updated to use SNAP 12.0.1 and JAVA 21.  
 
 
 # Release Notes
