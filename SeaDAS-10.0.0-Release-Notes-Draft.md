@@ -5,7 +5,7 @@
 
 
 # Release blurb for Software History webpage
-Support latest version of the PACE OCI, spexONE and HARP2 files.  Revisions to Spectrum View, Angular View, Bathymetry, Land Mask and OB_CLOUD Browser tools which improve functionality and performance.  Fixes issues in the OCSSW GUIs where the output file field wasn't getting auto-populated.  Updated to use SNAP 12.0.1 and JAVA 21.  
+Supports the latest versions of the PACE OCI, SPEXone and HARP2 files.  Revisions to Spectrum View, Angular View, Bathymetry, Land Mask and OB_CLOUD Browser tools which improve functionality and performance.  Fixes issues in the OCSSW GUIs where the output file field wasn't getting auto-populated.  Updated to use SNAP 12.0.1 and JAVA 21.  
 
 
 # Release Notes
@@ -78,7 +78,7 @@ Support latest version of the PACE OCI, spexONE and HARP2 files.  Revisions to S
   * PACE OCI L2 UAA files (V3) now supported.
   * PACE OCI L2 TraceGas files (yet to be released) now supported.
   * Modification: PACE SPEXone L2 files (V3) now have correct band grouping.
-  * Modification: PACE HAPRP2 L2 files (V3) now have correct band grouping.
+  * Modification: PACE HARP2 L2 files (V3) now have correct band grouping.
   * Modification: PACE SPEXone L1C files (V3) have correct band grouping.
 
 * **SeaDAS File Readers Preferences Tool:**
