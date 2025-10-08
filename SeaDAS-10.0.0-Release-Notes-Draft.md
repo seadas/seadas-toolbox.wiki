@@ -150,6 +150,11 @@ Supports the latest versions of the PACE OCI, SPEXone and HARP2 files.  Added a 
 * **Layer Editor:** 
   * Band grouping now better supports wildcard expressions.
 
+* **Metadata Dump Tool:**
+
+   * Added a  "Metadata_Dump" node under "Metadata" in the Product Explorer.
+   * Provides a full _ncdump_ view, including global attributes and all groups.
+
 
 * **Software & System Info Tool:** 
   * Added a progress monitor when opening since initialization can sometime take many seconds.
