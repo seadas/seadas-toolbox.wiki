@@ -5,7 +5,7 @@
 
 
 # Release blurb for Software History webpage
-TBD.   Uses JAVA 21
+TBD.   Uses JAVA 21.  Revisions to Spectrum View, Angular View, Bathymetry, and Land Mask tools which improve functionality and performance.
 
 
 # Release Notes
