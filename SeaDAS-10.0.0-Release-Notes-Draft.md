@@ -5,7 +5,7 @@
 
 
 # Release blurb for Software History webpage
-Supports the latest versions of the PACE OCI, SPEXone and HARP2 files.  Revisions to Spectrum View, Angular View, Bathymetry, Land Mask and OB_CLOUD Browser tools which improve functionality and performance.  Fixes issues in the OCSSW GUIs where the output file field wasn't getting auto-populated.  Added a general preferences GUI for the (NASA OB.DAAC) file readers which includes flip options, valid pixel expression and band grouping.   Updated to use SNAP 12.0.1 and implement JAVA 21.  
+Supports the latest versions of the PACE OCI, SPEXone and HARP2 files.  Added a metadata text dump tool for convenient access to a file's metadata.  Revisions to Spectrum View, Angular View, Bathymetry, Land Mask and OB_CLOUD Browser tools which improve functionality and performance.  Fixes issues in the OCSSW GUIs where the output file field wasn't getting auto-populated.  Added a general preferences GUI for the (NASA OB.DAAC) file readers which includes flip options, valid pixel expression and band grouping.   Updated to use SNAP 12.0.1 and implement JAVA 21.  
 
 
 # Release Notes
