@@ -5,7 +5,7 @@
 
 
 # Release blurb for Software History webpage
-Revisions to Spectrum View, Angular View, Bathymetry, Land Mask and OB_CLOUD Browser tools which improve functionality and performance.  Fixes issues in the OCSSW GUIs where the output file field wasn't getting auto-populated.  Updated to use SNAP 12.0.1 and JAVA 21.  
+Support latest version of the PACE OCI, spexONE and HARP2 files.  Revisions to Spectrum View, Angular View, Bathymetry, Land Mask and OB_CLOUD Browser tools which improve functionality and performance.  Fixes issues in the OCSSW GUIs where the output file field wasn't getting auto-populated.  Updated to use SNAP 12.0.1 and JAVA 21.  
 
 
 # Release Notes
