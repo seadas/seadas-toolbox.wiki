@@ -116,9 +116,6 @@ Intel macOS is not currently supported.
    $ sh seadas_10.0.0_mac_installer.sh
 3. Follow the on-screen instructions and choose your installation directory ({SEADAS_HOME}).
 
-**Note**:
-If macOS shows a security warning (**“unverified developer”**), go to
-**System Settings → Privacy & Security**, then click **Allow Anyway** next to the SeaDAS installer.
 
 ##### Option B – Using the .dmg installer
 
@@ -128,6 +125,9 @@ If macOS shows a security warning (**“unverified developer”**), go to
 
   3. When finished, eject the disk image.
 
+**Note**:
+If macOS shows a security warning (**“unverified developer”**), go to
+**System Settings → Privacy & Security**, then click **Allow Anyway** next to the SeaDAS installer.
 
 #### To run SeaDAS 
 
