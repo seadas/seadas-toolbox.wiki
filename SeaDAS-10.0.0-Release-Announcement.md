@@ -28,7 +28,7 @@ SeaDAS 10 introduces broad enhancements across functionality, performance, and m
 
 ## Known Limitations
 
-- The **Time Series Tool** is temporarily unavailable due to SNAP 12 integration changes and will be restored in a future release.  
+- The **Time Series Tool** is currently unavailable due to SNAP 12 integration changes and may be restored in a future release.  
 - On macOS systems using **OCSSW V2025.2 or later**, SeaDAS must be launched from the command line to run the science processors successfully.  
 
 ---
