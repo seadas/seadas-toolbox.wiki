@@ -45,10 +45,10 @@ SeaDAS 10 introduces broad enhancements across functionality, performance, and m
 
 ## Resources
 
-- 📘 [SeaDAS User Guide](https://seadas.gsfc.nasa.gov/help/)  
-- 🧭 [OCSSW Processing Guide](https://oceancolor.gsfc.nasa.gov/docs/ocssw/)  
-- 💬 [SeaDAS Forum](https://forum.earthdata.nasa.gov)  
-- 💻 [Source Code and Releases](https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-10.0.0)  
+-  [SeaDAS User Guide](https://seadas.gsfc.nasa.gov/help/)  
+-  [OCSSW Processing Guide](https://oceancolor.gsfc.nasa.gov/docs/ocssw/)  
+-  [SeaDAS Forum](https://forum.earthdata.nasa.gov)  
+-  [Source Code and Releases](https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-10.0.0)  
 
 ---
 
