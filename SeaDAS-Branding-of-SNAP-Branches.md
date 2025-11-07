@@ -90,9 +90,30 @@ Create the merged branch (at the 13.x trunk).
 
 ________________________
 
-Merge all the individual branches.
+
+Merge all the individual branches into "SEADAS-11.0.0-SNAP-13.0.0-2025-07-30".
+
+1. `git merge SEADAS-band-group-12.0.0-2025-02-27-branded`
+1. `git merge SEADAS-branding-12.0.0-2025-02-27`
+1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27-branded`
+1. `git merge SEADAS-layout-naming-12.0.0-2025-02-27`
+1. `git merge SEADAS-mask-defaults-12.0.0-2025-02-27`
+1. `git merge SEADAS-masking-12.0.0-2025-02-27`
+1. `git merge SEADAS-pixel-extraction-12.0.0-2025-02-27`
+1. `git merge SEADAS-reproject-12.0.0-2025-02-27`
+1. `git merge SEADAS-statistics-12.0.0-2025-02-27`
+
+
+
 
 ________________________
+
+Example of later editing an unbranded branch (i.e. SEADAS-band-group-13.0.0-2025-07-30)
+1. `git checkout SEADAS-band-group-13.0.0-2025-07-30-branded`
+1. `git merge SEADAS-band-group-13.0.0-2025-07-30`
+
+________________________
+
 
 
 ## snap-engine: Make a copied branch of latest release tag:
