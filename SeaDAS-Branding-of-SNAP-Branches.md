@@ -11,6 +11,10 @@ _________________________
 Create the SNAP master branch at trunk fork of 13.x.
 #### Create: SEADAS-master-13.0.0-2025-07-30 
 
+1. `git checkout master`
+1. `git pull`
+
+Find commit at 13.x fork.
 
 `git checkout 6ac91dd9cbccdd65eb92824e97249d5e1cf1af08 -b SEADAS-master-13.0.0-2025-07-30`
 
@@ -25,58 +29,63 @@ Create new individual branches which merge the SNAP master with the previous ver
 1. `git merge SEADAS-band-group-12.0.0-2025-02-27`
 
 
-#### Create: SEADAS-band-group-13.0.0-2025-07-30-branded
+#### Create: SEADAS-band-group-13.0.0-2025-07-30-branded (*)
 
-1. `git checkout SEADAS-band-group-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30-branded`
+1. `git checkout SEADAS-band-group-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30-branded` (*)
 1. `git merge SEADAS-band-group-12.0.0-2025-02-27-branded`
 
 
-#### SEADAS-branding-13.0.0-2025-07-30
+#### Create: SEADAS-branding-13.0.0-2025-07-30
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-branding-13.0.0-2025-07-30`
 1. `git merge SEADAS-branding-12.0.0-2025-02-27`
 
 
-#### SEADAS-layers-colors-zoom-13.0.0-2025-07-30
+#### Create: SEADAS-map-gridlines-13.0.0-2025-07-30 (* FUTURE)
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-map-gridlines-13.0.0-2025-07-30`
+1. `git merge SEADAS-map-gridlines-12.0.0-2025-02-27` (* FUTURE)
+
+#### Create: SEADAS-layers-colors-zoom-13.0.0-2025-07-30 (*)
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30`
 1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27`
+1. `git merge SEADAS-map-gridlines-13.0.0-2025-07-30`
 
 
-#### SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded
+#### Create: SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded (*)
 
-1. `git checkout SEADAS-layers-colors-zoom-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded`
+1. `git checkout SEADAS-layers-colors-zoom-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded` (*)
 1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27-branded`
 
 
 
-#### SEADAS-layout-naming-13.0.0-2025-07-30
+#### Create: SEADAS-layout-naming-13.0.0-2025-07-30
 
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-layout-naming-13.0.0-2025-07-30`
 1. `git merge SEADAS-layout-naming-12.0.0-2025-02-27`
 
 
 
-#### SEADAS-mask-defaults-13.0.0-2025-07-30
+#### Create: SEADAS-mask-defaults-13.0.0-2025-07-30
 
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-mask-defaults-13.0.0-2025-07-30`
 1. `git merge SEADAS-mask-defaults-12.0.0-2025-02-27`
 
 
-#### SEADAS-masking-13.0.0-2025-07-30
+#### Create: SEADAS-masking-13.0.0-2025-07-30
 
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-masking-13.0.0-2025-07-30`
 1. `git merge SEADAS-masking-12.0.0-2025-02-27`
 
-#### SEADAS-pixel-extraction-13.0.0-2025-07-30
+#### Create: SEADAS-pixel-extraction-13.0.0-2025-07-30
 
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-pixel-extraction-13.0.0-2025-07-30`
 1. `git merge SEADAS-pixel-extraction-12.0.0-2025-02-27`
 
-#### SEADAS-reproject-13.0.0-2025-07-30
+#### Create: SEADAS-reproject-13.0.0-2025-07-30
 
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-reproject-13.0.0-2025-07-30`
 1. `git merge SEADAS-reproject-12.0.0-2025-02-27`
 
-#### SEADAS-statistics-13.0.0-2025-07-30
+#### Create: SEADAS-statistics-13.0.0-2025-07-30
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-statistics-13.0.0-2025-07-30`
 1. `git merge SEADAS-statistics-12.0.0-2025-02-27`
 
@@ -113,23 +122,22 @@ Example of later editing an unbranded branch (i.e. SEADAS-band-group-13.0.0-2025
 
 ________________________
 
+#### Create: SEADAS-11.0.0-SNAP-13.0.0
+
+Checkout the latest tag as a local branch.
+1. `git checkout 13.0.0`
+1. `git pull`
+1. `git checkout 13.0.0 -b SNAP-13.0.0-tag`
+
+Merge trunk out to tag.
+
+1. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
+1. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+
+________________________
 
 
-## snap-engine: Make a copied branch of latest release tag:
-* `git checkout 9.0.4 -b SEADAS-8.4.0-SNAP-9.0.4`
 
-## snap-engine: Merge All Branches
-* `git merge SEADAS-Branding-9.0.0`
-* `git merge SEADAS-collocate-9.0.2`
-* `git merge SEADAS-ColorBarLegend-9.0.0`
-* `git merge SEADAS-color-preferences-9.0.0`
-* `git merge SEADAS-ColorManipUserSchemes-9.0.0`
-* `git merge SEADAS-NSIDC-9.0.0`
-* `git merge SEADAS-Reproject-9.0.0`
-* `git merge SEADAS-Statistics-9.0.0`
-* `git merge SEADAS-TimeSeries-9.0.0`
-* `git merge SEADAS-angular-view-9.0.0`
-* `git merge SEADAS-MOD_11_reader_fix-9.0.0`
 
 
 # snap-desktop
