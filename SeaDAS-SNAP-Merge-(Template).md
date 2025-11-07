@@ -5,81 +5,86 @@
 
 # snap-engine:
 
-Create the core SNAP master branch: **"SEADAS-master-13.0.0-2025-07-30"**
-#### Create: SEADAS-master-[VERSION] 
+Create the core SNAP master branch.
+#### Create: SEADAS-master-[VERSION_DATESTR] 
 
 
-`git checkout 6ac91dd9cbccdd65eb92824e97249d5e1cf1af08 -b SEADAS-master-13.0.0-2025-07-30`
+`git checkout [SNAP-MASTER-COMMIT] -b SEADAS-master-[VERSION_DATESTR]`
 
 _________________________
 Create new individual branches which merge the SNAP core master with the previous version of the individual branches.
 
 
-#### Create: SEADAS-band-group-13.0.0-2025-07-30
+#### Create: SEADAS-band-group-[VERSION_DATESTR]
 
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30`
-1. `git merge SEADAS-band-group-12.0.0-2025-02-27`
+1. `git checkout SEADAS-master-[VERSION_DATESTR] -b SEADAS-band-group-[VERSION_DATESTR]`
+1. `git merge SEADAS-band-group-[PREVIOUS_VERSION_DATESTR]`
 
 
 #### SEADAS-band-group-[VERSION]-branded
 
-1. `git checkout SEADAS-band-group-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30-branded`
-1. `git merge SEADAS-band-group-12.0.0-2025-02-27-branded`
+1. `git checkout SEADAS-band-group-[VERSION] -b SEADAS-band-group-[VERSION]-branded`
+1. `git merge SEADAS-band-group-[PREVIOUS_VERSION]-branded`
 
 
 #### SEADAS-branding-[VERSION]
 
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-branding-13.0.0-2025-07-30`
-1. `git merge SEADAS-branding-12.0.0-2025-02-27`
+1. `git checkout SEADAS-master-[VERSION] -b SEADAS-branding-[VERSION]`
+1. `git merge SEADAS-branding-[PREVIOUS_VERSION]`
 
 
 #### SEADAS-layers-colors-zoom-[VERSION]
-> Create: SEADAS-layers-colors-zoom-13.0.0-2025-07-30
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30`
-1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27`
+1. `git checkout SEADAS-master-[VERSION] -b SEADAS-layers-colors-zoom-[VERSION]`
+1. `git merge SEADAS-layers-colors-zoom-[PREVIOUS_VERSION]`
 
 
 #### SEADAS-layers-colors-zoom-[VERSION]-branded
 Create: SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded
 
-1. `git checkout SEADAS-layers-colors-zoom-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded`
-1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27-branded`
+1. `git checkout SEADAS-layers-colors-zoom-[VERSION] -b SEADAS-layers-colors-zoom-[VERSION]-branded`
+1. `git merge SEADAS-layers-colors-zoom-[PREVIOUS_VERSION]-branded`
 
 
 
 #### SEADAS-layout-naming-[VERSION]
 
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-layout-naming-13.0.0-2025-07-30`
-1. `git merge SEADAS-layout-naming-12.0.0-2025-02-27`
+1. `git checkout SEADAS-master-[VERSION] -b SEADAS-layout-naming-[VERSION]`
+1. `git merge SEADAS-layout-naming-[PREVIOUS_VERSION]`
 
 
 
 #### SEADAS-mask-defaults-[VERSION]
 
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-mask-defaults-13.0.0-2025-07-30`
-1. `git merge SEADAS-mask-defaults-12.0.0-2025-02-27`
+1. `git checkout SEADAS-master-[VERSION] -b SEADAS-mask-defaults-[VERSION]`
+1. `git merge SEADAS-mask-defaults-[PREVIOUS_VERSION]`
 
 
 #### SEADAS-masking-[VERSION]
 
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-masking-13.0.0-2025-07-30`
-1. `git merge SEADAS-masking-12.0.0-2025-02-27`
+1. `git checkout SEADAS-master-[VERSION] -b SEADAS-masking-[VERSION]`
+1. `git merge SEADAS-masking-[PREVIOUS_VERSION]`
 
 #### SEADAS-pixel-extraction-[VERSION]
 
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-pixel-extraction-13.0.0-2025-07-30`
-1. `git merge SEADAS-pixel-extraction-12.0.0-2025-02-27`
+1. `git checkout SEADAS-master-[VERSION] -b SEADAS-pixel-extraction-[VERSION]`
+1. `git merge SEADAS-pixel-extraction-[PREVIOUS_VERSION]`
 
 #### SEADAS-reproject-[VERSION]
 
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-reproject-13.0.0-2025-07-30`
-1. `git merge SEADAS-reproject-12.0.0-2025-02-27`
+1. `git checkout SEADAS-master-[VERSION] -b SEADAS-reproject-[VERSION]`
+1. `git merge SEADAS-reproject-[PREVIOUS_VERSION]`
 
 #### SEADAS-statistics-[VERSION]
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-statistics-13.0.0-2025-07-30`
-1. `git merge SEADAS-statistics-12.0.0-2025-02-27`
+1. `git checkout SEADAS-master-[VERSION] -b SEADAS-statistics-[VERSION]`
+1. `git merge SEADAS-statistics-[PREVIOUS_VERSION]`
 
 ________________________
+Create the merged SNAP master branch.
+#### Create: SEADAS-master-[VERSION_DATESTR] 
+
+
+`git checkout SEADAS-master-[VERSION_DATESTR] -b SEADAS-[SEADAS_VERSION]-SNAP-[SNAP_VERSION]-[VERSION_DATESTR]`
+
 
 ## snap-engine: Make a copied branch of latest release tag:
 * `git checkout 9.0.4 -b SEADAS-8.4.0-SNAP-9.0.4`
