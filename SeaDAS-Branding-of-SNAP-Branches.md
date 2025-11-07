@@ -31,7 +31,7 @@ Create new individual branches which merge the SNAP master with the previous ver
 
 #### Create: SEADAS-band-group-13.0.0-2025-07-30-branded (*)
 
-1. `git checkout SEADAS-band-group-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30-branded` (*)
+1. `git checkout SEADAS-band-group-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30-branded`
 1. `git merge SEADAS-band-group-12.0.0-2025-02-27-branded`
 
 
@@ -52,7 +52,7 @@ Create new individual branches which merge the SNAP master with the previous ver
 
 #### Create: SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded (*)
 
-1. `git checkout SEADAS-layers-colors-zoom-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded` (*)
+1. `git checkout SEADAS-layers-colors-zoom-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded`
 1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27-branded`
 
 
