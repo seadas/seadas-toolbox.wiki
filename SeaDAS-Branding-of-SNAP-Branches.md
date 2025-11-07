@@ -88,7 +88,6 @@ Create the merged branch (at the 13.x trunk).
 #### Create: SEADAS-11.0.0-SNAP-13.0.0-2025-07-30
 `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 
-________________________
 
 
 Merge all the individual branches into "SEADAS-11.0.0-SNAP-13.0.0-2025-07-30".
