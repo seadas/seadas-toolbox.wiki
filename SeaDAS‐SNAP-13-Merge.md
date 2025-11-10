@@ -93,27 +93,31 @@ _________________________
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-statistics-13.0.0-2025-07-30`
 1. `git merge SEADAS-statistics-12.0.0-2025-02-27`
 
-________________________
-
-Create the merged branch (at the 13.x trunk).
 
 
-#### Create: SEADAS-11.0.0-SNAP-13.0.0-2025-07-30
-`git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+_________________________
+
+# Create Merged Branch at 13.x Fork (snap-engine)
+> Merge all the individual branches in a new merged branch at the trunk of 13.x fork. 
 
 
 
-Merge all the individual branches into "SEADAS-11.0.0-SNAP-13.0.0-2025-07-30".
+#### Create Branch (snap-engine) : SEADAS-11.0.0-SNAP-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-engine`
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 
-1. `git merge SEADAS-band-group-12.0.0-2025-02-27-branded`
-1. `git merge SEADAS-branding-12.0.0-2025-02-27`
-1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27-branded`
-1. `git merge SEADAS-layout-naming-12.0.0-2025-02-27`
-1. `git merge SEADAS-mask-defaults-12.0.0-2025-02-27`
-1. `git merge SEADAS-masking-12.0.0-2025-02-27`
-1. `git merge SEADAS-pixel-extraction-12.0.0-2025-02-27`
-1. `git merge SEADAS-reproject-12.0.0-2025-02-27`
-1. `git merge SEADAS-statistics-12.0.0-2025-02-27`
+
+> Merge all the individual branches.
+
+2. `git merge SEADAS-band-group-13.0.0-2025-07-30-branded`
+3. `git merge SEADAS-branding-13.0.0-2025-07-30`
+4. `git merge SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded`
+5. `git merge SEADAS-layout-naming-13.0.0-2025-07-30`
+6. `git merge SEADAS-mask-defaults-13.0.0-2025-07-30`
+7. `git merge SEADAS-masking-13.0.0-2025-07-30`
+8. `git merge SEADAS-pixel-extraction-13.0.0-2025-07-30`
+9. `git merge SEADAS-reproject-13.0.0-2025-07-30`
+10. `git merge SEADAS-statistics-13.0.0-2025-07-30`
 
 
 
@@ -126,17 +130,24 @@ Example of later editing an unbranded branch (i.e. SEADAS-band-group-13.0.0-2025
 
 ________________________
 
-#### Create: SEADAS-11.0.0-SNAP-13.0.0
 
-Checkout the latest tag as a local branch.
+# Create Merged Branch at 13.0.0 Tag (snap-engine)
+> Merge the the 13,x fork branch out to a new merged branch at the SNAP 13.0.0 tag. 
+
+
+
+#### Create Branch (snap-engine) : SEADAS-11.0.0-SNAP-13.0.0
+
+> Checkout the latest tag as a local branch.
+0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout 13.0.0`
-1. `git pull`
-1. `git checkout 13.0.0 -b SNAP-13.0.0-tag`
+2. `git pull`
+3. `git checkout 13.0.0 -b SNAP-13.0.0-tag`
 
-Merge trunk out to tag.
+> Merge trunk out to tag.
 
-1. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
-1. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+4. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
+5. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 
 ________________________
 
