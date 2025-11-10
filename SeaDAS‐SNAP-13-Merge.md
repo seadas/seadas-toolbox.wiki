@@ -7,16 +7,27 @@ This page illustrates the command executed when merge SeaDAS forward from the SN
 
 _________________________
 
+1. `cd [SEADAS-DEV]/snap-engine`
+_________________________
 
-Create the SNAP master branch at trunk fork of 13.x.
-#### Create: SEADAS-master-13.0.0-2025-07-30 
+
+### Create Branch : `snap-engine -> SEADAS-master-13.0.0-2025-07-30`. 
+This is the SNAP master branch which is on the trunk at the 13.x fork.
+
+
+
+> Checkout snap-engine "master" branch.
 
 1. `git checkout master`
-1. `git pull`
 
-Find commit at 13.x fork.
+> Pull latest SNAP code.
+2. `git pull`
 
-`git checkout 6ac91dd9cbccdd65eb92824e97249d5e1cf1af08 -b SEADAS-master-13.0.0-2025-07-30`
+> View log in order to find commit at 13.x fork.
+3. `git log`
+
+> Create branch at the 13.x fork commit.
+4. `git checkout 6ac91dd9cbccdd65eb92824e97249d5e1cf1af08 -b SEADAS-master-13.0.0-2025-07-30`
 
 _________________________
 
