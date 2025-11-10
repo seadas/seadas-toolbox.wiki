@@ -142,6 +142,168 @@ ________________________
 
 
 
+# snap-desktop:
+
+_________________________
+
+
+Create the SNAP master branch at trunk fork of 13.x.
+#### Create: SEADAS-master-13.0.0-2025-07-30 
+
+1. `git checkout master`
+1. `git pull`
+
+Find commit at 13.x fork.
+
+`git checkout 28499ddd241970b403ac8c5f18baf13cf96b2f41 -b SEADAS-master-13.0.0-2025-07-30`
+
+_________________________
+
+Create new individual branches which merge the SNAP master with the previous version of the individual branches.
+
+
+#### Create: SEADAS-angular-NSIDC-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-angular-NSIDC-13.0.0-2025-07-30`
+1. `git merge SEADAS-angular-NSIDC-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-band-group-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30`
+1. `git merge SEADAS-band-group-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-branding-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-branding-13.0.0-2025-07-30`
+1. `git merge SEADAS-branding-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-color-palettes-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-color-palettes-13.0.0-2025-07-30`
+1. `git merge SEADAS-color-palettes-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-decimal-wavelengths-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-decimal-wavelengths-13.0.0-2025-07-30`
+1. `git merge SEADAS-decimal-wavelengths-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-layers-colors-zoom-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30`
+1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded
+
+1. `git SEADAS-layers-colors-zoom-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded`
+1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27-branded`
+
+
+#### Create: SEADAS-layout-naming-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-layout-naming-13.0.0-2025-07-30`
+1. `git merge SEADAS-layout-naming-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-reproject-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-reproject-13.0.0-2025-07-30`
+1. `git merge SEADAS-reproject-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-spectrum-view-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-spectrum-view-13.0.0-2025-07-30`
+1. `git merge SEADAS-spectrum-view-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-spectrum-view-13.0.0-2025-07-30-branded
+
+1. `git checkout SEADAS-spectrum-view-13.0.0-2025-07-30 -b SEADAS-spectrum-view-13.0.0-2025-07-30-branded`
+1. `git merge SEADAS-spectrum-view-13.0.0-2025-07-30-branded`
+
+
+
+#### Create: SEADAS-statistics-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-statistics-13.0.0-2025-07-30`
+1. `git merge SEADAS-statistics-12.0.0-2025-02-27`
+
+
+#### Create: SEADAS-toolbar-icons-13.0.0-2025-07-30
+
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-toolbar-icons-13.0.0-2025-07-30`
+1. `git merge SEADAS-toolbar-icons-12.0.0-2025-02-27`
+
+
+________________________
+
+Create the merged branch (at the 13.x trunk).
+
+
+#### Create: SEADAS-11.0.0-SNAP-13.0.0-2025-07-30
+`git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+
+
+
+Merge all the individual branches into "SEADAS-11.0.0-SNAP-13.0.0-2025-07-30".
+
+1. `git merge SEADAS-angular-NSIDC-13.0.0-2025-07-30`
+1. `git merge SEADAS-band-group-13.0.0-2025-07-30`
+1. `git merge SEADAS-branding-13.0.0-2025-07-30`
+1. `git merge SEADAS-color-palettes-13.0.0-2025-07-30`
+1. `git merge SEADAS-decimal-wavelengths-13.0.0-2025-07-30`
+1. `git merge SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded`
+1. `git merge SEADAS-layout-naming-13.0.0-2025-07-30`
+1. `git merge SEADAS-reproject-13.0.0-2025-07-30`
+1. `git merge SEADAS-spectrum-view-13.0.0-2025-07-30-branded`
+1. `git merge SEADAS-statistics-13.0.0-2025-07-30`
+1. `git merge SEADAS-toolbar-icons-13.0.0-2025-07-30`
+
+
+________________________
+
+#### Create: SEADAS-11.0.0-SNAP-13.0.0
+
+Checkout the latest tag as a local branch.
+1. `git checkout 13.0.0`
+1. `git pull`
+1. `git checkout 13.0.0 -b SNAP-13.0.0-tag`
+
+Merge trunk out to tag.
+
+1. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
+1. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+
+________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # snap-desktop
 
