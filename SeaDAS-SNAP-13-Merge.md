@@ -1,5 +1,5 @@
 
-
+This page illustrates the command executed when merge SeaDAS forward from the SNAP 12.x trunk fork to the SNAP 13.x trunk fork.  This page does not include details regarding resolving the merge conflicts.
 
 
 
