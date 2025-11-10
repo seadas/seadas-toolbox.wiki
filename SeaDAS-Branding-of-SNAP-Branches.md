@@ -40,9 +40,11 @@ Create new individual branches which merge the SNAP master with the previous ver
 1. `git merge SEADAS-branding-12.0.0-2025-02-27`
 
 
+
 #### Create: SEADAS-map-gridlines-13.0.0-2025-07-30 (* FUTURE)
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-map-gridlines-13.0.0-2025-07-30`
 1. `git merge SEADAS-map-gridlines-12.0.0-2025-02-27` (* FUTURE)
+
 
 #### Create: SEADAS-layers-colors-zoom-13.0.0-2025-07-30 (*)
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30`
@@ -61,6 +63,7 @@ Create new individual branches which merge the SNAP master with the previous ver
 
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-layout-naming-13.0.0-2025-07-30`
 1. `git merge SEADAS-layout-naming-12.0.0-2025-02-27`
+
 
 
 
