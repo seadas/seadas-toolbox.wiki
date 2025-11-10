@@ -1,49 +1,39 @@
 
-This page illustrates the command executed when merge SeaDAS forward from the SNAP 12.x trunk fork to the SNAP 13.x trunk fork.  This page does not include details regarding resolving the merge conflicts.
+This page illustrates the commands to execute when merging SeaDAS forward from the SNAP 12.x trunk fork to the SNAP 13.x trunk fork.  This page does not include details regarding resolving the merge conflicts.
 
 
-
-# snap-engine:
 
 _________________________
 
-1. `cd [SEADAS-DEV]/snap-engine`
-_________________________
 
+# Create Master Branch (snap-engine)
+> Create a SNAP master branch defined at the trunk commit just prior to where 13.x forked off.
 
-### Create Branch : `snap-engine -> SEADAS-master-13.0.0-2025-07-30`. 
-This is the SNAP master branch which is on the trunk at the 13.x fork.
-
-
-
-> Checkout snap-engine "master" branch.
-
+#### Create Branch (snap-engine) : SEADAS-master-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout master`
-
-> Pull latest SNAP code.
 2. `git pull`
-
-> View log in order to find commit at 13.x fork.
 3. `git log`
 
-> Create branch at the 13.x fork commit.
+> View log in order to find commit at 13.x fork.  Create branch at the 13.x fork commit.
 4. `git checkout 6ac91dd9cbccdd65eb92824e97249d5e1cf1af08 -b SEADAS-master-13.0.0-2025-07-30`
 
 _________________________
 
-Create new individual branches which merge the SNAP master with the previous version of the individual branches.
+# Create Individual Branches (snap-engine)
+> Merge SNAP master with the previous version of each individual branch to create a new version of each individual branch
 
-
-#### Create: SEADAS-band-group-13.0.0-2025-07-30
-
+#### Create Branch (snap-engine) : SEADAS-band-group-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30`
-1. `git merge SEADAS-band-group-12.0.0-2025-02-27`
+2. `git merge SEADAS-band-group-12.0.0-2025-02-27`
 
 
-#### Create: SEADAS-band-group-13.0.0-2025-07-30-branded (*)
-
+#### Create Branch (snap-engine) : SEADAS-band-group-13.0.0-2025-07-30-branded
+> Note*: must be done after creating SEADAS-band-group-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-band-group-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30-branded`
-1. `git merge SEADAS-band-group-12.0.0-2025-02-27-branded`
+2. `git merge SEADAS-band-group-12.0.0-2025-02-27-branded`
 
 
 #### Create: SEADAS-branding-13.0.0-2025-07-30
