@@ -183,11 +183,6 @@ _________________________
 
 ________________________
 
-Example of later editing an unbranded branch (i.e. SEADAS-band-group-13.0.0-2025-07-30)
-1. `git checkout SEADAS-band-group-13.0.0-2025-07-30-branded`
-1. `git merge SEADAS-band-group-13.0.0-2025-07-30`
-
-________________________
 
 
 # Create Merged Branch at 13.0.0 Tag (snap-engine)
@@ -210,6 +205,24 @@ ________________________
 
 ________________________
 
+# Examples of Revisions: Merging Individual Branches into the Merged Branches (snap-engine)
+
+
+#### Example: Revision has been made to SEADAS-band-group-13.0.0-2025-07-30
+> First: merge this into its branded branch (if applicable)
+0. `cd ${SEADAS-DEV}/snap-engine`
+1. `git checkout SEADAS-band-group-13.0.0-2025-07-30-branded`
+1. `git merge SEADAS-band-group-13.0.0-2025-07-30`
+
+> Second: merge out into the merged trunk
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+1. `git merge SEADAS-band-group-13.0.0-2025-07-30`
+
+> Third: merge out into the merged tag
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0`
+1. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+
+________________________
 
 
 
