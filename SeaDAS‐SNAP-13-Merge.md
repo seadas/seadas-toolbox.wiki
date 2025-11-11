@@ -128,7 +128,7 @@ _________________________
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 
 
-#### Merge Branch : SEADAS-band-group-13.0.0-2025-07-30-branded (*)
+#### Merge Branch (snap-engine) : SEADAS-band-group-13.0.0-2025-07-30-branded (*)
 > Note* : SEADAS-band-group-13.0.0-2025-07-30 is already contained within SEADAS-band-group-13.0.0-2025-07-30-branded and does not need to be merged here.
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
@@ -136,14 +136,14 @@ _________________________
 > Resolve any conflicts.
 
 
-#### Merge Branch : SEADAS-branding-13.0.0-2025-07-30
+#### Merge Branch (snap-engine) : SEADAS-branding-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-branding-13.0.0-2025-07-30`
 > Resolve any conflicts.
 
 
-#### Merge Branch : SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded (*)
+#### Merge Branch (snap-engine) : SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded (*)
 > Note* : SEADAS-layers-colors-zoom-13.0.0-2025-07-30 and SEADAS-map-gridlines-13.0.0-2025-07-30 are already contained within SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded and do not need to be merged here.
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
@@ -151,42 +151,42 @@ _________________________
 > Resolve any conflicts.
 
 
-#### Merge Branch : SEADAS-layout-naming-13.0.0-2025-07-30
+#### Merge Branch (snap-engine) : SEADAS-layout-naming-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-layout-naming-13.0.0-2025-07-30`
 > Resolve any conflicts.
 
 
-#### Merge Branch : SEADAS-mask-defaults-13.0.0-2025-07-30
+#### Merge Branch (snap-engine) : SEADAS-mask-defaults-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-mask-defaults-13.0.0-2025-07-30`
 > Resolve any conflicts.
 
 
-#### Merge Branch : SEADAS-masking-13.0.0-2025-07-30
+#### Merge Branch (snap-engine) : SEADAS-masking-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-masking-13.0.0-2025-07-30`
 > Resolve any conflicts.
 
 
-#### Merge Branch : SEADAS-pixel-extraction-13.0.0-2025-07-30
+#### Merge Branch (snap-engine) : SEADAS-pixel-extraction-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-pixel-extraction-13.0.0-2025-07-30`
 > Resolve any conflicts.
 
 
-#### Merge Branch : SEADAS-reproject-13.0.0-2025-07-30
+#### Merge Branch (snap-engine) : SEADAS-reproject-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-reproject-13.0.0-2025-07-30`
 > Resolve any conflicts.
 
 
-#### Merge Branch : SEADAS-statistics-13.0.0-2025-07-30
+#### Merge Branch (snap-engine) : SEADAS-statistics-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-statistics-13.0.0-2025-07-30`
