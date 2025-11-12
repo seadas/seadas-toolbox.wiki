@@ -316,7 +316,7 @@ _________________________
 
 
 #### Create Branch (snap-desktop) : SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded (*)
-> Note* : SEADAS-layers-colors-zoom-13.0.0-2025-07-30 is already contained within SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded and does not need to be merged here.
+> Note*: does not directly use the master and must be done after creating SEADAS-layers-colors-zoom-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-desktop`
 1. `git SEADAS-layers-colors-zoom-13.0.0-2025-07-30 -b SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded`
 1. `git merge SEADAS-layers-colors-zoom-12.0.0-2025-02-27-branded`
@@ -349,7 +349,7 @@ _________________________
 
 
 #### Create Branch (snap-desktop) : SEADAS-spectrum-view-13.0.0-2025-07-30-branded (*)
-> Note* : SEADAS-spectrum-view-13.0.0-2025-07-30 is already contained within SEADAS-spectrum-view-13.0.0-2025-07-30-branded and does not need to be merged here.
+> Note*: does not directly use the master and must be done after creating SEADAS-spectrum-view-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-desktop`
 1. `git checkout SEADAS-spectrum-view-13.0.0-2025-07-30 -b SEADAS-spectrum-view-13.0.0-2025-07-30-branded`
 1. `git merge SEADAS-spectrum-view-13.0.0-2025-07-30-branded`
@@ -373,44 +373,119 @@ _________________________
 
 
 
-________________________
-
-Create the merged branch (at the 13.x trunk).
 
 
-#### Create: SEADAS-11.0.0-SNAP-13.0.0-2025-07-30
-`git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+_________________________
+
+# Create Merged Branch at 13.x Fork (snap-desktop)
+> Merge all the individual branches in a new merged branch at the trunk of 13.x fork. 
 
 
+#### Create Branch (snap-desktop) : SEADAS-11.0.0-SNAP-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 
-Merge all the individual branches into "SEADAS-11.0.0-SNAP-13.0.0-2025-07-30".
 
-1. `git merge SEADAS-angular-NSIDC-13.0.0-2025-07-30`
+#### Merge Branch (snap-desktop) : SEADAS-angular-NSIDC-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+1. `git merge SEADAS-SEADAS-angular-NSIDC-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-band-group-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-band-group-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-branding-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-branding-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-color-palettes-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-color-palettes-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-decimal-wavelengths-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-decimal-wavelengths-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-layers-colors-zoom-13.0.0-2025-07-30-branded`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-layout-naming-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-layout-naming-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-reproject-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-reproject-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-spectrum-view-13.0.0-2025-07-30-branded
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-spectrum-view-13.0.0-2025-07-30-branded`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-statistics-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-statistics-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
+#### Merge Branch (snap-desktop) : SEADAS-toolbar-icons-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 1. `git merge SEADAS-toolbar-icons-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
 
 
 ________________________
 
-#### Create: SEADAS-11.0.0-SNAP-13.0.0
+# Create Merged Branch at 13.0.0 Tag (snap-desktop)
+> Merge the the 13.x fork branch out to a new merged branch at the SNAP 13.0.0 tag. 
 
-Checkout the latest tag as a local branch.
+
+
+#### Create Branch (snap-desktop) : SEADAS-11.0.0-SNAP-13.0.0
+
+> Checkout the latest tag as a local branch.
+0. `cd ${SEADAS-DEV}/snap-desktop`
 1. `git checkout 13.0.0`
-1. `git pull`
-1. `git checkout 13.0.0 -b SNAP-13.0.0-tag`
+2. `git pull`
+3. `git checkout 13.0.0 -b SNAP-13.0.0-tag`
 
-Merge trunk out to tag.
+> Merge trunk out to tag.
 
-1. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
-1. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+4. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
+5. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+
+
 
 ________________________
 
