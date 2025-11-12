@@ -28,8 +28,9 @@ _________________________
 #### Create Branch (snap-engine) : SEADAS-band-group-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30`
-2> Resolve any conflicts.
-. `git merge SEADAS-band-group-12.0.0-2025-02-27`
+2. `git merge SEADAS-band-group-12.0.0-2025-02-27`
+> Resolve any conflicts.
+
 
 
 #### Create Branch (snap-engine) : SEADAS-band-group-13.0.0-2025-07-30-branded (*)
