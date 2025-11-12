@@ -216,6 +216,7 @@ ________________________
 
 4. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
 5. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+> Resolve any conflicts.
 
 ________________________
 
@@ -235,6 +236,7 @@ ________________________
 > Third: merge out into the merged tag
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0`
 1. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+
 
 ________________________
 
@@ -479,6 +481,7 @@ ________________________
 
 4. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
 5. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+> Resolve any conflicts.
 
 
 _________________________
@@ -585,6 +588,7 @@ ________________________
 
 4. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
 5. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+> Resolve any conflicts.
 
 
 
