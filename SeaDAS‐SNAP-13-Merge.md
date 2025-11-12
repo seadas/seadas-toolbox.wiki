@@ -3,7 +3,6 @@ This page illustrates the commands to execute when merging SeaDAS forward from t
 
 The statement "Resolve any conflicts" should not be taken lightly and should NOT only include addressing blatant merge failures but also an awareness of auto-merging.  Just because something is successfully auto-merged by git, doesn't mean that the logic has no conflicts.  In cases of auto-merging, the SNAP code should be looked at to assess what were the actual changes made between the SNAP revisions.
 
-
 _________________________
 
 
