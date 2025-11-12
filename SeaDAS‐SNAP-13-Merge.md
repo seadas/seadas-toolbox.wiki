@@ -4,7 +4,6 @@ This page illustrates the commands to execute when merging SeaDAS forward from t
 The statement "Resolve any conflicts" should not be taken lightly and should NOT only include addressing blatant merge failures but also an awareness of auto-merging.  Just because something is successfully auto-merged by git, doesn't mean that the logic has no conflicts.  In cases of auto-merging, the SNAP code should be looked at to assess what were the actual changes made between the SNAP revisions.
 
 
-
 _________________________
 
 
@@ -240,9 +239,6 @@ ________________________
 
 ________________________
 
-
-
-# snap-desktop:
 
 _________________________
 
@@ -486,86 +482,109 @@ ________________________
 5. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 
 
-
-________________________
-
-
-
-# snap-optical-toolbox:
-
 _________________________
 
 
-Create the SNAP master branch at trunk fork of 13.x.
-#### Create: SEADAS-master-13.0.0-2025-07-30 
+# Create Master Branch (optical-toolbox)
+> Create a SNAP master branch defined at the trunk commit just prior to where 13.x forked off.
 
+#### Create Branch (optical-toolbox) : SEADAS-master-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/optical-toolbox`
 1. `git checkout master`
-1. `git pull`
+2. `git pull`
+3. `git log`
 
-Find commit at 13.x fork.
+> View log in order to find commit at 13.x fork.  Create branch at the 13.x fork commit.
+4. `git checkout 5268df7b9fe78995812f62d900d21e0b05b98627 -b SEADAS-master-13.0.0-2025-07-30`
 
-`git checkout 5268df7b9fe78995812f62d900d21e0b05b98627 -b SEADAS-master-13.0.0-2025-07-30`
 
 _________________________
 
-Create new individual branches which merge the SNAP master with the previous version of the individual branches.
+# Create Individual Branches (optical-toolbox)
+> Merge SNAP master with the previous version of each individual branch to create a new version of each individual branch
 
 
-#### Create: SEADAS-branding-help-13.0.0-2025-07-30
-
+#### Create Branch (optical-toolbox) : SEADAS-branding-help-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/optical-toolbox`
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-branding-help-13.0.0-2025-07-30`
 1. `git merge SEADAS-branding-help-12.0.0-2025-02-27`
+> Resolve any conflicts.
 
 
-#### Create: SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30
-
+#### Create Branch (optical-toolbox) : SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/optical-toolbox`
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30`
 1. `git merge SEADAS-seadas-reader-fixes-angular-NSIDC-12.0.0-2025-02-27`
+> Resolve any conflicts.
 
 
-#### Create: SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30-branded
-
+#### Create Branch (optical-toolbox) : SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30-branded (*)
+> Note*: does not directly use the master and must be done after creating SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+0. `cd ${SEADAS-DEV}/optical-toolbox`
 1. `git checkout SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30 -b SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30-branded`
 1. `git merge SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30-branded`
+> Resolve any conflicts.
 
 
-#### Create: SEADAS-sentinel3-reader-fixes-13.0.0-2025-07-30
-
+#### Create Branch (optical-toolbox) : SEADAS-sentinel3-reader-fixes-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/optical-toolbox`
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-sentinel3-reader-fixes-13.0.0-2025-07-30`
 1. `git merge SEADAS-sentinel3-reader-fixes-12.0.0-2025-02-27`
+> Resolve any conflicts.
 
+________________________
+
+
+# Create Merged Branch at 13.x Fork (optical-toolbox)
+> Merge all the individual branches in a new merged branch at the trunk of 13.x fork. 
+
+
+#### Create Branch (optical-toolbox) : SEADAS-11.0.0-SNAP-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/optical-toolbox`
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+
+
+#### Merge Branch (optical-toolbox) : SEADAS-branding-help-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/optical-toolbox`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+1. `git merge SEADAS-branding-help-13.0.0-2025-07-30`
+> Resolve any conflicts.
+
+
+#### Merge Branch (optical-toolbox) : SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30-branded
+0. `cd ${SEADAS-DEV}/optical-toolbox`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+1. `git merge SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30-branded`
+> Resolve any conflicts.
+
+
+#### Merge Branch (optical-toolbox) : SEADAS-sentinel3-reader-fixes-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/optical-toolbox`
+1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+1. `git merge SEADAS-sentinel3-reader-fixes-13.0.0-2025-07-30`
+> Resolve any conflicts.
 
 
 ________________________
 
-Create the merged branch (at the 13.x trunk).
+# Create Merged Branch at 13.0.0 Tag (optical-toolbox)
+> Merge the the 13.x fork branch out to a new merged branch at the SNAP 13.0.0 tag. 
 
 
-#### Create: SEADAS-11.0.0-SNAP-13.0.0-2025-07-30
-`git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+#### Create Branch (optical-toolbox) : SEADAS-11.0.0-SNAP-13.0.0
 
-
-Merge all the individual branches into "SEADAS-11.0.0-SNAP-13.0.0-2025-07-30".
-
-1. `git merge SEADAS-branding-help-12.0.0-2025-02-27`
-1. `git merge SEADAS-seadas-reader-fixes-angular-NSIDC-12.0.0-2025-02-27-branded`
-1. `git merge SEADAS-sentinel3-reader-fixes-12.0.0-2025-02-27`
-
-________________________
-
-#### Create: SEADAS-11.0.0-SNAP-13.0.0
-
-Checkout the latest tag as a local branch.
+> Checkout the latest tag as a local branch.
+0. `cd ${SEADAS-DEV}/optical-toolbox`
 1. `git checkout 13.0.0`
-1. `git pull`
-1. `git checkout 13.0.0 -b SNAP-13.0.0-tag`
+2. `git pull`
+3. `git checkout 13.0.0 -b SNAP-13.0.0-tag`
 
-Merge trunk out to tag.
+> Merge trunk out to tag.
 
-1. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
-1. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
+4. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
+5. `git merge SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 
-________________________
 
 
 
