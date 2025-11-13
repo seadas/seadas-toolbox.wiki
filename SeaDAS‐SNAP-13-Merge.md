@@ -526,7 +526,7 @@ _________________________
 > Note*: does not directly use the master and must be done after creating SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/optical-toolbox`
 1. `git checkout SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30 -b SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30-branded`
-1. `git merge SEADAS-seadas-reader-fixes-angular-NSIDC-13.0.0-2025-07-30-branded`
+1. `git merge SEADAS-seadas-reader-fixes-angular-NSIDC-12.0.0-2025-02-27-branded`
 > Resolve any conflicts.
 
 
