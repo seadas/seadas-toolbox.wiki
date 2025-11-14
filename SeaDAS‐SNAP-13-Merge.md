@@ -39,6 +39,19 @@ _________________________
 > Resolve any conflicts.
 
 
+#### Create Branch (snap-engine) : SEADAS-band-group-angular-spectrum-13.0.0-2025-07-30 (*)
+> This step needs to be done after making snap-engine:SEADAS-band-group-13.0.0-2025-07-30
+
+> This is a special branch (only to be used if using snap-desktop:SEADAS-angular-13.0.0-2025-07-30 or snap-desktop:SEADAS-spectrum-13.0.0-2025-07-30)
+
+> snap-desktop:SEADAS-angular-13.0.0-2025-07-30 and snap-desktop:SEADAS-spectrum-13.0.0-2025-07-30 require SEADAS-band-group-13.0.0-2025-07-30, however, 
+> snap-engine:SEADAS-band-group-angular-spectrum-13.0.0-2025-07-30 is a trimmed down version of snap-engine:SEADAS-band-group-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-engine`
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-band-group-angular-spectrum-13.0.0-2025-07-30`
+2. `git checkout SEADAS-band-group-13.0.0-2025-07-30 snap-core/src/main/java/org/esa/snap/core/util/StringUtils.java`
+
+
+
 #### Create Branch (snap-engine) : SEADAS-branding-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-branding-13.0.0-2025-07-30`
