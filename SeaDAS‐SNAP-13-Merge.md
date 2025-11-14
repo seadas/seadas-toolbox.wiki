@@ -277,12 +277,6 @@ _________________________
 > Merge SNAP master with the previous version of each individual branch to create a new version of each individual branch
 
 
-#### Create Branch (snap-desktop) : SEADAS-angular-NSIDC-13.0.0-2025-07-30
-0. `cd ${SEADAS-DEV}/snap-desktop`
-1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-angular-NSIDC-13.0.0-2025-07-30`
-1. `git merge SEADAS-angular-NSIDC-12.0.0-2025-02-27`
-> Resolve any conflicts.
-
 
 
 #### Create Branch (snap-desktop) : SEADAS-angular-13.0.0-2025-07-30
