@@ -285,6 +285,15 @@ _________________________
 
 
 
+#### Create Branch (snap-desktop) : SEADAS-angular-13.0.0-2025-07-30
+0. `cd ${SEADAS-DEV}/snap-desktop`
+1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-angular-13.0.0-2025-07-30`
+1. `git merge SEADAS-angular-12.0.0-2025-02-27`
+> Resolve any conflicts.
+
+
+
+
 #### Create Branch (snap-desktop) : SEADAS-band-group-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-desktop`
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-band-group-13.0.0-2025-07-30`
@@ -396,10 +405,10 @@ _________________________
 1. `git checkout SEADAS-master-13.0.0-2025-07-30 -b SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
 
 
-#### Merge Branch (snap-desktop) : SEADAS-angular-NSIDC-13.0.0-2025-07-30
+#### Merge Branch (snap-desktop) : SEADAS-angular-13.0.0-2025-07-30
 0. `cd ${SEADAS-DEV}/snap-desktop`
 1. `git checkout SEADAS-11.0.0-SNAP-13.0.0-2025-07-30`
-1. `git merge SEADAS-angular-NSIDC-13.0.0-2025-07-30`
+1. `git merge SEADAS-angular-13.0.0-2025-07-30`
 > Resolve any conflicts.
 
 
