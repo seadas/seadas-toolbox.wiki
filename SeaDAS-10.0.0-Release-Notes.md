@@ -14,9 +14,7 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. Introduces a new 
 
 
 ## Versioning
-* SeaDAS 10.0.0 (containing SeaDAS Toolbox 10.0.0), released Oct #TBD#, 2025.   
-
-
+* SeaDAS 10.0.0 (containing SeaDAS Toolbox 10.0.0), released November 19, 2025.   
 
 
 
