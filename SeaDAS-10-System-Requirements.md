@@ -7,8 +7,8 @@ For using the science data processing system (OCSSW) on Windows, please refer to
 Category | Requirement
 -- | --
 Platforms | Linux (Intel/AMD), macOS Apple Silicon (AArch64 only), Windows 10/11
-Memory | Minimum: 8 GB • Recommended: 16 GB+
-Disk Space | SeaDAS application: ~1 GBOCSSW system: 8–12 GBAdditional 10–20 GB recommended for data storage
+Memory | Minimum: 8 GB • <br> Recommended: 16 GB+.  
+Disk Space | SeaDAS application: ~1 GB   <br>  OCSSW system (all sensors): ~5 GB <br> Additional ~10 GB recommended for data storage 
 Display | Minimum 1280×1024 resolution (HD or higher recommended)
 </div></div>
 
