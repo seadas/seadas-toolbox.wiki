@@ -1,0 +1,43 @@
+SeaDAS 10 is available for Linux, macOS (AArch64), and Windows 10/11.
+For using the science data processing system (OCSSW) on Windows, please refer to the SeaDAS–OCSSW Client/Server configuration page.
+
+<h2 data-start="368" data-end="397">Minimum Suggested Hardware</h2>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+
+Category | Requirement
+-- | --
+Platforms | Linux (Intel/AMD), macOS Apple Silicon (AArch64 only), Windows 10/11
+Memory | Minimum: 8 GB • Recommended: 16 GB+
+Disk Space | SeaDAS application: ~1 GBOCSSW system: 8–12 GBAdditional 10–20 GB recommended for data storage
+Display | Minimum 1280×1024 resolution (HD or higher recommended)
+</div></div>
+
+System Requirements
+Java
+
+SeaDAS 10 requires Java 21.
+Installers for Linux, macOS (AArch64), and Windows include a bundled JRE 21, so no separate Java installation is required.
+
+Supported Operating Systems
+
+Linux: Ubuntu 22.04 LTS or newer
+
+macOS: macOS 12+ on Apple Silicon (AArch64 only)
+
+Windows: Windows 10/11 (64-bit)
+
+Optional Compilers for OCSSW (Linux/macOS)
+
+gcc / g++ / gfortran (8.x or 9.x)
+
+Bash 4.x
+
+Python 3.8+ with requests 2.18+
+
+These are required only for local OCSSW science data processing.
+
+Earthdata Authentication
+
+Earthdata Login is required for downloading mission and ancillary data.
+SeaDAS uses Python’s Requests library for authenticated downloads.
+A valid .netrc file is required, as described on the Search and Download Methods page.
