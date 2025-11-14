@@ -22,7 +22,7 @@ Supported Operating Systems
 
 Linux: Ubuntu 22.04 LTS or newer
 
-macOS: macOS 12+ on Apple Silicon (AArch64 only)
+macOS: AArch64 (Apple Silicon)
 
 Windows: Windows 10/11 (64-bit)
 
