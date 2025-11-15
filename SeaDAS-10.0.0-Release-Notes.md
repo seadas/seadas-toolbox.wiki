@@ -50,12 +50,6 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. Introduces a new 
 > **Deprecation Notice:** SeaDAS 9.2.0 was the final version to support Intel-based Macs. All future Mac OS releases of SeaDAS will run only on Apple Silicon.
 
 
-## SeaDAS Installer
->Modifications to the SeaDAS application installer.
-* Installers without bundled JRE will be provided.
-
-
-
 ## Earthdata-Cloud Tools
 >Tools which use Earthdata cloud services.
 
