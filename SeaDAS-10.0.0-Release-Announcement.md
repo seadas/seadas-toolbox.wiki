@@ -1,6 +1,6 @@
 #  SeaDAS 10.0.0 Released — Enhanced Tools for PACE and Earthdata Cloud Integration
 
-**October 2025 — NASA’s Ocean Biology Processing Group (OBPG)** has released **SeaDAS 10.0.0**, the next major update to NASA’s open-source software suite for processing, visualizing, and analyzing ocean color and other Earth-science remote-sensing data.
+**November 2025 — NASA’s Ocean Biology Processing Group (OBPG)** has released **SeaDAS 10.0.0**, the next major update to NASA’s open-source software suite for processing, visualizing, and analyzing ocean color and other Earth-science remote-sensing data.
 
 SeaDAS 10 introduces broad enhancements across functionality, performance, and mission support, with a particular focus on the **PACE mission** and integration with **Earthdata Cloud** services.
 
@@ -12,7 +12,7 @@ SeaDAS 10 introduces broad enhancements across functionality, performance, and m
 - **New Metadata Dump Tool** – Provides a complete *ncdump-style* textual view for convenient access to all file metadata, including global attributes and groups.  
 - **Improved Visualization Tools** – Major updates to *Spectrum View*, *Angular View*, *Bathymetry*, *Land Mask*, and *OB_CLOUD Browser* tools, offering smoother performance and improved stability.  
 - **New General Preferences Interface** – Centralized control of NASA OB.DAAC reader options, including flip direction, valid-pixel expressions, and band grouping.  
-- **Installer Enhancements** – Streamlined cross-platform installers for Windows, Linux, and Apple Silicon macOS; JRE now provided separately for easier environment configuration.  
+- **Installer Enhancements** – Streamlined cross-platform installers for Windows, Linux, and Apple Silicon macOS.
 - **SNAP 12 and Java 21** – Upgraded for improved stability, performance, and long-term compatibility.  
 
 ---
