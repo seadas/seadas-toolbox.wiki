@@ -17,7 +17,7 @@ Display | Minimum 1280×1024 resolution (HD or higher recommended)
 The core visualization package of SeaDAS is written in Java, and SeaDAS 10 requires Java 21.
 Installers for Linux, macOS (AArch64), and Windows include a bundled JRE 21, so no separate Java installation is required.
 
-** Supported Operating Systems** 
+**Supported Operating Systems** 
 
 Linux: Ubuntu 22.04 LTS or newer
 
