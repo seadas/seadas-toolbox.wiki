@@ -12,8 +12,7 @@ Disk Space | SeaDAS application: ~1 GB   <br>  OCSSW system (all sensors): ~5 GB
 Display | Minimum 1280×1024 resolution (HD or higher recommended)
 </div></div>
 
-System Requirements
-Java
+## System Requirements
 
 SeaDAS 10 requires Java 21.
 Installers for Linux, macOS (AArch64), and Windows include a bundled JRE 21, so no separate Java installation is required.
