@@ -86,10 +86,6 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. Introduces a new 
   * Band Grouping options have been moved into this tool (previously in Band Grouping Preferences)
   * Valid Pixel Expression Significant Figures has been added.
 
-
-
-
-
 ## General Tools
 >Modifications to the general tools.
 
@@ -110,7 +106,6 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. Introduces a new 
   * Added option to choose colors independently for each series grouping.
   * Plot boundary fields added to help the user readily define a specific range of values for the x-axis and the y-axis.  
   * Preference page added to enable the user to predefine plot properties such as axis bounds and color.
-
 
 * **Bathymetry Mask Tool:**
   * Improved to help reduce occurrence of SeaDAS application freeze events.  
@@ -236,9 +231,7 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. Introduces a new 
 
 
 ## Getting Started with SeaDAS
-To get started see: [SeaDAS Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions)
-
-
+To get started see: [SeaDAS Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-Download,-Installation-and-Run-Instructions)
 
 ## SeaDAS General Overview
 SeaDAS 10.0.0 is an open-source comprehensive software package for the processing, display, analysis, and quality control of remote-sensing Earth data. SeaDAS serves as the official distribution point of the NASA OBPG Science Software. The science processing component of SeaDAS applies the OBPG algorithms to satellite data in order to characterize and calibrate the data and generate science quality OBPG products. 
