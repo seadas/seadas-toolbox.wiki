@@ -19,22 +19,22 @@ Installers for Linux, macOS (AArch64), and Windows include a bundled JRE 21, so 
 
 **Supported Operating Systems** 
 
-Linux: Ubuntu 22.04 LTS or newer
+* Linux: Ubuntu 22.04 LTS or newer
 
-macOS: AArch64 (Apple Silicon)
+* macOS: AArch64 (Apple Silicon)
 
-Windows: Windows 10/11 (64-bit)
+* Windows: Windows 10/11 (64-bit)
 
 **Optional Compilers for OCSSW (Linux/macOS)**
 
-gcc / g++ / gfortran (8.x or 9.x)
+gcc / g++ / gfortran (8 or higher. OCSSW team uses 10)
 
 
 Program | Version | Notes
 -- | -- | --
 Java | Java 21 (JDK or JRE) | SeaDAS 10 requires Java 21. JRE-bundled installers are provided for all platforms; users may also use the non-JRE installers with their own system Java 21 installation.
 Bash | 4.x | Required only for OCSSW science processing. Bash 3.x may work but is not officially tested.
-Python | 3.8 or above | Required only for OCSSW science processing. The requests library (2.18+ or newer) must also be installed.
+Python | 3.8 or above  | Required only for OCSSW science processing. The requests library (2.18+ or newer) must also be installed.
 
 
 ## Earthdata Authentication Requirement:
