@@ -54,7 +54,7 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. Introduces a new 
 
 ## SeaDAS Installer
 >Modifications to the SeaDAS application installer.
-* Installers without bundled JRE will be provided.
+* SeaDAS now provides both JRE-bundled installers and non-JRE installer options. The non-JRE installers allow users to rely on an existing system installation of Java 21, offering greater flexibility for environment configuration while maintaining full platform support.
 
 
 
