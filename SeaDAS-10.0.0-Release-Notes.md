@@ -24,9 +24,9 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. Introduces a new 
     * JRE-bundled installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_linux64_installer.sh
     * Non-JRE installer: https://oceancolor.gsfc.nasa.gov/fileshare/aynur_abdurazik/seadas_10.0.0_linux64_installer_no_bundled_jre.sh 
   * Mac OS (Apple-Silicon): 
-    * JRE-bundled installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.sh
-    * JRE-bundled installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.dmg
-    * Non-JRE installer: https://oceancolor.gsfc.nasa.gov/fileshare/aynur_abdurazik/seadas_10.0.0_mac_installer_no_bundled_jre.sh
+    * JRE-bundled installer (sh): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.sh
+    * JRE-bundled installer (dmg): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.dmg
+    * Non-JRE installer (sh): https://oceancolor.gsfc.nasa.gov/fileshare/aynur_abdurazik/seadas_10.0.0_mac_installer_no_bundled_jre.sh
   * Mac OS (Intel): 
     * not available and no longer supported.  SeaDAS 9.2.0 was the final version to support Intel-based Macs. The science processors (V2025.1) was the final supported version for Intel-based Macs.
 
