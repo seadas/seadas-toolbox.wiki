@@ -48,11 +48,12 @@ Below are platform-specific instructions.
 
 1. Open Terminal and make the installer executable:
 
-     `chmod +x SeaDAS-10.x.x-macos-aarch64.sh`
+     `chmod +x seadas_10.0.0_mac_installer_no_bundled_jre.sh`
 
 2. Run the installer:
 
-     `./SeaDAS-10.x.x-macos-aarch64.sh`
+     `./seadas_10.0.0_mac_installer_no_bundled_jre.sh`
+
 3. When the JDK Path panel appears, enter the path to your Java 21 JDK.
 
 Typical macOS JDK location:
@@ -71,11 +72,11 @@ Go to:
 
 1. Make the installer executable:
 
-    `chmod +x SeaDAS-10.x.x-linux-x64.sh`
+    `chmod +x seadas_10.0.0_linux64_installer_no_bundled_jre.sh`
 
 2. Run the installer:
 
-     `./SeaDAS-10.x.x-linux-x64.sh`
+     `./seadas_10.0.0_linux64_installer_no_bundled_jre.sh`
 
 3. When prompted, enter the Java 21 JDK path.
  
@@ -121,19 +122,19 @@ Install the correct JDK (Temurin or OpenJDK), then rerun the installer.
 
 # 4. Launching SeaDAS
 
-    **macOS:**
+ **macOS:**
 
    `$SEADAS_HOME/bin/seadas`
 
-     **Linux:**
+ **Linux:**
 
     `$SEADAS_HOME/bin/seadas`
 
-    **Windows:**
+ **Windows:**
 
-*      **Start Menu → SeaDAS**
+* Start Menu → SeaDAS
+* Or:
 
-*       Or:
       `$SEADAS_HOME/bin/seadas.exe`
 
 # 5. Troubleshooting
