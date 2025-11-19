@@ -14,7 +14,9 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. Introduces a new 
 
 
 ## Versioning
-* SeaDAS 10.0.0 (containing SeaDAS Toolbox 10.0.0), released November 19, 2025.   
+* SeaDAS 10.0.0 (containing SeaDAS Toolbox 10.0.0), released Oct #TBD#, 2025.   
+
+
 
 
 
@@ -48,6 +50,12 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. Introduces a new 
 - Runs on Ubuntu 22.04 and up for Linux
 
 > **Deprecation Notice:** SeaDAS 9.2.0 was the final version to support Intel-based Macs. All future Mac OS releases of SeaDAS will run only on Apple Silicon.
+
+
+## SeaDAS Installer
+>Modifications to the SeaDAS application installer.
+* Installers without bundled JRE will be provided.
+
 
 
 ## Earthdata-Cloud Tools
