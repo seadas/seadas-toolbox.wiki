@@ -12,7 +12,7 @@ Disk Space | SeaDAS application: ~1 GB   <br>  OCSSW system (all sensors): ~5 GB
 Display | Minimum 1280×1024 resolution (HD or higher recommended)
 </div></div>
 
-## System Requirements
+## System Requirements:
 
 The core visualization package of SeaDAS is written in Java, and SeaDAS 10 requires Java 21.
 Installers for Linux, macOS (AArch64), and Windows include a bundled JRE 21, so no separate Java installation is required.
@@ -29,13 +29,15 @@ Windows: Windows 10/11 (64-bit)
 
 gcc / g++ / gfortran (8.x or 9.x)
 
-Bash 4.x
 
-Python 3.8+ with requests 2.18+
+Program | Version | Notes
+-- | -- | --
+Java | Java 21 (JDK or JRE) | SeaDAS 10 requires Java 21. JRE-bundled installers are provided for all platforms; users may also use the non-JRE installers with their own system Java 21 installation.
+Bash | 4.x | Required only for OCSSW science processing. Bash 3.x may work but is not officially tested.
+Python | 3.8 or above | Required only for OCSSW science processing. The requests library (2.18+ or newer) must also be installed.
 
-These are required only for local OCSSW science data processing.
 
-Earthdata Authentication
+## Earthdata Authentication Requirement:
 
 Earthdata Login is required for downloading mission and ancillary data.
 SeaDAS uses Python’s Requests library for authenticated downloads.
