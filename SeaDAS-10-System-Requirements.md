@@ -1,5 +1,5 @@
 SeaDAS 10 is available for Linux, macOS (AArch64), and Windows 10/11.
-For using the science data processing system (OCSSW) on Windows, please refer to the SeaDAS–OCSSW Client/Server configuration page.
+For using the science data processing system (OCSSW) on Windows, please refer to the [SeaDAS-OCSSW Client Server](https://seadas.gsfc.nasa.gov/client_server/) configuration page. The [SeaDAS source code](https://github.com/seadas/) is publicly available.
 
 <h2 data-start="368" data-end="397">Minimum Suggested Hardware</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
@@ -39,4 +39,4 @@ Earthdata Authentication
 
 Earthdata Login is required for downloading mission and ancillary data.
 SeaDAS uses Python’s Requests library for authenticated downloads.
-A valid .netrc file is required, as described on the Search and Download Methods page.
+A valid .netrc file is required, as described on the [Search and Download Methods page](https://oceancolor.gsfc.nasa.gov/data/download_methods/?tab=download-methods-tab#netrc).
