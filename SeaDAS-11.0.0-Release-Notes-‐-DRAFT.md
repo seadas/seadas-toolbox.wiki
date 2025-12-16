@@ -32,13 +32,13 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. TBD. Updated to *
 > https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE
 
 * Code Repositories:
-  * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-10.0.0 
-  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-10.0.0
-  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-10.0.0
-  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-10.0.0
+  * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-11.0.0 
+  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-11.0.0
+  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-11.0.0
+  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-11.0.0
 
 * SNAP Integration:
-  * SeaDAS 10.0.0 uses a modification of SNAP 12.0.1 
+  * SeaDAS 11.0.0 integrates SNAP 13.0.0
 
 
 
