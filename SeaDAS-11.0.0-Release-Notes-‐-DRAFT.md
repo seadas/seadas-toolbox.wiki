@@ -70,8 +70,8 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. TBD. Updated to *
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * Bug Fix: now correctly displays flag-masks for PACE OCI CLDMASK suite L2 files.
   * Bug Fix: CZCS L2 files now correctly supported, which avoid east-west image flip.
-  * Improvement: auto-sorting capabilities of the flag-masks have been added in the preferences.
-  * Improvement: several new PACE-related flag-masks have been added to the preferences.
+  * Improvement: auto-sorting capabilities of the level-2 flag-masks have been added in the preferences.
+  * Improvement: several new PACE-related level-2 flag-masks have been added to the preferences.
 
 
 
