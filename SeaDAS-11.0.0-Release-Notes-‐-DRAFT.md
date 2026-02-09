@@ -87,9 +87,14 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats. TBD. Updated to *
   * TBD
 
 
-
 * **Map Gridlines Tool:** 
   * TBD
+
+* **Mosaic Tool:** 
+  * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
+
+* **World Map Tool:** 
+  * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
 
 
 
