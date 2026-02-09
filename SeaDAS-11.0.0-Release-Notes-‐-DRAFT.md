@@ -3,7 +3,7 @@
 
 # Release blurb for Software History webpage
 
-Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Fixes issue where World Map Tool didn't work.  Fixes issues where Mosaic Tool failed to display world map.  Integrates **SNAP 13.0.0** and uses **Java 21** for improved stability and compatibility.
+Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Fixes issue where World Map Tool didn't work.  Fixes issues where Mosaic Tool failed to display world map.  Integrates **SNAP 13.0.0**.
 
 
 # Release Notes
