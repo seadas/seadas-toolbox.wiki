@@ -3,8 +3,6 @@
 
 # Release blurb for Software History webpage
 
-Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Fixes issue where World Map Tool didn't work.  Fixes issues where Mosaic Tool failed to display world map.  Integrates **SNAP 13.0.0**.
-
 Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  TBD[Revises Map Gridlines tool to better support images which are global and/or cross the dateline.]END_TBD  Fixes issue where the World Map Tool would not work.  Fixes issue where the Mosaic Tool failed to display world map.  Revises preferences options for level-2 flag masks.  Fixes image flip issue in the CZCS file reader.  Integrates **SNAP version 13.0.0**.
 
 
