@@ -63,6 +63,7 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  TBD[Revises Map 
 * **OB_CLOUD Data Browser:
   * Added option to subset the retrieved file using the Spatial Subset Tool.
   * Added "Regions" selector.  These are bounded rectangular regions whereas the previous SeaDAS 10.0.0 release had a "Locations" selector which only contained single point coordinates.
+  * Revised associated help page.
 
 
 * **OB_CLOUD Spatial Subset Tool:
