@@ -3,7 +3,7 @@
 
 # Release blurb for Software History webpage
 
-Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  TBD[Revises Map Gridlines tool to better support images which are global and/or cross the dateline.]END_TBD  Fixes issue where the World Map Tool would not work.  Fixes issue where the Mosaic Tool failed to display world map.  Revises preferences options for level-2 flag masks.  Fixes image flip issue in the CZCS file reader.  Integrates **SNAP version 13.0.0**.
+Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Gridlines Tool to better support images which are global and/or cross the dateline.  Fixes issue where the World Map Tool would not work.  Fixes issue where the Mosaic Tool failed to display world map.  Revises preferences options for level-2 flag masks.  Fixes image flip issue in the CZCS file reader. Adds preferences options to Angular View Tool for setting the plot colors and graphics based on wavelength groupings.  Integrates **SNAP version 13.0.0**.
 
 
 # Release Notes
@@ -88,7 +88,7 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  TBD[Revises Map 
 >Modifications to the general tools.
 
 * **Angular View Tool:** 
-  * Adds preferences options to set the plot colors, plot symbols, plot connector line types based on wavelength grouping. 
+  * Adds preferences options to set the plot colors, plot symbols, plot connector line types based on wavelength groupings. 
   * For mission SPEXone: added wavelength groupings for products (i, q, u, aolp and dolp) at 440nm, 550nm, 670nm and 750nm.
 
 * **Help:**
