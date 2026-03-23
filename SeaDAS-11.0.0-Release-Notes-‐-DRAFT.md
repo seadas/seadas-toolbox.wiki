@@ -101,6 +101,9 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  TBD[Revises Map 
 * **Mosaic Tool:** 
   * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
 
+* **RGB Image Tool:** 
+  * Added configuration for PACE OCI which supports latest RGB wavelength selection of TC_BRS suite (620nm, 555nm, 465nm)
+
 * **World Map Tool:** 
   * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
 
