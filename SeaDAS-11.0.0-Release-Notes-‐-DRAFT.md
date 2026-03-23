@@ -60,6 +60,9 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  TBD[Revises Map 
 ## Earthdata-Cloud Tools
 >Tools which use Earthdata cloud services.
 
+* **OB_CLOUD Data Browser:** _TBD_ 
+  * Added Spatial Subset Tool.  This tool extends the search retrieval options to enable downloading a spatial subset.
+  * Added "Regions" selector.  These are bounded rectangular regions whereas the previous SeaDAS 10.0.0 release had a "Locations" selector which only contained single point coordinates.
 
 
 
