@@ -86,6 +86,10 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  TBD[Revises Map 
 ## General Tools
 >Modifications to the general tools.
 
+* **Angular View Tool:** 
+  * Adds preferences options to set the plot colors, plot symbols, plot connector line types based on wavelength grouping. 
+  * For mission SPEXone: added wavelength groupings for products (i, q, u, aolp and dolp) at 440nm, 550nm, 670nm and 750nm.
+
 * **General Multi-Tool Features:** 
   * TDB
 
