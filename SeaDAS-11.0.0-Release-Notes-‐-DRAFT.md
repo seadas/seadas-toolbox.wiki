@@ -91,17 +91,14 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  TBD[Revises Map 
   * Adds preferences options to set the plot colors, plot symbols, plot connector line types based on wavelength grouping. 
   * For mission SPEXone: added wavelength groupings for products (i, q, u, aolp and dolp) at 440nm, 550nm, 670nm and 750nm.
 
-* **General Multi-Tool Features:** 
-  * TDB
-
-
-
 * **Help:**
   * Fixed broken web links due to SeaDAS web page migration to Earthdata web.
 
-
 * **Map Gridlines Tool:** 
-  * TBD
+  * Revised to better support images which cross the dateline.
+  * Revised to better support global images.
+  * Optimized system performance for large file cylindrical projections.
+  * Added edge tolerance extrapolation feature be support including scene edge labels.
 
 * **Mosaic Tool:** 
   * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
