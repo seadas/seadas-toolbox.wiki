@@ -96,7 +96,7 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  TBD[Revises Map 
 
 
 * **Help:**
-  * TBD
+  * Fixed broken web links due to SeaDAS web page migration to Earthdata web.
 
 
 * **Map Gridlines Tool:** 
