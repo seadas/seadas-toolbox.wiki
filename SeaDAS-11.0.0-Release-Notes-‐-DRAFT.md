@@ -120,21 +120,26 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
   * TBD
 
 
+* **General Issue (Mac Only):**
+  * Bug fix: science processors now run when launching SeaDAS via mouse-click on the application icon.  Bug was first observed in tag V2025.2.  Using tag 2026.0 or later fixes bug and is recommended.
+
+
 
 
 
 ## Known Issues (New)
 > Highlights some new or newly identified known issues.
 * General:
-  * **Time Series Tool:**
-    * This tool is currently unavailable as of SeaDAS 10.0.0.  This is due to the merge with SNAP 12.0, where this tool has compatibility issues.  We do hope to restore this tool in a future SeaDAS release.
+
 
 * Science Processors:
-  * **Specific to Mac OS:**  As of science processor OCSSW tag V2025.2 and later, SeaDAS must be launched from the command line in order to use the GUI for running the science processors.  Launching SeaDAS via mouse-click on the application icon will likely cause the processor code to fail.  This bug would apply to any SeaDAS version which tries to run V2025.2 or later.
+
 
 ## Known Issues (Recurring)
 > Highlights some known issues and offers helpful hints for users encountering stumbling blocks
 * General:
+  * **Time Series Tool:**
+    * This tool is currently unavailable as of SeaDAS 10.0.0.  This is due to the merge with SNAP 12.0, where this tool has compatibility issues.  We do hope to restore this tool in a future SeaDAS release.
   * Open File/Product: 
     * Seems to not open a file if the directory has 400+ files with some of the files not being netCDF files.  
   * Layer Editor: 
