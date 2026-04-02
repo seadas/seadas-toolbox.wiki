@@ -116,7 +116,8 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
 * **World Map Tool:** 
   * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
 
-* **GPT now works
+* **GPT:**
+  * Bug Fix - GPT now works
 
 
 ## Science Processors
