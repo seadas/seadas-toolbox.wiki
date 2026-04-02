@@ -79,6 +79,8 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * Bug Fix: now correctly displays flag-masks for PACE OCI CLDMASK suite L2 files.
   * Bug Fix: CZCS L2 files now correctly supported, which avoids an east-west image flip.
+  * Bug Fix: L3m files that cross the dateline now correctly supported
+  * Bug Fix: HARP2 and SPEXONE L2 files with 4D bands now correctly supported
   * Improvement: auto-sorting capabilities of the level-2 flag-masks have been added in the preferences.
   * Improvement: several new PACE-related level-2 flag-masks have been added to the preferences.
 
@@ -89,7 +91,12 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
 
 * **Angular View Tool:** 
   * Adds preferences options to set the plot colors, plot symbols, plot connector line types based on wavelength groupings. 
-  * For mission SPEXone: added wavelength groupings for products (i, q, u, aolp and dolp) at 440nm, 550nm, 670nm and 750nm.
+  * For SPEXONE L1C: added wavelength groupings for products (i, q, u, aolp and dolp) at 385 nm, 443nm, 548nm, 668nm and 748nm.
+  * For SPEXONE L2: added wavelength groupings for products (Rrs1 and Rrs2) at 443nm, 548nm, 668nm and 748nm.  
+
+* **Angular View Animation Tool:** 
+  * For SPEXONE L1C: added wavelength groupings for products (i, q, u, aolp and dolp) at 385 nm, 443nm, 548nm, 668nm and 748nm. 
+  * For SPEXONE L2: added wavelength groupings for products (Rrs1 and Rrs2) at 443nm, 548nm, 668nm and 748nm. 
 
 * **Help:**
   * Fixed broken web links due to SeaDAS web page migration to Earthdata web.
@@ -109,7 +116,7 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
 * **World Map Tool:** 
   * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
 
-
+* **GPT now works
 
 
 ## Science Processors
