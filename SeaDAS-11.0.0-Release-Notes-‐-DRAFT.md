@@ -12,7 +12,7 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
 
 
 ## Versioning
-* SeaDAS 11.0.0 (contains SeaDAS Toolbox 11.0.0), released TBD.   
+* SeaDAS 11.0.0 (contains SeaDAS Toolbox 11.0.0), released April 13, 2026.   
 
 * SeaDAS 11.0.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers. The following platform-specific installers are available:
   * Windows: 
