@@ -1,4 +1,3 @@
-## SeaDAS 11.0.0 Release Announcement
 
 **Release Date:** April 13, 2026
 
