@@ -3,7 +3,7 @@
 
 # Release blurb for Software History webpage
 
-Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Gridlines Tool to better support images which are global and/or cross the dateline.  Fixes issue where the World Map Tool would not work.  Fixes issue where the Mosaic Tool failed to display world map.  Revises preferences options for level-2 flag masks.  Adds preferences options to Angular View Tool for setting the plot colors and graphics based on wavelength groupings. Fixes image flip issue in the CZCS file reader.  Integrates **SNAP version 13.0.0**.
+Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Gridlines Tool to better support images which are global and/or cross the dateline.  Revises preferences options for level-2 flag masks.  Adds preferences options to Angular View Tool for setting the plot colors and graphics based on wavelength groupings.  Adds preferences GUI for the Extractor Processors enabling the setting ofile naming convention and geographic boundaries.  Fixes issue where the World Map Tool would not work.  Fixes issue where the Mosaic Tool failed to display world map.  Fixes image flip issue in the CZCS file reader.  Integrates **SNAP version 13.0.0**.
 
 
 # Release Notes
@@ -123,6 +123,10 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
+
+* **Extractors GUI:**
+  * Added Preferences GUI for setting ofile naming convention and for setting geographic boundaries.
+  * Bug Fix: fixed issue where output file name was not auto-populated for certain extractors.
 
 * **L2extract (CZCS) GUI:**
   * TBD
