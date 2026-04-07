@@ -67,9 +67,9 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
 
 
 * **OB_CLOUD Spatial Subset Tool:
-  * Retrieves spatial subsets of Level-2 data directly from Earthdata Cloud, allowing users to download only the region of interest instead of full files.
-  * The tool is accessed through the OB_CLOUD Data Browser and supports region-based subsetting of level-2 files using bounded geographic selections.
-  * Subsetting is performed using the Earthdata Harmony L2SS service.
+  * This is a new tool which retrieves a spatial subset of data located in Earthdata Cloud. 
+  * This tool currently only subsets level-2 files. 
+  * This tool is accessed through the OB_CLOUD Data Browser.
 
 ## File Readers
 >Modifications to the file readers.
