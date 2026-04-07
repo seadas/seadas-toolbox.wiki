@@ -60,15 +60,15 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
 ## Earthdata-Cloud Tools
 >Tools which use Earthdata cloud services.
 
-* **OB_CLOUD Data Browser:
+* OB_CLOUD Data Browser:
   * Added option to subset the retrieved file using the Spatial Subset Tool.
   * Added "Regions" selector.  These are bounded rectangular regions whereas the previous SeaDAS 10.0.0 release had a "Locations" selector which only contained single point coordinates.
   * Revised associated help page.
 
 
-* **OB_CLOUD Spatial Subset Tool:
+* OB_CLOUD Spatial Subset Tool:
   * Retrieves spatial subsets of Level-2 data directly from Earthdata Cloud, allowing users to download only the region of interest instead of full files.
-  * Also supports variable-based subsetting (e.g., selecting specific bands such as chlor_a), further reducing data volume. 
+  * Also supports variable-based subsetting (e.g., selecting specific bands such as chlor_a) to further reduce data volume. This capability currently applies to 2D geophysical variables; for multi-dimensional variables (e.g., wavelength-dependent data such as Rrs in AOP products), variable subsetting may not return expected results, and spatial subsetting should be used instead.
   * The tool is accessed through the OB_CLOUD Data Browser and supports region-based subsetting using bounded geographic selections. 
   * Subsetting is performed using the Earthdata Harmony L2SS service.
 
