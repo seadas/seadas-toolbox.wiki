@@ -115,7 +115,7 @@ Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Grid
   * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
 
 * **GPT:**
-  * Bug Fix - GPT now works
+  * Fixed a Java 21 compatibility issue that prevented GPT from running in previous SeaDAS versions. GPT is now fully functional across all supported platforms (Windows, macOS, and Linux).
 
 
 ## Science Processors
