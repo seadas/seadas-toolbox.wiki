@@ -9,7 +9,7 @@ We are pleased to announce the release of **SeaDAS 11.0.0**.
 
 - **Map Gridlines Enhancements** – Improved rendering for global datasets and dateline-crossing scenes, with better labeling and performance for large-area visualizations.
 
-- **Earthdata Cloud Spatial Subsetting** – New OB_CLOUD Spatial Subset Tool enables retrieval of Level-2 data subsets directly from Earthdata Cloud using the Harmony L2SS service, allowing users to download only the region of interest. Supports variable subsetting for 2D geophysical variables.
+- **Earthdata Cloud Spatial Subsetting** – New OB_CLOUD Spatial Subset Tool retrieves Level-2 subsets from Earthdata Cloud via Harmony L2SS. Supports selection of individual 2D variables (e.g., chlor_a). When using variable subsetting, quality flags (e.g., l2_flags) are not included, and multi-dimensional variables (e.g., Rrs) are not supported. Spatial subsetting preserves full data and should be used for quality-controlled analysis.
 
 - **Enhanced OB_CLOUD Data Browser** – Added "Regions" selector for bounded geographic subsetting and improved integration with the Spatial Subset Tool.
 
