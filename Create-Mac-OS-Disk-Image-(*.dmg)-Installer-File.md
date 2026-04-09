@@ -43,7 +43,7 @@ Move the intaller executable file into the '.app' directory.  This should now be
 ### 8. Download the SeaDAS Icon Image to App Directory
 Download the SeaDAS '**seadas_icon.icns**' icon image file.  Place it anywhere on your computer, but NOT in the directories created in this example.
 
-SeaDAS application image file is available here: [seadas_icon.icns](https://github.com/seadas/seadas-toolbox/blob/master/seadas-installer/izpack-installer/src/main/izpack/images/seadas_icon.icns)
+SeaDAS application image file is available here: [seadas_icon.icns](https://github.com/seadas/seadas-toolbox/blob/SEADAS-11.0.0-SNAP-13.0.0/seadas-installer/izpack-installer/src/main/izpack/images/seadas_icon.icns)
 
 ### 9. Copy SeaDAS Icon Image to Clipboard
 
