@@ -1,5 +1,5 @@
 
-These are instructions on how to create a Mac OS disk image '.dmg' file which will run the SeaDAS installer script file.
+These are instructions on how to create a Mac OS disk image '**.dmg**' file which will run the SeaDAS installer script file.
 
 ### 1. Create Empty 'installer' Directory
 In a terminal window, create an empty directory.  For this example, we'll call the directory '**installer**', but the actual name doesn't matter.
