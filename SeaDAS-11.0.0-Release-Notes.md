@@ -1,15 +1,5 @@
 
 
-# Release blurb for Software History webpage
-
-Supports the latest PACE OCI, SPEXone, and HARP2 file formats.  Revises Map Gridlines Tool to better support images which are global and/or cross the dateline.  Adds new tool OB_CLOUD Spatial Subset which retrieves a spatial subset of data located in Earthdata Cloud.  Adds selectable pre-defined regions to the OB_CLOUD Data Browser Tool.  Revises preferences options for level-2 flag masks.  Adds preferences options to Angular View Tool for setting the plot colors and graphics based on wavelength groupings.  Adds preferences GUI for the Extractor Processors enabling the setting ofile naming convention and geographic boundaries.  Fixes issue where the World Map Tool would not work.  Fixes issue where the Mosaic Tool failed to display world map.  Fixes image flip issue in the CZCS file reader.  Integrates **SNAP version 13.0.0**.
-
-
-# Release Notes
->These release notes depict the primary changes which have occurred since the previous release (SeaDAS 10.0.0).
-
-
-
 ## Versioning
 * SeaDAS 11.0.0 (contains SeaDAS Toolbox 11.0.0), released April 13, 2026.   
 
