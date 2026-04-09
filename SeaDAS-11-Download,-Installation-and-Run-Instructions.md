@@ -1,6 +1,6 @@
-# SeaDAS 10 Download, Installation and Run Instructions
+# SeaDAS 11 Download, Installation and Run Instructions
 
-Instructions for the download, installation, and run of **SeaDAS 10**.  
+Instructions for the download, installation, and run of **SeaDAS 11**.  
 These instructions are platform specific.  
 For instructions on subsequent installation of the OCSSW science processors click [here.](https://seadas.gsfc.nasa.gov/help/ocssw)
 
@@ -9,7 +9,7 @@ For instructions on subsequent installation of the OCSSW science processors clic
 ### Generic Notation
 
 * `{version}` = the SeaDAS Platform version number.  
-  * Example: `10.0.0`
+  * Example: `11.0.0`
 * `{SEADAS_HOME}` = the full directory path where SeaDAS is installed.  
   * Example: `/Users/jdoe/Applications/seadas-10.0.0`
 
@@ -20,7 +20,7 @@ For instructions on subsequent installation of the OCSSW science processors clic
 1. Download the latest Windows installer file  
    `seadas_{version}_windows_installer.exe`  
    from [https://seadas.gsfc.nasa.gov/downloads](https://seadas.gsfc.nasa.gov/downloads).  
-   * Example: `seadas_10.0.0_windows_installer.exe`
+   * Example: `seadas_11.0.0_windows_installer.exe`
 
 #### To install SeaDAS
 1. Navigate to the downloaded file location and double-click the installer icon.  
@@ -40,7 +40,7 @@ For instructions on subsequent installation of the OCSSW science processors clic
 1. Download the latest Linux installer file  
    `seadas_{version}_linux_installer.sh`  
    from [https://seadas.gsfc.nasa.gov/downloads](https://seadas.gsfc.nasa.gov/downloads).  
-   * Example: `seadas_10.0.0_linux_installer.sh`
+   * Example: `seadas_11.0.0_linux_installer.sh`
 
 #### To install SeaDAS
   1. The Linux installer is a shell script.  
@@ -52,7 +52,7 @@ For instructions on subsequent installation of the OCSSW science processors clic
    `$ sh seadas_{version}_mac_installer.sh`
 
 
-  * Example: `$ sh seadas_10.0.0_linux_installer.sh`
+  * Example: `$ sh seadas_11.0.0_linux_installer.sh`
 
    3. Follow the on-screen instructions and choose your install location ({SEADAS_HOME}).
 
@@ -92,7 +92,7 @@ For instructions on subsequent installation of the OCSSW science processors clic
 
 ---
 ### For MacOS Users
-Note: The SeaDAS 10 macOS installer is available only for Apple Silicon (ARM / aarch64) systems.
+Note: The SeaDAS 11 macOS installer is available only for Apple Silicon (ARM / aarch64) systems.
 Intel macOS is not currently supported.
 #### To download SeaDAS
 
@@ -101,8 +101,8 @@ Intel macOS is not currently supported.
    * a shell script (`seadas_{version}_mac_aarch_installer.sh`), or  
    * a disk image (`seadas_{version}_mac_aarch_installer.dmg`).
 2. Example:  
-   * `seadas_10.0.0_mac_aarch_installer.sh`  
-   * `seadas_10.0.0_mac_aarch_installer.dmg`
+   * `seadas_11.0.0_mac_aarch_installer.sh`  
+   * `seadas_11.0.0_mac_aarch_installer.dmg`
 
 #### To install SeaDAS
 
@@ -113,7 +113,7 @@ Intel macOS is not currently supported.
    $ chmod +x seadas_{version}_mac_aarch_installer.sh
 2. Run the installer in a terminal window:
    ```bash
-   $ sh seadas_10.0.0_mac_installer.sh
+   $ sh seadas_11.0.0_mac_installer.sh
 3. Follow the on-screen instructions and choose your installation directory ({SEADAS_HOME}).
 
 
