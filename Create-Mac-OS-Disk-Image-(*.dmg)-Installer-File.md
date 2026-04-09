@@ -41,9 +41,11 @@ Move the intaller executable file into the '.app' directory.  This should now be
 
 
 ### 8. Download the SeaDAS Icon Image to App Directory
-Download the SeaDAS '.icns' Icon Image.  Placing it anywhere on your computer but not in the directories created in this example.
+Download the SeaDAS '**seadas_icon.icns**' icon image file.  Place it anywhere on your computer, but NOT in the directories created in this example.
 
-[text](url)
-### 8. Download the SeaDAS Icon Image to App Directory
+SeaDAS application image file is available here: [seadas_icon.icns](https://github.com/seadas/seadas-toolbox/blob/master/seadas-installer/izpack-installer/src/main/izpack/images/seadas_icon.icns)
 
-[text](url)
+### 9. Copy SeaDAS Icon Image to Clipboard
+
+In a Finder window, left-click on the downloaded file '**seadas_icon.icns**' and with keyboard do '**control-C**' to copy it to the clipboard.
+
