@@ -1,4 +1,4 @@
-
+These release notes depict the primary changes which have occurred since the previous release (SeaDAS 11.0.0).
 
 ## Versioning
 * SeaDAS 11.0.0 (contains SeaDAS Toolbox 11.0.0), released April 13, 2026.   
