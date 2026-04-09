@@ -59,6 +59,6 @@ It should now look like this:
 <img width="385" height="91" alt="GetInfo2" src="https://github.com/user-attachments/assets/17ea46b0-f274-407c-9662-a877d66a7226" />
 
 ### 11.0 Test the Disk Image File
-The SeaDAS '.dmg' is now created.  Test the installer by double-clicking on it to make sure it works correctly.
+The SeaDAS '.dmg' is now created.  Test the disk image installer file by double-clicking on it to make sure it works correctly.
 
 
