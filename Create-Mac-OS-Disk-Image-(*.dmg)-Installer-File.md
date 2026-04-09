@@ -1,3 +1,45 @@
+
+All the following commands are to be done in a terminal window.
+
+### 1. Create Empty 'installer' Directory
+In a terminal window, create an empty directory.  For this example, we'll call the directory '**installer**', but the actual name doesn't matter.
+
+     mkdir installer
+
+
+### 2. Put SeaDAS Installer Script File into 'installer' Directory
+Put installer '**seadas_[VERSION]_mac_aarch64_installer.sh**' file inside the empty '**installer**' directory.  
+Note: the '**installer**' directory needs to contain only the installer file '**seadas_[VERSION]_mac_aarch64_installer.sh**' and no other files.
+
+### 3. Go to 'installer' Directory
+At terminal window, 'cd' into the empty directory which contains the installer '**seadas_[VERSION]_mac_aarch64_installer.sh**' file.
+
+     cd installer
+
+
+### 4. Remove Installer Script File's Extension
+Rename '**seadas_[VERSION]_mac_aarch64_installer.sh**' file removing the '**sh**' extension.
+
+      mv seadas_11.0.0_mac_aarch64_installer.sh  seadas_11.0.0_mac_aarch64_installer
+
+
+### 5. Make Installer Script File Executable
+Change permissions on the installer to make it executable.
+
+      chmod +x seadas_11.0.0_mac_aarch64_installer
+
+### 6. Create Application '.app' Directory
+Create directory for the Mac app.  This directory name must precisely match the installer script file name with the extension '.app' added to it.
+      mkdir seadas_11.0.0_mac_aarch64_installer.app
+
+### 7. Move Installer Executable into App Directory
+      mv seadas_11.0.0_mac_aarch64_installer seadas_11.0.0_mac_aarch64_installer.app
+
+
+
+
+
+
 [Skip to content](https://github.com/seadas/seadas-toolbox/wiki/Videos-%28SeaDAS-Tutorial-Series%3A-Level-2-Flags%29/_edit#start-of-content)
 [seadas](https://github.com/seadas)
 [seadas-toolbox](https://github.com/seadas/seadas-toolbox)
@@ -75,7 +117,7 @@ CHLFAIL
       <flag_meanings>ATMFAIL LAND PRODWARN HIGLINT HILT HISATZEN COASTZ SPARE STRAYLIGHT CLDICE COCCOLITH TURBIDW HISOLZEN SPARE LOWLW CHLFAIL NAVWARN ABSAER SPARE MAXAERITER MODGLINT CHLWARN ATMWARN SPARE SEAICE NAVFAIL FILTER SPARE5 BOWTIEDEL HIPOL PRODFAIL</flag_meanings>
 
 
-      mv seadas_10.0.0_mac_aarch64_installer.app/seadas_10.0.0_mac_aarch64_installer.sh  seadas_10.0.0_mac_aarch64_installer.app/seadas_10.0.0_mac_aarch64_installer
+
 
 
 No file chosen
