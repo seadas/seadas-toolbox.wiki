@@ -8,7 +8,7 @@ In a terminal window, create an empty directory.  For this example, we'll call t
 
 
 ### 2. Put SeaDAS Installer Script File into 'installer' Directory
-Put installer '**seadas_[VERSION]_mac_aarch64_installer.sh**' file inside the empty '**installer**' directory.  
+Put the installer '**seadas_[VERSION]_mac_aarch64_installer.sh**' file inside the empty '**installer**' directory.  
 Note: the '**installer**' directory needs to contain only the installer file '**seadas_[VERSION]_mac_aarch64_installer.sh**' and no other files.
 
 ### 3. Go to 'installer' Directory
