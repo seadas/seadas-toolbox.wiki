@@ -75,7 +75,7 @@ CHLFAIL
       <flag_meanings>ATMFAIL LAND PRODWARN HIGLINT HILT HISATZEN COASTZ SPARE STRAYLIGHT CLDICE COCCOLITH TURBIDW HISOLZEN SPARE LOWLW CHLFAIL NAVWARN ABSAER SPARE MAXAERITER MODGLINT CHLWARN ATMWARN SPARE SEAICE NAVFAIL FILTER SPARE5 BOWTIEDEL HIPOL PRODFAIL</flag_meanings>
 
 
-
+      mv seadas_10.0.0_mac_aarch64_installer.app/seadas_10.0.0_mac_aarch64_installer.sh  seadas_10.0.0_mac_aarch64_installer.app/seadas_10.0.0_mac_aarch64_installer
 
 
 No file chosen
