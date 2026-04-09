@@ -50,7 +50,7 @@ SeaDAS application image file is available here: [seadas_icon.icns](https://gith
 In a Finder window, left-click on the downloaded file '**seadas_icon.icns**' and with keyboard do '**control-C**' to copy it to the clipboard.
 
 ### 10. Paste SeaDAS Icon Image onto Application File
-Still in a Finder window, right-click on 'seadas_11.0.0_mac_aarch64_installer.app', then select "**Get Info**".  In the window which opens, at the top left, left-click on default icon.  Then do '**control-V**' to paste the SeaDAS icon.
+Still in a Finder window, right-click on the '**seadas_11.0.0_mac_aarch64_installer.app**' file, then select "**Get Info**".  In the window which opens, at the top left, left-click on default icon.  Then do '**control-V**' to paste the SeaDAS icon.
 
 <img width="389" height="97" alt="GetInfo" src="https://github.com/user-attachments/assets/5924ce2d-4751-4a04-bda3-a174effbf14f" />
 
