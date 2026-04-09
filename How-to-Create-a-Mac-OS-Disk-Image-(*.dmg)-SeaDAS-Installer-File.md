@@ -58,7 +58,12 @@ It should now look like this:
 
 <img width="385" height="91" alt="GetInfo2" src="https://github.com/user-attachments/assets/17ea46b0-f274-407c-9662-a877d66a7226" />
 
-### 11.0 Test the Disk Image File
+
+### 11.0 Create the Disk Image
+      hdiutil create -volname seadas_10.0.0_mac_aarch64_installer.app  -srcfolder .  -ov -format UDZO seadas_10.0.0_mac_aarch64_installer.dmg
+
+
+### 12.0 Test the Disk Image File
 The SeaDAS '.dmg' is now created.  Test the disk image installer file by double-clicking on it to make sure it works correctly.
 
 
