@@ -59,7 +59,7 @@ It should now look like this:
 <img width="385" height="91" alt="GetInfo2" src="https://github.com/user-attachments/assets/17ea46b0-f274-407c-9662-a877d66a7226" />
 
 
-### 11.0 Create the Disk Image
+### 11.0 Create the Disk Image '*.dmg' File
 In the terminal, still in the '**installer**' directory run:
 
       hdiutil create -volname seadas_10.0.0_mac_aarch64_installer.app  -srcfolder .  -ov -format UDZO seadas_10.0.0_mac_aarch64_installer.dmg
