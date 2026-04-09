@@ -60,6 +60,8 @@ It should now look like this:
 
 
 ### 11.0 Create the Disk Image
+In the terminal, still in the '**installer**' directory run:
+
       hdiutil create -volname seadas_10.0.0_mac_aarch64_installer.app  -srcfolder .  -ov -format UDZO seadas_10.0.0_mac_aarch64_installer.dmg
 
 
