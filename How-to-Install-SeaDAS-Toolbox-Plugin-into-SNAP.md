@@ -2,18 +2,27 @@
 These are instructions on how to download and install the latest SeaDAS Toolbox Plugin into SNAP.  This example will illustrate using SNAP version 13 and the SeaDAS-Toolbox version 11.0.0.
 
 ### 1. Download the SeaDAS-Toolbox Plugin
-Download the file 's**eadas-toolbox-plugin-11.0.0.zip**' which is located at [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code)
+1. * Download the file '**seadas-toolbox-plugin-11.0.0.zip**' which is located at [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code)
 
 ### 2. Unzip SeaDAS-Toolbox Plugin
-Unzip file 's**eadas-toolbox-plugin-11.0.0.zip**' by double-clicking on it.  A folder should then be generated called 'seadas-toolbox-plugin' which contains all the SeaDAS Toolbox '**.nbm**' files.
+1. * Unzip the file '**seadas-toolbox-plugin-11.0.0.zip**' by double-clicking on it.  A folder should then be generated called '**seadas-toolbox-plugin**' which contains all the **SeaDAS-Toolbox** '**.nbm**' files.  
 
-### 3. Open SNAP Plugins GUI
-Open SNAP GUI and go to Menu > Tools > Plugins.
+<img width="581" height="270" alt="SNAP-Plugin-Folder" src="https://github.com/user-attachments/assets/c3865cff-5986-4562-9b8c-e9faacb8a340" />
+
+
+### 3. Open SNAP and its Plugins GUI
+1. * Open SNAP GUI and go to Menu > Tools > Plugins.  The Plugins GUI will open.  
+2. * Go to the '**Downloaded**' Tab.  
+3. * If you have previously installed the **SeaDAS-Toolbox** plugins, they will show up listed here, in which case you will want to first '**Uninstall**' your existing **SeaDAS-Toolbox** plugins.  (For more on this, got to step 22 and then come back to this step.)
+3. * Click '**Add Plugin**'
 
 <img width="858" height="368" alt="SNAP-Plugin-Downloaded" src="https://github.com/user-attachments/assets/7d935989-1d57-4c04-93a4-a83dfb024b2c" />
 
 
+### 4. Select Plugin Files to Install
+1. * Select all the files which have names starting with '**seadas**'.
 
+<img width="550" height="383" alt="SNAP-Plugin-Add-Plugins" src="https://github.com/user-attachments/assets/9ab81d44-6be6-4a94-9548-4df7bf89fab5" />
 
 
 
