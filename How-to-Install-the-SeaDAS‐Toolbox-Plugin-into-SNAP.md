@@ -7,8 +7,8 @@ These are instructions on how to download and install the latest **SeaDAS-Toolbo
 ### 2. Unzip the SeaDAS-Toolbox Plugin
 1. * Unzip the downloaded file '**seadas-toolbox-11.0.0-plugin.zip**' by double-clicking on it.  A folder should then be generated called '**seadas-toolbox-plugin**' which contains all the **SeaDAS-Toolbox** '**.nbm**' files.  
 
+<img width="590" height="245" alt="SNAP-Plugin-Folder4" src="https://github.com/user-attachments/assets/ab05ec95-7e1f-499a-b786-db4a93416f8a" />
 
-<img width="711" height="267" alt="SNAP-Plugin-Folder2" src="https://github.com/user-attachments/assets/3bcd3fc3-7918-49ec-9e75-69ce413cc4c3" />
 
 
 ### 3. Open SNAP and its Plugins GUI
