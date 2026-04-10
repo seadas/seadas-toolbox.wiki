@@ -13,7 +13,7 @@ These are instructions on how to download and install the latest SeaDAS Toolbox 
 ### 3. Open SNAP and its Plugins GUI
 1. * Open SNAP GUI and go to Menu > Tools > Plugins.  The Plugins GUI will open.  
 2. * Go to the '**Downloaded**' Tab.  
-3. * If you have previously installed the **SeaDAS-Toolbox** plugins, they will show up listed here, in which case you will want to first '**Uninstall**' your existing **SeaDAS-Toolbox** plugins.  (For more on this, got to step 22 and then come back to this step.)
+3. * If you have previously installed the **SeaDAS-Toolbox** plugins, they will show up listed here, in which case you will want to first '**Uninstall**' your existing **SeaDAS-Toolbox** plugins.  (For more on this, got to step 9 and then come back to this step.)
 3. * Click '**Add Plugin**'
 
 <img width="858" height="368" alt="SNAP-Plugin-Downloaded" src="https://github.com/user-attachments/assets/7d935989-1d57-4c04-93a4-a83dfb024b2c" />
@@ -43,5 +43,20 @@ These are instructions on how to download and install the latest SeaDAS Toolbox 
 1. * Select '**Finish**'.  Then your SNAP application will be restarted.
 
 <img width="530" height="477" alt="SNAP-Plugin-Install3" src="https://github.com/user-attachments/assets/838b2442-68fb-4107-8035-b54f3b221e3c" />
+
+### 8. Reopen SNAP and Check For SeaDAS Toolbox Plugin
+
+1. * With the SeaDAS Toolbox Plugin installed your SNAP menu bar should now contain '**SeaDAS-Toolbox**'.
+
+
+<img width="704" height="36" alt="SNAP-Plugin-Menu" src="https://github.com/user-attachments/assets/2f5d5d48-320f-431b-ac34-3b384da27bc1" />
+
+### 9. To Uninstall SeaDAS Toolbox Plugin
+
+1. * Open SNAP GUI and go to Menu > Tools > Plugins.  The Plugins GUI will open.  
+2. * Go to the '**Installed**' Tab. 
+3. * Click '**Install**'
+
+<img width="842" height="418" alt="SNAP-Plugin-Uninstall" src="https://github.com/user-attachments/assets/5b8d14fd-9f87-4ee4-9dcc-11a1d67d4990" />
 
 
