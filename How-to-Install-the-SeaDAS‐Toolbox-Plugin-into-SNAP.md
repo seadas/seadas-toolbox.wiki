@@ -4,7 +4,7 @@ These are instructions on how to download and install the latest **SeaDAS-Toolbo
 ### 1. Download the SeaDAS-Toolbox Plugin
 1. * Download the file '**seadas-toolbox-plugin-11.0.0.zip**' which is located at [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code)
 
-### 2. Unzip SeaDAS-Toolbox Plugin
+### 2. Unzip the SeaDAS-Toolbox Plugin
 1. * Unzip the downloaded file '**seadas-toolbox-plugin-11.0.0.zip**' by double-clicking on it.  A folder should then be generated called '**seadas-toolbox-plugin**' which contains all the **SeaDAS-Toolbox** '**.nbm**' files.  
 
 <img width="581" height="270" alt="SNAP-Plugin-Folder" src="https://github.com/user-attachments/assets/c3865cff-5986-4562-9b8c-e9faacb8a340" />
