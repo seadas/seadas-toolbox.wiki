@@ -22,10 +22,16 @@ These are instructions on how to download and install the latest **SeaDAS-Toolbo
 
 ### 4. Select SeaDAS-Toolbox Plugin Files to Install
 1. * Select all the files which have names starting with '**seadas**'.
-2. * Select '**Open**'.
+2. * Click '**Open**'.
 
 <img width="536" height="428" alt="SNAP-Plugin-Step4" src="https://github.com/user-attachments/assets/e7e33286-e120-4e04-9d6a-fe8c123cb3fd" />
 
+
+### 5. Install the SeaDAS-Toolbox Downloaded Plugin Files
+1. * Select the checkboxes for all the downloaded files which have names starting with '**seadas**'.
+2. * Click '**Install**'.
+
+<img width="891" height="460" alt="SeaDAS-Toolbox-Plugin-Step5" src="https://github.com/user-attachments/assets/c9ec356d-5c59-4d25-8f37-192084687dd3" />
 
 
 ### 5. Walk Through the Plugin Installer Wizard
