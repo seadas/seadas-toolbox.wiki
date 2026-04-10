@@ -15,7 +15,7 @@ These are instructions on how to download and install the latest **SeaDAS-Toolbo
 1. * Open the **SNAP GUI** and go to '**Menu > Tools > Plugins**'.  The **Plugins GUI** will open.  
 2. * Go to the '**Downloaded**' Tab.  
 3. * If you have previously installed the **SeaDAS-Toolbox Plugin**, they will show up listed here, in which case you will want to first '**Uninstall**' your existing **SeaDAS-Toolbox Plugin**.  (For more on this, got to **Step 9** in this tutorial and then return back to this step.)
-3. * Click '**Add Plugin**'
+3. * Click '**Add Plugins**'
 
 <img width="858" height="368" alt="SNAP-Plugin-Downloaded" src="https://github.com/user-attachments/assets/7d935989-1d57-4c04-93a4-a83dfb024b2c" />
 
