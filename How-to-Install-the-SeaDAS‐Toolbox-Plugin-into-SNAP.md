@@ -2,12 +2,13 @@
 These are instructions on how to download and install the latest **SeaDAS-Toolbox Plugin** into **SNAP**.  This example will illustrate using **SNAP** version **13.0.0** and the **SeaDAS-Toolbox Plugin** version **11.0.0**
 
 ### 1. Download the SeaDAS-Toolbox Plugin
-1. * Download the file '**seadas-toolbox-plugin-11.0.0.zip**' which is located at [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code)
+1. * Download the file '**seadas-toolbox-11.0.0-plugin.zip**' which is located at [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code)
 
 ### 2. Unzip the SeaDAS-Toolbox Plugin
-1. * Unzip the downloaded file '**seadas-toolbox-plugin-11.0.0.zip**' by double-clicking on it.  A folder should then be generated called '**seadas-toolbox-plugin**' which contains all the **SeaDAS-Toolbox** '**.nbm**' files.  
+1. * Unzip the downloaded file '**seadas-toolbox-11.0.0-plugin.zip**' by double-clicking on it.  A folder should then be generated called '**seadas-toolbox-plugin**' which contains all the **SeaDAS-Toolbox** '**.nbm**' files.  
 
-<img width="581" height="270" alt="SNAP-Plugin-Folder" src="https://github.com/user-attachments/assets/c3865cff-5986-4562-9b8c-e9faacb8a340" />
+
+<img width="711" height="267" alt="SNAP-Plugin-Folder2" src="https://github.com/user-attachments/assets/3bcd3fc3-7918-49ec-9e75-69ce413cc4c3" />
 
 
 ### 3. Open SNAP and its Plugins GUI
@@ -23,7 +24,8 @@ These are instructions on how to download and install the latest **SeaDAS-Toolbo
 1. * Select all the files which have names starting with '**seadas**'.
 2. * Select '**Open**'.
 
-<img width="550" height="383" alt="SNAP-Plugin-Add-Plugins" src="https://github.com/user-attachments/assets/9ab81d44-6be6-4a94-9548-4df7bf89fab5" />
+
+<img width="369" height="390" alt="SNAP-Plugin-Install1a" src="https://github.com/user-attachments/assets/b3327149-6023-46ab-9c15-737d681bc674" />
 
 
 ### 5. Walk Through the Plugin Installer Wizard
