@@ -24,8 +24,8 @@ These are instructions on how to download and install the latest **SeaDAS-Toolbo
 1. * Select all the files which have names starting with '**seadas**'.
 2. * Select '**Open**'.
 
+<img width="536" height="428" alt="SNAP-Plugin-Step4" src="https://github.com/user-attachments/assets/e7e33286-e120-4e04-9d6a-fe8c123cb3fd" />
 
-<img width="369" height="390" alt="SNAP-Plugin-Install1a" src="https://github.com/user-attachments/assets/b3327149-6023-46ab-9c15-737d681bc674" />
 
 
 ### 5. Walk Through the Plugin Installer Wizard
@@ -55,10 +55,12 @@ These are instructions on how to download and install the latest **SeaDAS-Toolbo
 
 ### 9. To Uninstall Existing SeaDAS-Toolbox Plugin
 
-1. * Open SNAP GUI and go to Menu > Tools > Plugins.  The Plugins GUI will open.  
-2. * Go to the '**Installed**' Tab. 
+1. * Open SNAP GUI and go to Menu > Tools > Plugins.  The Plugins GUI will open.   
+2. * Go to the '**Installed**' Tab.  Here we see an older version **10.0.0** of **SeaDAS Toolbox Plugin** is installed.  
 3. * Select all the files which have names starting with '**seadas**'.
 4. * Click '**Uninstall**'
+5. * In the next Wizard Uninstaller window click '**Uninstall**'.
+6. * In the final Wizard Uninstaller window select '**Restart Now**' and click '**Finish**'.
 
 <img width="842" height="418" alt="SNAP-Plugin-Uninstall" src="https://github.com/user-attachments/assets/5b8d14fd-9f87-4ee4-9dcc-11a1d67d4990" />
 
