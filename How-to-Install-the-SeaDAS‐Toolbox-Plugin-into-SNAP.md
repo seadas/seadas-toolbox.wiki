@@ -31,26 +31,26 @@ These are instructions on how to download and install the latest **SeaDAS-Toolbo
 1. * Select the checkboxes for all the downloaded files which have names starting with '**seadas**'.
 2. * Click '**Install**'.
 
-<img width="891" height="460" alt="SeaDAS-Toolbox-Plugin-Step5" src="https://github.com/user-attachments/assets/c9ec356d-5c59-4d25-8f37-192084687dd3" />
-
+<img width="648" height="376" alt="SeaDAS-Toolbox-Plugin-Step5" src="https://github.com/user-attachments/assets/ade8e82c-002a-40db-b584-97446f1e32fc" />
 
 ### 6. Walk Through the Plugin Installer Wizard
 
 1. * Select '**Next**'.
-<img width="480" height="425" alt="SNAP-Plugin-Install1" src="https://github.com/user-attachments/assets/286ec799-9a0d-4c99-84ac-25f739de6620" />
+
+<img width="509" height="371" alt="SeaDAS-Toolbox-Plugin-Step6" src="https://github.com/user-attachments/assets/f6f4b92e-4421-4665-93d1-6a3eca5a92a3" />
 
 
 ### 7. Walk Through the Plugin Installer Wizard
 
 1. * Accept and Select '**Install**'.
 
-<img width="530" height="477" alt="SNAP-Plugin-Install2" src="https://github.com/user-attachments/assets/bed5ff70-411b-4875-8b19-fdb433af2948" />
+<img width="530" height="477" alt="SeaDAS-Toolbox-Plugin-Step7" src="https://github.com/user-attachments/assets/a0eeacf5-d019-4b91-9f9d-d58074d8ac6d" />
 
 ### 8. Walk Through the Plugin Installer Wizard
 
 1. * Select '**Finish**'.  Then your SNAP application will be restarted.
 
-<img width="530" height="477" alt="SNAP-Plugin-Install3" src="https://github.com/user-attachments/assets/838b2442-68fb-4107-8035-b54f3b221e3c" />
+<img width="530" height="483" alt="SeaDAS-Toolbox-Plugin-Step8" src="https://github.com/user-attachments/assets/7ca2ea79-4e81-4fdd-a83a-391eec51b1b2" />
 
 ### 9. Reopen SNAP and Check For the SeaDAS-Toolbox Plugin
 
@@ -63,7 +63,7 @@ These are instructions on how to download and install the latest **SeaDAS-Toolbo
 
 1. * Open SNAP GUI and go to Menu > Tools > Plugins.  The Plugins GUI will open.   
 2. * Go to the '**Installed**' Tab.  Here we see an older version **10.0.0** of **SeaDAS Toolbox Plugin** is installed.  
-3. * Select all the files which have names starting with '**seadas**'.
+3. * Select the checkboxes for all the downloaded files which have names starting with '**seadas**'.
 4. * Click '**Uninstall**'
 5. * In the next Wizard Uninstaller window click '**Uninstall**'.
 6. * In the final Wizard Uninstaller window select '**Restart Now**' and click '**Finish**'.
