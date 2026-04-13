@@ -6,6 +6,8 @@
 
 
 > SeaDAS Web: [https://www.earthdata.nasa.gov/data/tools/seadas](https://www.earthdata.nasa.gov/data/tools/seadas)
+> SeaDAS Web: [https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W)
+https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W
 
 
 <a name="Contents"></a>
