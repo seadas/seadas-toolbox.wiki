@@ -23,7 +23,7 @@ Expected output:
 
 Download the installer for your platform from:
 
-➡️ https://oceancolor.gsfc.nasa.gov/fileshare/aynur_abdurazik/
+➡️ https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code
 
 
 <p data-start="1105" data-end="1131">Available installer files:</p>
