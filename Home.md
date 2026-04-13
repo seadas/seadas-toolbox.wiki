@@ -4,9 +4,9 @@
 
 # Contents
 
-[Installation](#Installation)
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> [Installation](#Installation)
 
-[OCSSW Cookbook](#OCSSW_Cookbook)
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> [OCSSW Cookbook](#OCSSW_Cookbook)
 
 
 (… more content…)
@@ -24,7 +24,7 @@
 
 <a name="Installation"></a>
 
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Installation
+## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Installation 
 
 * [How to Install the SeaDAS Toolbox into SNAP](https://github.com/seadas/seadas-toolbox/wiki/How-to-Install-the-SeaDAS%E2%80%90Toolbox-Plugin-into-SNAP) 
 SeaDAS Toolbox can be added directly to SNAP as a plugin.
