@@ -1,5 +1,5 @@
 
-These are instructions on how to download and install the latest **SeaDAS-Toolbox Plugin** into **SNAP**.  This example will illustrate using **SNAP** version **13.0.0** and the **SeaDAS-Toolbox Plugin** version **11.0.0**
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  These are instructions on how to download and install the latest **SeaDAS-Toolbox Plugin** into **SNAP**.  This example will illustrate using **SNAP** version **13.0.0** and the **SeaDAS-Toolbox Plugin** version **11.0.0**
 
 ### 1. Download the SeaDAS-Toolbox Plugin
 1. * Download the file '**seadas-toolbox-11.0.0-plugin.zip**' which is located at [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code)
