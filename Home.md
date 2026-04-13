@@ -6,8 +6,13 @@
 
 
 > SeaDAS Web: [https://www.earthdata.nasa.gov/data/tools/seadas](https://www.earthdata.nasa.gov/data/tools/seadas)
-> SeaDAS Web: [https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W)
-https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W
+
+> Video Tutorials: [https://www.youtube.com](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W)
+
+> Ocean Color Forum [https://forum.earthdata.nasa.gov](https://forum.earthdata.nasa.gov/viewforum.php?f=7&&DAAC=&Discipline=&Projects=&ServicesUsage=85&keywords=&author=&startDate=&endDate=&bestAnswer=&noReplies=&tagMatch=any&searchWithin=&modClaim=)
+
+
+
 
 
 <a name="Contents"></a>
