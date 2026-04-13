@@ -2,14 +2,15 @@
 <img width="800" height="478" alt="SeaDAS_Banner_integrated_nosat3" src="https://github.com/user-attachments/assets/74a80ad2-2245-4b4c-b527-4ce15d0ebecf" />
 
 
-#### Tutorials on using the NASA SeaDAS software application and its science processors.
+#### This wiki contains tutorials on using the NASA SeaDAS software application and its science processors.
 
 
-> SeaDAS Web: [https://www.earthdata.nasa.gov/data/tools/seadas](https://www.earthdata.nasa.gov/data/tools/seadas)
+Useful Links:
+* SeaDAS Web: [https://www.earthdata.nasa.gov/data/tools/seadas](https://www.earthdata.nasa.gov/data/tools/seadas)
 
-> Video Tutorials: [https://www.youtube.com](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W)
+* Video Tutorials: [https://www.youtube.com](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W)
 
-> Ocean Color Forum [https://forum.earthdata.nasa.gov](https://forum.earthdata.nasa.gov/viewforum.php?f=7&&DAAC=&Discipline=&Projects=&ServicesUsage=85&keywords=&author=&startDate=&endDate=&bestAnswer=&noReplies=&tagMatch=any&searchWithin=&modClaim=)
+* Ocean Color Forum [https://forum.earthdata.nasa.gov](https://forum.earthdata.nasa.gov/viewforum.php?f=7&&DAAC=&Discipline=&Projects=&ServicesUsage=85&keywords=&author=&startDate=&endDate=&bestAnswer=&noReplies=&tagMatch=any&searchWithin=&modClaim=)
 
 
 
