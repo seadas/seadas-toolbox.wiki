@@ -7,8 +7,6 @@
 
 
 
-***
-
 
 <a name="Contents"></a>
 ## SeaDAS Tutorials Contents
