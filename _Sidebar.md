@@ -1,4 +1,4 @@
-<img width="800" height="478" alt="SeaDAS_Banner_integrated_nosat3" src="https://github.com/user-attachments/assets/74a80ad2-2245-4b4c-b527-4ce15d0ebecf" />
+
 
 ## SeaDAS Tutorials Contents
 
