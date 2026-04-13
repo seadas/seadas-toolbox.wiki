@@ -11,7 +11,7 @@ For instructions on subsequent installation of the OCSSW science processors clic
 * `{version}` = the SeaDAS Platform version number.  
   * Example: `11.0.0`
 * `{SEADAS_HOME}` = the full directory path where SeaDAS is installed.  
-  * Example: `/Users/jdoe/Applications/seadas-10.0.0`
+  * Example: `/Users/jdoe/Applications/seadas-11.0.0`
 
 ---
 ### For Windows Users
