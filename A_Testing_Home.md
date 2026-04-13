@@ -55,7 +55,7 @@
 
 ## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Earthdata Cloud Tools
 
-* [Earthdata Cloud: Save a Custom Region](https://github.com/seadas/seadas-toolbox/wiki/Earthdata-Search:-Save-a-Custom-Region) `(… more content…)`
+* [Save a Custom Region](https://github.com/seadas/seadas-toolbox/wiki/Earthdata-Search:-Save-a-Custom-Region) `This tutorial demonstrates how to save your own custom region which is selectable within the Earthdata Cloud Browser.`
 
 
 * [How to do something else](https://github.com/seadas/seadas-toolbox/wiki/How-to-Install-the-SeaDAS%E2%80%90Toolbox-Plugin-into-SNAP) `(… more content…)`
