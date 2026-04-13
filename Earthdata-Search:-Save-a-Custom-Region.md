@@ -10,6 +10,8 @@ Note May 19, 2025 is a good scene for PACE OCI
 
 <img width="759" height="284" alt="GreenlandNorway" src="https://github.com/user-attachments/assets/07c0bf07-c870-4e46-bf04-1f362a3076fc" />
 
+<img width="821" height="348" alt="GreenlandNorwayGUI" src="https://github.com/user-attachments/assets/658f0f0e-2aa4-492d-aca8-bddff600456e" />
+
 The bounding box will be:
 * North 70.0°N
 * South 60.0°N
