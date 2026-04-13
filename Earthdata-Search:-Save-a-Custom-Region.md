@@ -6,8 +6,9 @@ This tutorial will demonstrate how to create and save your own custom region whi
 
 Note May 19, 2025 is a good scene for PACE OCI
 
-## Demo Objective: 
-Create a Custom User Region which Spans Arctic Circle from Iceland to Norway
+***
+
+### Demo Objective: Create a Custom User Region which Spans Arctic Circle from Iceland to Norway
 
 <img width="759" height="284" alt="GreenlandNorway" src="https://github.com/user-attachments/assets/07c0bf07-c870-4e46-bf04-1f362a3076fc" />
 
