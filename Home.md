@@ -40,8 +40,8 @@
 SeaDAS Toolbox can be added directly to SNAP as a plugin.
 
 
-
-(… more content…)
+* [How to do something else](https://github.com/seadas/seadas-toolbox/wiki/How-to-Install-the-SeaDAS%E2%80%90Toolbox-Plugin-into-SNAP) 
+SeaDAS Toolbox can be added directly to SNAP as a plugin.`(… more content…)`
 
 (… more content…)
 
