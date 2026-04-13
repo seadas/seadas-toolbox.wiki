@@ -2,7 +2,7 @@
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  
 This tutorial will demonstrate how to create and save your own custom region which will then be selectable in th Region Selector of the Earthdata Cloud Browser.
 
-This tutorial is based on **SeaDAS** version **11.0.0**
+`This tutorial is based on SeaDAS 11.0.0`
 
 Note May 19, 2025 is a good scene for PACE OCI
 
