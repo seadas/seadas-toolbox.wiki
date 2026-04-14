@@ -71,7 +71,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 
 ## 3. Close and Reopen the Earthdata Cloud Data Browser
-Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
+
 
 1. Close and reopen the **Earthdata Cloud Browser GUI** and the '**User Regions**' selector will now be enabled in the GUI.
 
@@ -93,7 +93,7 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
 
 ## 5. Close and Reopen the Earthdata Cloud Data Browser
-To re-initialize the 'User Regions' selector you will need to close and reopen the **Earthdata Cloud Browser GUI**.
+1. To re-initialize the 'User Regions' selector you will need to close and reopen the **Earthdata Cloud Browser GUI**.
 
 
 * &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
