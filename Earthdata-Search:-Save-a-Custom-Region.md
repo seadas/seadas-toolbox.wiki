@@ -60,7 +60,11 @@ To open preferences select:
 
 2. Check the box 'Include 'User Regions' selector'.
 3. Click 'OK'
-4. Close and reopen the Earthdata Cloud Browser GUI and the 'User Regions' selector will now be enabled in the GUI.
+
+### 3. Close and Reopen the Earthdata Cloud Data Browser
+Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
+
+1. Close and reopen the Earthdata Cloud Browser GUI and the 'User Regions' selector will now be enabled in the GUI.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
