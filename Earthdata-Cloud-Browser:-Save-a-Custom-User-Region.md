@@ -9,7 +9,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 ***
 
-# Specific Objectives of this Demo: 
+# _Specific Objectives of this Demo: _
 
 * Create a selectable region which spans the Arctic Circle from Iceland to Norway.
     * In the **Earthdata Cloud Browser GUI** the region '**Arctic Circle: Iceland-Norway**' will be available as a selectable region entry in the '**User Regions**' selector.  
