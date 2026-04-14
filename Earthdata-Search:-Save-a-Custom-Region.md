@@ -20,7 +20,7 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 
 
-* <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
+* &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
 
 
 
