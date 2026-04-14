@@ -18,10 +18,12 @@ Note May 19, 2025 is a good scene for PACE OCI
     * East 10.0°E
 
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="759" height="284" alt="GreenlandNorway" src="https://github.com/user-attachments/assets/07c0bf07-c870-4e46-bf04-1f362a3076fc" />
 
 * In the GUI (see below) the region "**Arctic Circle: Iceland-Norway**" will be available as a selectable region in the 'User Regions' selector.  When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="821" height="348" alt="GreenlandNorwayGUI" src="https://github.com/user-attachments/assets/658f0f0e-2aa4-492d-aca8-bddff600456e" />
 
 
@@ -34,5 +36,23 @@ Note May 19, 2025 is a good scene for PACE OCI
 
 ***
 
-### 1. Download the SeaDAS-Toolbox Plugin
-1. * Download the file '**seadas-toolbox-11.0.0-plugin.zip**' which is located at [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code)
+### 1. Open the Earthdata Cloud Data Browser
+Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
+
+
+
+### 2. Enable the User Region Selector
+1. If the selector '****User Regions****' does not appear in the GUI, you can add it by going to the Preferences.
+Open preferences select:
+
+* (Mac, Linux): Menu>SeaDAS>Settings>Seadas-Toolbox>Earthdata-Cloud
+* (Windows): Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
+
+
+2. Check the box 'Include 'User Regions' selector'.
+3. Click 'OK'
+4. Close and reopen the Earthdata Cloud Browser GUI and the 'User Regions' selector will now be enabled in the GUI.
+
