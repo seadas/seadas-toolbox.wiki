@@ -51,10 +51,10 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 ### 2. Add the User Regions Selector
 1. To add the selector '****User Regions****' to the GUI, go to the **Earthdata Cloud Preferences GUI**.
-Select:
 
-* (For Mac, Linux): Select '**Menu>SeaDAS>Settings>Seadas-Toolbox>Earthdata-Cloud**'.
-* (For Windows): Select '**Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud**'.
+
+    * (For Mac, Linux): Select '**Menu>SeaDAS>Settings>Seadas-Toolbox>Earthdata-Cloud**'.
+    * (For Windows): Select '**Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud**'.
 
 
 2. Check the box '**Include 'User Regions' selector**'.
