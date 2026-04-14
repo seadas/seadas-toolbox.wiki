@@ -42,7 +42,9 @@ Note May 19, 2025 is a good scene for PACE OCI
 Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="825" height="376" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/607e61b8-4e38-4ad4-9e9d-1c707c4a6953" />
+<img width="824" height="326" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/e98a992f-354f-44e2-83e8-eb71408c0e7b" />
+
+
 
 
 ### 2. Enable the User Region Selector
@@ -59,4 +61,9 @@ Open preferences select:
 2. Check the box 'Include 'User Regions' selector'.
 3. Click 'OK'
 4. Close and reopen the Earthdata Cloud Browser GUI and the 'User Regions' selector will now be enabled in the GUI.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
+
+
 
