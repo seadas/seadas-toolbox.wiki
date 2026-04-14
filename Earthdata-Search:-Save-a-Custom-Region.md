@@ -1,5 +1,7 @@
 
-#### <img width="32" height="32" alt="icon_32x32" src="https://github.com/user-attachments/assets/04c4d367-63d0-4e45-bb0f-1d97a3f66efc" /> This tutorial demonstrates how to create and save your own custom user region which will be selectable in the Region Selector of the Earthdata Cloud Browser.  
+#### <img width="32" height="32" alt="icon_32x32" src="https://github.com/user-attachments/assets/04c4d367-63d0-4e45-bb0f-1d97a3f66efc" /> 
+
+This tutorial demonstrates how to create and save your own custom user region which will be selectable in the Region Selector of the Earthdata Cloud Browser.  
 
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This tutorial demonstrates how to create and save your own custom user region which will be selectable in the Region Selector of the Earthdata Cloud Browser.  
 
