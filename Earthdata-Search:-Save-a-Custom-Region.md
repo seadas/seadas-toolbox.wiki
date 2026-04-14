@@ -4,11 +4,10 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 `This tutorial is based on SeaDAS 11.0.0`
 
-Note May 19, 2025 is a good scene for PACE OCI
 
 ***
 
-### Specific Objectives of the Demo: 
+### Specific Objectives of this Demo: 
 
 * Create a selectable region which spans the Arctic Circle from Iceland to Norway.
 * The specific bounds for this region will be:
@@ -31,8 +30,6 @@ Note May 19, 2025 is a good scene for PACE OCI
 
 
 
-70.0°N, 60.0°N, 25.0°W, 10.0°E
-
 
 ***
 
@@ -47,7 +44,7 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
 
 
-### 2. Enable the User Region Selector
+### 2. Enable the User Regions Selector
 1. If the selector '****User Regions****' does not appear in the GUI, you can add it by going to the Preferences.
 To open preferences select:
 
@@ -65,5 +62,12 @@ To open preferences select:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
 
+***
+
+
+
+70.0°N, 60.0°N, 25.0°W, 10.0°E
+
+Note May 19, 2025 is a good scene for PACE OCI
 
 
