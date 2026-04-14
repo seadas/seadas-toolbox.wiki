@@ -71,7 +71,7 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
 
 ### 4. Add the New Region to the 'User Regions' Selector
-1. There is no GUI editor for adding and removing entries for the '**User Regions**' selector.  But this can be done manually by editing  the following file: '****~/.seadas/auxdata/regions/user_regions.txt****'.  Open this file with any text editor, but make sure that your editor doesn't add any extra formatting to the file.  It needs to remain a **plain text** file.
+1. There is no GUI editor for adding and removing entries for the '**User Regions**' selector.  But this can be done manually by editing  the following file: '****~/.seadas/auxdata/regions/user_regions.txt****'. 
 
 2. Add the following line to the file:
 ``Arctic Circle: Iceland-Norway = 70.0°N, 60.0°N, 25.0°W, 10.0°E``
@@ -80,7 +80,7 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
     * The coordinates can be space and/or comma delimited.
 
 
-3. Save the file.  Make sure that your editor doesn't add any extra formatting to the file.  It needs to remain a plain text file.
+3. Save the file.  Make sure that your editor doesn't add any extra formatting to the file.  It needs to remain a **plain text** file.
 
 
 ### 5. Close and Reopen the Earthdata Cloud Data Browser
