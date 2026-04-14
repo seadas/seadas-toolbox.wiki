@@ -57,11 +57,12 @@ Select:
 * (For Windows): Select '**Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud**'.
 
 
+2. Check the box '**Include 'User Regions' selector**'.
+3. Click '**OK**'
+
 * &nbsp; <img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
 
 
-2. Check the box '**Include 'User Regions' selector**'.
-3. Click '**OK**'
 
 ### 3. Close and Reopen the Earthdata Cloud Data Browser
 Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
