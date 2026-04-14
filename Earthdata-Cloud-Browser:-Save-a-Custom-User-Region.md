@@ -1,6 +1,6 @@
 
 
-This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />> tutorial demonstrates how to create and save your own custom user region which will be selectable in the '**User Regions**' selector of the **Earthdata Cloud Browser GUI**.  
+This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> tutorial demonstrates how to create and save your own custom user region which will be selectable in the '**User Regions**' selector of the **Earthdata Cloud Browser GUI**.  
 
 
 * This tutorial is based on `SeaDAS 11.0.0`
@@ -52,8 +52,7 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />
-Step 2. Add the User Regions Selector
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 2. Add the User Regions Selector
 1. To add the selector '****User Regions****' to the GUI, go to the **Earthdata Cloud Preferences GUI**.
 
 
@@ -68,8 +67,7 @@ Step 2. Add the User Regions Selector
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />
-Step 3. Close and Reopen the Earthdata Cloud Data Browser
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3. Close and Reopen the Earthdata Cloud Data Browser
 
 
 1. Close and reopen the **Earthdata Cloud Browser GUI** and the '**User Regions**' selector will now be enabled in the GUI.
@@ -78,8 +76,7 @@ Step 3. Close and Reopen the Earthdata Cloud Data Browser
 * <img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />
-Step 4. Add the New Region to the 'User Regions' Selector
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 4. Add the New Region to the 'User Regions' Selector
 1. There is no GUI editor for adding and removing entries for the '**User Regions**' selector.  But this can be done manually by editing  the following file: '****~/.seadas/auxdata/regions/user_regions.txt****'. 
 
 2. Add the following line to the file:
@@ -92,8 +89,7 @@ Step 4. Add the New Region to the 'User Regions' Selector
 3. Save the file.  Make sure that your editor doesn't add any extra formatting to the file.  It needs to remain a **plain text** file.
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />
-Step 5. Close and Reopen the Earthdata Cloud Data Browser
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 5. Close and Reopen the Earthdata Cloud Data Browser
 1. To re-initialize the 'User Regions' selector you will need to close and reopen the **Earthdata Cloud Browser GUI**.
 
 
