@@ -45,7 +45,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 
 
-## 1. Open the Earthdata Cloud Data Browser
+## Step 1. Open the Earthdata Cloud Data Browser
 1. Select '****Menu > Earthdata-Cloud > OB_CLOUD Data Browser****'.
 
 2. If the selector '****User Regions****' does not appear in the **Earthdata Cloud GUI**, go to **Step 2** otherwise skip ahead to **Step 4**.
@@ -55,7 +55,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 
 
-## 2. Add the User Regions Selector
+## Step 2. Add the User Regions Selector
 1. To add the selector '****User Regions****' to the GUI, go to the **Earthdata Cloud Preferences GUI**.
 
 
