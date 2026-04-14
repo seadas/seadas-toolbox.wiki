@@ -41,7 +41,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 ## Demo: 
 
-***
+
 
 ## 1. Open the Earthdata Cloud Data Browser
 1. Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
