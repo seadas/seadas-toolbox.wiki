@@ -10,7 +10,7 @@ This tutorial demonstrates how to create and save your own custom user region wh
 ### Specific Objectives of this Demo: 
 
 * Create a selectable region which spans the Arctic Circle from Iceland to Norway.
-    * In the **Earthdata Cloud Browser GUI** the region '**Arctic Circle: Iceland-Norway**' will be available as a selectable region in the 'User Regions' selector.  
+    * In the **Earthdata Cloud Browser GUI** the region '**Arctic Circle: Iceland-Norway**' will be available as a selectable region entry in the '**User Regions**' selector.  
     * When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 * The specific bounds for this custom user region are:
     * North 70.0°N
