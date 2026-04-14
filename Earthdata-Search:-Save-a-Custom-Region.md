@@ -45,12 +45,12 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="824" height="326" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/e98a992f-354f-44e2-83e8-eb71408c0e7b" />
 
-
+If the selector '****User Regions****' does not appear in the GUI, go to Step 2 otherwise skip go to Step 4.
 
 
 ### 2. Enable the User Regions Selector
-1. If the selector '****User Regions****' does not appear in the GUI, you can add it by going to the Preferences.
-To open preferences select:
+1. To add the selector '****User Regions****' to the GUI, go to the Preferences for Earthdata Cloud.
+Select:
 
 * (Mac, Linux): Menu>SeaDAS>Settings>Seadas-Toolbox>Earthdata-Cloud
 * (Windows): Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud
