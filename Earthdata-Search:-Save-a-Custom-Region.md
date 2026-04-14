@@ -24,7 +24,7 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+* &nbsp; 
 <img width="759" height="284" alt="GreenlandNorway" src="https://github.com/user-attachments/assets/07c0bf07-c870-4e46-bf04-1f362a3076fc" />
 
 
@@ -42,7 +42,7 @@ This tutorial demonstrates how to create and save your own custom user region wh
 ### 1. Open the Earthdata Cloud Data Browser
 1. Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
-* &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width="824" height="326" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/e98a992f-354f-44e2-83e8-eb71408c0e7b" />
+* &nbsp; <img width="824" height="326" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/e98a992f-354f-44e2-83e8-eb71408c0e7b" />
 
 2. If the selector '****User Regions****' does not appear in the GUI, go to Step 2 otherwise skip ahead to Step 4.
 
@@ -54,8 +54,7 @@ Select:
 * (Mac, Linux): **Menu>SeaDAS>Settings>Seadas-Toolbox>Earthdata-Cloud**
 * (Windows): **Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
+* &nbsp; <img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
 
 
 2. Check the box '**Include 'User Regions' selector**'.
@@ -66,8 +65,8 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
 1. Close and reopen the **Earthdata Cloud Browser GUI** and the '**User Regions**' selector will now be enabled in the GUI.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
+
+* &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
 
 
 ### 4. Add the New Region to the 'User Regions' Selector
@@ -82,8 +81,8 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 ### 3. Close and Reopen the Earthdata Cloud Data Browser
 To re-initialize the 'User Regions' selector you will need to close and reopen the **Earthdata Cloud Browser GUI**.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
+
+* &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
 
 
 
