@@ -76,6 +76,10 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 2. Add the following line to the file:
 ``Arctic Circle: Iceland-Norway = 70.0°N, 60.0°N, 25.0°W, 10.0°E``
 
+    * The formatting is: `Name = North  South  West  East` 
+    * The coordinates can be space and/or comma delimited.
+
+
 3. Save the file.  Make sure that your editor doesn't add any extra formatting to the file.  It needs to remain a plain text file.
 
 
