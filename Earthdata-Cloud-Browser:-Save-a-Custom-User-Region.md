@@ -14,7 +14,8 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 * Create a selectable region which spans the Arctic Circle from Iceland to Norway.
     * In the **Earthdata Cloud Browser GUI** the region '**Arctic Circle: Iceland-Norway**' will be available as a selectable region entry in the '**User Regions**' selector.  
     * When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
-* The specific bounds for this custom user region are:
+* The specific bounds for this custom user region are: 
+
     * North = 70.0°N
     * South = 60.0°N
     * West = 25.0°W
@@ -24,6 +25,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 * &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
 
+<img width="500" height="187" alt="GreenlandNorway2" src="https://github.com/user-attachments/assets/5ce34c73-252c-410d-a31c-8af5c3855965" />
 
 
 &nbsp; 
