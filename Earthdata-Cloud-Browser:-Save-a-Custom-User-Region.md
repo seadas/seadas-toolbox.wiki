@@ -90,7 +90,7 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 3. Save the file.  Make sure that your editor doesn't add any extra formatting to the file.  It needs to remain a **plain text** file.
 
 
-### 5. Close and Reopen the Earthdata Cloud Data Browser
+## 5. Close and Reopen the Earthdata Cloud Data Browser
 To re-initialize the 'User Regions' selector you will need to close and reopen the **Earthdata Cloud Browser GUI**.
 
 
