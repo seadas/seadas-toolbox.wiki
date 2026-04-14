@@ -20,7 +20,8 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="821" height="348" alt="GreenlandNorwayGUI" src="https://github.com/user-attachments/assets/658f0f0e-2aa4-492d-aca8-bddff600456e" />
+<img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
+
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -68,6 +69,24 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
+
+
+### 4. Add the New Region to the 'User Regions' Selector
+1. There is no GUI editor for adding and removing entries for the 'User Regions' selector.  But this can be done manually by editing  the following file: '****~/.seadas/auxdata/regions/user_regions.txt****'.  Open this file with any text editor, but make sure that your editor doesn't add any extra formatting to the file.  It needs to remain a plain text file.
+
+2. Add the following line to the file:
+``Arctic Circle: Iceland-Norway = 70.0°N, 60.0°N, 25.0°W, 10.0°E``
+
+3. Save the file.  Make sure that your editor doesn't add any extra formatting to the file.  It needs to remain a plain text file.
+
+
+### 3. Close and Reopen the Earthdata Cloud Data Browser
+To re-initialize the 'User Regions' selector you will need to close and reopen the Earthdata Cloud Browser GUI.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
+
+
 
 ***
 
