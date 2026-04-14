@@ -13,10 +13,10 @@ This tutorial demonstrates how to create and save your own custom user region wh
     * In the **Earthdata Cloud Browser GUI** the region '**Arctic Circle: Iceland-Norway**' will be available as a selectable region entry in the '**User Regions**' selector.  
     * When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 * The specific bounds for this custom user region are:
-    * North 70.0°N
-    * South 60.0°N
-    * West 25.0°W
-    * East 10.0°E
+    * North = 70.0°N
+    * South = 60.0°N
+    * West = 25.0°W
+    * East = 10.0°E
 
 
 
@@ -53,8 +53,8 @@ This tutorial demonstrates how to create and save your own custom user region wh
 1. To add the selector '****User Regions****' to the GUI, go to the **Earthdata Cloud Preferences GUI**.
 Select:
 
-* (For Mac, Linux): Select **Menu>SeaDAS>Settings>Seadas-Toolbox>Earthdata-Cloud**
-* (For Windows): Select **Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud**
+* (For Mac, Linux): Select '**Menu>SeaDAS>Settings>Seadas-Toolbox>Earthdata-Cloud**'.
+* (For Windows): Select '**Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud**'.
 
 
 * &nbsp; <img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
