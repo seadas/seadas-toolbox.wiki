@@ -37,9 +37,9 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 ***
 
-### Demo: 
+## Demo: 
 
-### 1. Open the Earthdata Cloud Data Browser
+## 1. Open the Earthdata Cloud Data Browser
 1. Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
 2. If the selector '****User Regions****' does not appear in the GUI, go to **Step 2** otherwise skip ahead to **Step 4**.
@@ -49,7 +49,7 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 
 
-### 2. Add the User Regions Selector
+## 2. Add the User Regions Selector
 1. To add the selector '****User Regions****' to the GUI, go to the **Earthdata Cloud Preferences GUI**.
 
 
@@ -64,7 +64,7 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 
 
-### 3. Close and Reopen the Earthdata Cloud Data Browser
+## 3. Close and Reopen the Earthdata Cloud Data Browser
 Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
 1. Close and reopen the **Earthdata Cloud Browser GUI** and the '**User Regions**' selector will now be enabled in the GUI.
@@ -73,7 +73,7 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 * &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
 
 
-### 4. Add the New Region to the 'User Regions' Selector
+## 4. Add the New Region to the 'User Regions' Selector
 1. There is no GUI editor for adding and removing entries for the '**User Regions**' selector.  But this can be done manually by editing  the following file: '****~/.seadas/auxdata/regions/user_regions.txt****'. 
 
 2. Add the following line to the file:
