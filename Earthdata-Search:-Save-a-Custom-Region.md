@@ -49,7 +49,7 @@ Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
 ### 2. Enable the User Region Selector
 1. If the selector '****User Regions****' does not appear in the GUI, you can add it by going to the Preferences.
-Open preferences select:
+To open preferences select:
 
 * (Mac, Linux): Menu>SeaDAS>Settings>Seadas-Toolbox>Earthdata-Cloud
 * (Windows): Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud
