@@ -42,7 +42,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 
 
-## Step 1. Open the Earthdata Cloud Data Browser
+### Step 1. Open the Earthdata Cloud Data Browser
 1. Select '****Menu > Earthdata-Cloud > OB_CLOUD Data Browser****'.
 
 2. If the selector '****User Regions****' does not appear in the **Earthdata Cloud GUI**, go to **Step 2** otherwise skip ahead to **Step 4**.
@@ -52,7 +52,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 
 
-## Step 2. Add the User Regions Selector
+### Step 2. Add the User Regions Selector
 1. To add the selector '****User Regions****' to the GUI, go to the **Earthdata Cloud Preferences GUI**.
 
 
@@ -67,7 +67,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 
 
-## Step 3. Close and Reopen the Earthdata Cloud Data Browser
+### Step 3. Close and Reopen the Earthdata Cloud Data Browser
 
 
 1. Close and reopen the **Earthdata Cloud Browser GUI** and the '**User Regions**' selector will now be enabled in the GUI.
@@ -76,7 +76,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 * <img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
 
 
-## Step 4. Add the New Region to the 'User Regions' Selector
+### Step 4. Add the New Region to the 'User Regions' Selector
 1. There is no GUI editor for adding and removing entries for the '**User Regions**' selector.  But this can be done manually by editing  the following file: '****~/.seadas/auxdata/regions/user_regions.txt****'. 
 
 2. Add the following line to the file:
@@ -89,7 +89,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 3. Save the file.  Make sure that your editor doesn't add any extra formatting to the file.  It needs to remain a **plain text** file.
 
 
-## Step 5. Close and Reopen the Earthdata Cloud Data Browser
+### Step 5. Close and Reopen the Earthdata Cloud Data Browser
 1. To re-initialize the 'User Regions' selector you will need to close and reopen the **Earthdata Cloud Browser GUI**.
 
 
