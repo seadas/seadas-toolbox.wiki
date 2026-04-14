@@ -8,7 +8,7 @@ Note May 19, 2025 is a good scene for PACE OCI
 
 ***
 
-### Demo Specific Objective: 
+### Specific Objectives of the Demo: 
 
 * Create a selectable region which spans the Arctic Circle from Iceland to Norway.
 * The specific bounds for this region will be:
@@ -36,9 +36,13 @@ Note May 19, 2025 is a good scene for PACE OCI
 
 ***
 
+### Demo: 
+
 ### 1. Open the Earthdata Cloud Data Browser
 Select '****Menu>Earthdata-Cloud>OB_CLOUD Data Browser****'.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img width="825" height="376" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/607e61b8-4e38-4ad4-9e9d-1c707c4a6953" />
 
 
 ### 2. Enable the User Region Selector
