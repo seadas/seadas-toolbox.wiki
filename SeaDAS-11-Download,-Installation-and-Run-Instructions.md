@@ -2,7 +2,7 @@
 
 Instructions for the download, installation, and run of **SeaDAS 11**.  
 These instructions are platform specific.  
-For instructions on subsequent installation of the OCSSW science processors click [here.](https://seadas.gsfc.nasa.gov/help/ocssw)
+For instructions on subsequent installation of the OCSSW science processors click [here.](https://www.earthdata.nasa.gov/data/tools/seadas/build-seadas-science-processing-code)
 
 ---
 
