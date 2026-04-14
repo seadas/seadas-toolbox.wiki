@@ -20,11 +20,11 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 
 
-    * &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
+* &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
 
 
 
-* &nbsp; 
+&nbsp; 
 <img width="759" height="284" alt="GreenlandNorway" src="https://github.com/user-attachments/assets/07c0bf07-c870-4e46-bf04-1f362a3076fc" />
 
 
@@ -53,6 +53,7 @@ Select:
 
 * (Mac, Linux): **Menu>SeaDAS>Settings>Seadas-Toolbox>Earthdata-Cloud**
 * (Windows): **Menu>Tools>Options>Seadas-Toolbox>Earthdata-Cloud**
+
 
 * &nbsp; <img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
 
