@@ -47,7 +47,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 
 2. If the selector '****User Regions****' does not appear in the **Earthdata Cloud GUI**, go to **Step 2** otherwise skip ahead to **Step 4**.
 
-* &nbsp; <img width="824" height="326" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/e98a992f-354f-44e2-83e8-eb71408c0e7b" />
+* <img width="824" height="326" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/e98a992f-354f-44e2-83e8-eb71408c0e7b" />
 
 
 
@@ -73,7 +73,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 1. Close and reopen the **Earthdata Cloud Browser GUI** and the '**User Regions**' selector will now be enabled in the GUI.
 
 
-* &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
+* <img width="824" height="345" alt="Earthdata_Cloud_2b" src="https://github.com/user-attachments/assets/fc57e722-bc6c-4ed1-8a29-b4ef8ef0c47a" />
 
 
 ## Step 4. Add the New Region to the 'User Regions' Selector
