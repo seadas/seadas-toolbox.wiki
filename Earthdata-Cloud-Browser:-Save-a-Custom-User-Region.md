@@ -21,9 +21,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
     * West = 25.0°W
     * East = 10.0°E
 
-
-
-* &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
+<img width="50" height="52" alt="blank" src="https://github.com/user-attachments/assets/577bb2b3-93e7-4821-b7ec-27532fdc109b" /><img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
 
 <img width="500" height="187" alt="GreenlandNorway2" src="https://github.com/user-attachments/assets/5ce34c73-252c-410d-a31c-8af5c3855965" />
 
