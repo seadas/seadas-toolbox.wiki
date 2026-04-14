@@ -10,6 +10,8 @@ This tutorial demonstrates how to create and save your own custom user region wh
 ### Specific Objectives of this Demo: 
 
 * Create a selectable region which spans the Arctic Circle from Iceland to Norway.
+    * In the GUI (see below) the region "**Arctic Circle: Iceland-Norway**" will be available as a selectable region in the 'User Regions' selector.  
+    * When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 * The specific bounds for this region will be:
     * North 70.0°N
     * South 60.0°N
@@ -18,12 +20,13 @@ This tutorial demonstrates how to create and save your own custom user region wh
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="759" height="284" alt="GreenlandNorway" src="https://github.com/user-attachments/assets/07c0bf07-c870-4e46-bf04-1f362a3076fc" />
+<img width="821" height="348" alt="GreenlandNorwayGUI" src="https://github.com/user-attachments/assets/658f0f0e-2aa4-492d-aca8-bddff600456e" />
 
-* In the GUI (see below) the region "**Arctic Circle: Iceland-Norway**" will be available as a selectable region in the 'User Regions' selector.  When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="821" height="348" alt="GreenlandNorwayGUI" src="https://github.com/user-attachments/assets/658f0f0e-2aa4-492d-aca8-bddff600456e" />
+<img width="759" height="284" alt="GreenlandNorway" src="https://github.com/user-attachments/assets/07c0bf07-c870-4e46-bf04-1f362a3076fc" />
+
+
 
 
 
