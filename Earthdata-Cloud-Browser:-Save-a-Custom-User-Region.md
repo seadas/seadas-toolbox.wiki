@@ -21,13 +21,12 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
     * West = 25.0°W
     * East = 10.0°E
 
+    * <img width="500" height="187" alt="GreenlandNorway2" src="https://github.com/user-attachments/assets/5ce34c73-252c-410d-a31c-8af5c3855965" />
+
 * <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
 
-<img width="500" height="187" alt="GreenlandNorway2" src="https://github.com/user-attachments/assets/5ce34c73-252c-410d-a31c-8af5c3855965" />
 
 
-&nbsp; 
-<img width="759" height="284" alt="GreenlandNorway" src="https://github.com/user-attachments/assets/07c0bf07-c870-4e46-bf04-1f362a3076fc" />
 
 
 
@@ -64,7 +63,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 2. Check the box '**Include 'User Regions' selector**'.
 3. Click '**OK**'
 
-* &nbsp; <img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
+* <img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
 
 
 
@@ -94,7 +93,7 @@ This SeaDAS <img width="16" height="16" alt="icon_16x16" src="https://github.com
 1. To re-initialize the 'User Regions' selector you will need to close and reopen the **Earthdata Cloud Browser GUI**.
 
 
-* &nbsp; <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
+* <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
 
 
 
