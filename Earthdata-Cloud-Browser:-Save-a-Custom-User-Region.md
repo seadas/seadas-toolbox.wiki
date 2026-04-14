@@ -102,8 +102,7 @@ To re-initialize the 'User Regions' selector you will need to close and reopen t
 
 
 
-70.0°N, 60.0°N, 25.0°W, 10.0°E
 
-Note May 19, 2025 is a good scene for PACE OCI
+> Note May 19, 2025 is a good scene for PACE OCI
 
 
