@@ -1,5 +1,5 @@
 
-<img width="800" height="478" alt="SeaDAS_Banner_integrated_nosat3" src="https://github.com/user-attachments/assets/74a80ad2-2245-4b4c-b527-4ce15d0ebecf" />
+<img width="400" height="239" alt="SeaDAS_Banner_integrated_nosat3" src="https://github.com/user-attachments/assets/74a80ad2-2245-4b4c-b527-4ce15d0ebecf" />
 
 
 ##### This wiki contains tutorials on using the NASA SeaDAS software application and its science processors.
