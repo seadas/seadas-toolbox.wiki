@@ -1,1 +1,0 @@
-This page documents SNAP to SeaDAS migration.
