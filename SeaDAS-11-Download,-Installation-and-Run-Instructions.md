@@ -19,7 +19,7 @@ For instructions on subsequent installation of the OCSSW science processors clic
 #### To download SeaDAS
 1. Download the latest Windows installer file  
    `seadas_{version}_windows_installer.exe`  
-   from [https://seadas.gsfc.nasa.gov/downloads](https://seadas.gsfc.nasa.gov/downloads).  
+   from [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code).  
    * Example: `seadas_11.0.0_windows_installer.exe`
 
 #### To install SeaDAS
@@ -39,7 +39,7 @@ For instructions on subsequent installation of the OCSSW science processors clic
 #### To download SeaDAS
 1. Download the latest Linux installer file  
    `seadas_{version}_linux_installer.sh`  
-   from [https://seadas.gsfc.nasa.gov/downloads](https://seadas.gsfc.nasa.gov/downloads).  
+   from [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code).  
    * Example: `seadas_11.0.0_linux_installer.sh`
 
 #### To install SeaDAS
@@ -96,7 +96,7 @@ Note: The SeaDAS 11 macOS installer is available only for Apple Silicon (ARM / a
 Intel macOS is not currently supported.
 #### To download SeaDAS
 
-1. Download the latest macOS installer file from [https://seadas.gsfc.nasa.gov/downloads](https://seadas.gsfc.nasa.gov/downloads).  
+1. Download the latest macOS installer file from [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code).  
    The file may be provided as either:
    * a shell script (`seadas_{version}_mac_aarch_installer.sh`), or  
    * a disk image (`seadas_{version}_mac_aarch_installer.dmg`).
