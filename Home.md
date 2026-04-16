@@ -36,12 +36,6 @@ Wiki Pages for the NASA SeaDAS software application
 * [Ocean Color Forum](https://forum.earthdata.nasa.gov/viewforum.php?f=7&&DAAC=&Discipline=&Projects=&ServicesUsage=85&keywords=&author=&startDate=&endDate=&bestAnswer=&noReplies=&tagMatch=any&searchWithin=&modClaim=)
 
 
-<a name="System Requirements"></a>
-
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> System Requirements 
-
-* [System Requirements: SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/System-Requirements-%E2%80%90-SeaDAS-11.0.0) 
-* [System Requirements: SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/System-Requirements-%E2%80%90-SeaDAS-10.0.0) 
 
 
 
@@ -63,22 +57,6 @@ SeaDAS 9.2.0 | [SeaDAS 9.2.0 - Notes](https://github.com/seadas/seadas-toolbox/w
 
 
 
-
-
-Version | Release Notes | Release Date
--- | -- | --
-SeaDAS 11.0.0 | [SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) | Apr 13, 2026
-SeaDAS 10.0.0 | [SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10.0.0-Release-Notes) | Nov 19, 2025
-SeaDAS 9.2.0 | [SeaDAS 9.2.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes) | Apr 30, 2025
-
-
-
-
-Version | Release Date
--- | --
-[SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) | Apr 13, 2026
-[SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10.0.0-Release-Notes) | Nov 19, 2025
-[SeaDAS 9.2.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes) | Apr 30, 2025
 
 
 * [Release Notes: SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) `Apr 13, 2026`
