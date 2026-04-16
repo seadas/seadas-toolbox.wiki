@@ -21,10 +21,9 @@ Wiki Pages for the NASA SeaDAS software application
 * [SeaDAS Tutorials: Home](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials) \
 `Table of Contents for all SeaDAS Wiki Tutorials`
 
-    * [Earthdata Cloud Tools](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials-%E2%80%90-Earthdata-Cloud-Tools) \
+    * [Earthdata Cloud Tools](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials-%E2%80%90-Earthdata-Cloud-Tools) 
 
-    * [OCSSW Cookbook](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials-%E2%80%90-OCSSW-Cookbook) \
-`Contains links to the OCSSW Cookbook tutorials`
+    * [OCSSW Cookbook](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials-%E2%80%90-OCSSW-Cookbook) 
 
 
 
