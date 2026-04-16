@@ -51,21 +51,15 @@ Wiki Pages for the NASA SeaDAS software application
 
 
 
-Release Notes | System Requirements | Release Date
--- | -- | --
-[SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) | [SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/System-Requirements-%E2%80%90-SeaDAS-11.0.0) | Apr 13, 2026
-[SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10.0.0-Release-Notes) | [SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/System-Requirements-%E2%80%90-SeaDAS-10.0.0)  | Nov 19, 2025
-[SeaDAS 9.2.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes) |  | Apr 30, 2025
-
 
 
 
 
 Version | Release Notes | System Requirements | Release Date
 -- | -- | -- | --
-SeaDAS 11.0.0 | [SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) | [SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/System-Requirements-%E2%80%90-SeaDAS-11.0.0) | Apr 13, 2026
-SeaDAS 10.0.0 | [SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10.0.0-Release-Notes) | [SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/System-Requirements-%E2%80%90-SeaDAS-10.0.0)  | Nov 19, 2025
-SeaDAS 9.2.0 | [SeaDAS 9.2.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes) |  | Apr 30, 2025
+SeaDAS 11.0.0 | [SeaDAS 11.0.0 - Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) | [SeaDAS 11.0.0 - Sys Req](https://github.com/seadas/seadas-toolbox/wiki/System-Requirements-%E2%80%90-SeaDAS-11.0.0) | Apr 13, 2026
+SeaDAS 10.0.0 | [SeaDAS 10.0.0 - Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10.0.0-Release-Notes) | [SeaDAS 10.0.0 - Sys Req](https://github.com/seadas/seadas-toolbox/wiki/System-Requirements-%E2%80%90-SeaDAS-10.0.0)  | Nov 19, 2025
+SeaDAS 9.2.0 | [SeaDAS 9.2.0 - Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes) |  | Apr 30, 2025
 
 
 
