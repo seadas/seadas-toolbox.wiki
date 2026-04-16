@@ -22,7 +22,7 @@ The core visualization package of SeaDAS is written in Java, and SeaDAS 11 requi
 
 * macOS: AArch64 (Apple Silicon)
 
-* Windows: Windows 10/11 (64-bit)
+* Windows: Windows 11 (64-bit)
 
 **Optional Compilers for OCSSW (Linux/macOS)**
 
