@@ -49,5 +49,5 @@ Wiki Pages for the NASA SeaDAS software application
 * [Release Notes: SeaDAS 8.4.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.4.0-Release-Notes) `Sep 29, 2023`
 * [Release Notes: SeaDAS 8.3.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.0-Release-Notes) `Dec 12, 2022`
 * [Release Notes: SeaDAS 8.2.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.2.0-Release-Notes) `Mar 23, 2022`
-* [Release Notes: SeaDAS 8.1.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.1.0-Release-Announcement) 
+* [Release Notes: SeaDAS 8.1.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.1.0-Release-Announcement) `Jun 23, 2021`
 * [Release Notes: SeaDAS 8.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.0.0-Release-Announcement)
