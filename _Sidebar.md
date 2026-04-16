@@ -1,6 +1,5 @@
-<p align="center">
-<img width="32" height="32" alt="icon_32x32@2x" src="https://github.com/user-attachments/assets/daa853e5-51bd-4631-835b-f5a6027a5e1a" />
-</p>
+
+
 ## SeaDAS Tutorials:
 
 [Tutorials: Main](SeaDAS-Tutorials) 
