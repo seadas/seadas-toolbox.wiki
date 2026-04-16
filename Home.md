@@ -45,7 +45,7 @@ Wiki Pages for the NASA SeaDAS software application
 
 
 
-<a name="Release Notes"></a>
+<a name="Release Notes & System Requirments"></a>
 
 ## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Release Notes
 
