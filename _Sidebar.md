@@ -1,5 +1,3 @@
-
-
 ## SeaDAS Tutorials:
 
 [Tutorials: Main](SeaDAS-Tutorials) 
