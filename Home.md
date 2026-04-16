@@ -54,7 +54,7 @@ Version | Release Date
 -- | --
 [SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) | Apr 13, 2026
 [SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10.0.0-Release-Notes) | Nov 19, 2025
-[SeaDAS 9.2.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes) | Apr 30, 20255
+[SeaDAS 9.2.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-9.2.0-Release-Notes) | Apr 30, 2025
 
 
 * [Release Notes: SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) `Apr 13, 2026`
