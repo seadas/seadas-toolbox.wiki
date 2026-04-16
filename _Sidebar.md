@@ -16,6 +16,7 @@
 ## Useful External Links:
 * [SeaDAS Web](https://www.earthdata.nasa.gov/data/tools/seadas)
 
-* [Video Tutorials](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W)
+* [Video Tutorials](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W) \
+`SeaDAS video tutorials on YouTube`
 
 * [Ocean Color Forum](https://forum.earthdata.nasa.gov/viewforum.php?f=7&&DAAC=&Discipline=&Projects=&ServicesUsage=85&keywords=&author=&startDate=&endDate=&bestAnswer=&noReplies=&tagMatch=any&searchWithin=&modClaim=)
