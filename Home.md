@@ -13,7 +13,7 @@ Wiki Pages for the NASA SeaDAS software application
 
 <a name="SeaDAS Tutorials"></a>
 
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> SeaDAS Tutorials.  
+## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> SeaDAS Tutorials 
 
 
 
@@ -28,7 +28,7 @@ Wiki Pages for the NASA SeaDAS software application
 
 
 
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Useful External Links:
+## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Useful External Links
 * [SeaDAS Web](https://www.earthdata.nasa.gov/data/tools/seadas)
 
 * [Video Tutorials](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W)
@@ -36,10 +36,17 @@ Wiki Pages for the NASA SeaDAS software application
 * [Ocean Color Forum](https://forum.earthdata.nasa.gov/viewforum.php?f=7&&DAAC=&Discipline=&Projects=&ServicesUsage=85&keywords=&author=&startDate=&endDate=&bestAnswer=&noReplies=&tagMatch=any&searchWithin=&modClaim=)
 
 
+<a name="System Requirements"></a>
+
+## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> System Requirements 
+
+* [System Requirements: SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-System-Requirements) `Apr 13, 2026`
+
+
 
 <a name="Release Notes"></a>
 
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Release Notes.  
+## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Release Notes
 
 * [Release Notes: SeaDAS 11.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) `Apr 13, 2026`
 * [Release Notes: SeaDAS 10.0.0](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10.0.0-Release-Notes) `Nov 19, 2025`
