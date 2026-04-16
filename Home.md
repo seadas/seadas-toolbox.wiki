@@ -19,7 +19,7 @@ Wiki Pages for the NASA SeaDAS software application
 
 
 * [SeaDAS Tutorials: Home](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials) \
-`Contains links to all Wiki Tutorials`
+`Table of Contents for all SeaDAS Wiki Tutorials`
 
     * [Earthdata Cloud Tools](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials-%E2%80%90-Earthdata-Cloud-Tools) \
 `Contains links to the Earthdata Cloud Tools tutorials`
