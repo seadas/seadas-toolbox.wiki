@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-Tutorials for the NASA SeaDAS software application
+Wiki Pages for the NASA SeaDAS software application
 </p>
 
 
