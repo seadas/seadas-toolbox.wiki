@@ -8,7 +8,7 @@
 
 Platform | Download | Download No-JRE
 --- | --- | ---
-Mac OS (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.sh) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer_no_bundled_jre.sh)
+Mac OS (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.sh) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_installer_no_bundled_jre.sh)
 Mac OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_mac_aarch64_installer.dmg) | 
 Linux | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_linux64_installer.sh) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_linux64_installer_no_bundled_jre.sh)
 Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_windows64_installer.exe) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_windows64_installer_no_bundled_jre.exe)
