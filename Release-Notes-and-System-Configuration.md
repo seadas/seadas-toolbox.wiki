@@ -11,31 +11,6 @@ Wiki Pages for the NASA SeaDAS software application
 
 ***
 
-<a name="SeaDAS Tutorials"></a>
-
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> SeaDAS Tutorials 
-
-
-
-
-* [SeaDAS Tutorials: Home](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials) \
-`Table of Contents for all SeaDAS Wiki Tutorials`
-
-    * [Earthdata Cloud Tools](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials-%E2%80%90-Earthdata-Cloud-Tools) 
-
-    * [OCSSW Cookbook](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials-%E2%80%90-OCSSW-Cookbook) 
-
-
-
-
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Useful External Links
-* [SeaDAS Web](https://www.earthdata.nasa.gov/data/tools/seadas)
-
-* [Video Tutorials](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W)
-
-* [Ocean Color Forum](https://forum.earthdata.nasa.gov/viewforum.php?f=7&&DAAC=&Discipline=&Projects=&ServicesUsage=85&keywords=&author=&startDate=&endDate=&bestAnswer=&noReplies=&tagMatch=any&searchWithin=&modClaim=)
-
-
 
 
 
