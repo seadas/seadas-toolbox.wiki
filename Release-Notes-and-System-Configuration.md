@@ -42,6 +42,16 @@ SeaDAS Beta | | | Jul 1994
 
 
 
-> *SeaDAS 8.3.10 release is for Mac OS only
+> [!NOTE]
+> Version history prior to SeaDAS 8.0.0 is abridged with just a few milestone dates
+
+
+
+> [!NOTE]
+> *SeaDAS 8.3.10 release was for Mac OS only
+
+
+
+
 
 
