@@ -38,7 +38,6 @@ SeaDAS 8.0.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/Sea
 SeaDAS 7.5.3 | [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=1622) |  | Feb 27, 2019
 SeaDAS 7.0 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  | | Apr 22, 2013
 SeaDAS 6.4 | | | Dec 4, 2012
-SeaDAS 6.1 | | | Feb 26, 2010
 SeaDAS 6.0 | | | Dec 10, 2009
 SeaDAS 5.1 | | | May 30, 2007
 SeaDAS 4.5 | | | Mar 12, 2004
