@@ -1,7 +1,10 @@
 ## Versioning
 
-Platform | Download
---- | ---
+Platform | Download | Download No Jre
+--- | --- | ---
+Mac OS | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_installer_no_bundled_jre.sh)
+
+
 
 * SeaDAS 11.0.0 (contains SeaDAS Toolbox 11.0.0), released April 13, 2026.   
 
