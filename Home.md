@@ -33,6 +33,8 @@ Wiki Pages for the NASA SeaDAS software application
 
 * [Video Tutorials](https://www.youtube.com/playlist?list=PLf60TttfDm32bPGSmQ3q9SIbdArMDob6W)
 
+* [SeaDAS on Help Hub](https://nasa.github.io/oceandata-notebooks/sections/seadas-toolbox.htm)
+
 * [Ocean Color Forum](https://forum.earthdata.nasa.gov/viewforum.php?f=7&&DAAC=&Discipline=&Projects=&ServicesUsage=85&keywords=&author=&startDate=&endDate=&bestAnswer=&noReplies=&tagMatch=any&searchWithin=&modClaim=)
 
 
