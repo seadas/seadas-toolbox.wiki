@@ -51,7 +51,7 @@ SeaDAS 11.0.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/Se
 
 
 * [Version History](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Version-History) \
-`Release dates, release notes and system configurations for past versions `
+`Release dates, release notes and some system configurations for past versions `
 
 
 
