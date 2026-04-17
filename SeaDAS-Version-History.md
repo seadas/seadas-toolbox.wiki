@@ -38,6 +38,7 @@ SeaDAS 8.0.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/Sea
 SeaDAS 7.5.3 |  |  | Feb 27, 2019
 SeaDAS 7.1 | | | Sep 17, 2014
 SeaDAS 6.0 | | | Dec 10, 2009
+SeaDAS 5.1 | | | May 30, 2007
 SeaDAS 3.0B3 | | | Aug 1997
 SeaDAS Beta | | | Jul 1994
 
