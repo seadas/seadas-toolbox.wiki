@@ -23,7 +23,10 @@ Wiki Pages for the NASA SeaDAS software application
 
 Platform | Download | Download No Jre
 --- | --- | ---
-Mac OS | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_installer_no_bundled_jre.sh)
+Mac OS (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_installer_no_bundled_jre.sh)
+
+Mac OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_installer_no_bundled_jre.dmg)
+
 
 
 
