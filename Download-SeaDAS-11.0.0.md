@@ -19,11 +19,11 @@ Wiki Pages for the NASA SeaDAS software application
 ## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Download SeaDAS 11.0.0
 
 
-
+https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer_no_bundled_jre.sh/
 
 Platform | Download | Download No Jre
 --- | --- | ---
-Mac OS (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_installer_no_bundled_jre.sh)
+Mac OS (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer_no_bundled_jre.sh)
 Mac OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_installer_no_bundled_jre.dmg)
 Linux (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_linux64_installer.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/seadas_11.0.0_linux64_installer_no_bundled_jre.sh)
 Windows (.exe) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_windows64_installer.exe) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/seadas_11.0.0_windows64_installer_no_bundled_jre.exe)
