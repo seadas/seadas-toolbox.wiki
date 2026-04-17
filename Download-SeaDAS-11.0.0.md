@@ -34,8 +34,7 @@ Windows (.exe) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer
 > * SeaDAS 11.0.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers.  For detailed setup instructions see [SeaDAS User Guide for Installers Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE)
 
 
- _SeaDAS 10 User Guide for Installers Without Bundled JRE_: https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE
 
-> [!NOTE]
+> [!WARNING]
 > * Mac OS (Intel) is no longer supported.  SeaDAS 9.2.0 was the final version to support Intel-based Macs. The science processors (V2025.1) was the final supported version for Intel-based Macs.
 
