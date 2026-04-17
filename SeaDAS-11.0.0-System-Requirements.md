@@ -1,4 +1,4 @@
-SeaDAS 10 is available for Linux, macOS (AArch64), and Windows 10/11.
+SeaDAS 11 is available for Linux, macOS (AArch64), and Windows 11.
 For using the science data processing system (OCSSW) on Windows, please refer to the [SeaDAS-OCSSW Client Server](https://seadas.gsfc.nasa.gov/client_server/) configuration page. The [SeaDAS source code](https://github.com/seadas/) is publicly available.
 
 <h2 data-start="368" data-end="397">Minimum Suggested Hardware</h2>
