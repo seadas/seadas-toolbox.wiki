@@ -33,8 +33,8 @@ SeaDAS 8.4.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/Sea
 SeaDAS 8.3.10* | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.10-Release-Notes) |  | Jun 14, 2023
 SeaDAS 8.3.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.3.0-Release-Notes) |  | Dec 12, 2022
 SeaDAS 8.2.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.2.0-Release-Notes) |  | Mar 23, 2022
-SeaDAS 8.1 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.1.0-Release-Announcement) |  | Jun 23, 2021
-SeaDAS 8.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.0.0-Release-Announcement) |  | Feb 1, 2021
+SeaDAS 8.1.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.1.0-Release-Announcement) |  | Jun 23, 2021
+SeaDAS 8.0.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.0.0-Release-Announcement) |  | Feb 1, 2021
 SeaDAS 7.5.3 | [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=1622) |  | Feb 27, 2019
 SeaDAS 7.5 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=1416)  | | May 9, 2018
 SeaDAS 7.0 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  | | Apr 22, 2013
