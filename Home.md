@@ -50,7 +50,7 @@ Version | Release Notes | System Requirements | Release Date
 SeaDAS 11.0.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-11.0.0-Release-Notes) | [System Requirements](https://github.com/seadas/seadas-toolbox/wiki/System-Requirements-%E2%80%90-SeaDAS-11.0.0) | Apr 13, 2026
 
 
-* [Past Versions](https://github.com/seadas/seadas-toolbox/wiki/Release-Notes-and-System-Configuration) \
+* [Version History](https://github.com/seadas/seadas-toolbox/wiki/Release-Notes-and-System-Configuration) \
 `Release notes and system configuration for past versions `
 
 
