@@ -31,8 +31,7 @@ Windows (.exe) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer
 
 
 > [!NOTE]
-> * SeaDAS 11.0.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers.
-> * Users installing the non-JRE versions can refer to the detailed setup instructions in the [SeaDAS 10 User Guide for Installers Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE)
+> * SeaDAS 11.0.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers.  For detailed setup instructions see [SeaDAS User Guide for Installers Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE)
 
 
  _SeaDAS 10 User Guide for Installers Without Bundled JRE_: https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE
