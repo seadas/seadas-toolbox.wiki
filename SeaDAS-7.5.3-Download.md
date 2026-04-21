@@ -18,5 +18,5 @@ Windows 32 | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/7.5
 
 
 > [!IMPORTANT]
-> SeaDAS 7.5.3 is the final version of SeaDAS which was based on BEAM. This may not support the science processors however this may contain older deprecated tools which could have some use.
+> SeaDAS 7.5.3 is the final version of SeaDAS which was based on BEAM. This will not support the latest science processors, however this could contain older deprecated tools which some users could find of some use.
 
