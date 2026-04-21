@@ -70,6 +70,7 @@ SeaDAS Beta | | |  | Jul 1994
 
 > [!NOTE]
 > * Version history does not include the various minor updates prior to version 7.
+> * Version history is abridged prior to version 4.5
 
 
 
