@@ -36,14 +36,31 @@ SeaDAS 8.2.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/Sea
 SeaDAS 8.1.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.1.0-Release-Announcement) |  |  | Jun 23, 2021
 SeaDAS 8.0.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-8.0.0-Release-Announcement) |  |  | Feb 1, 2021
 SeaDAS 7.5.3 | [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=1622) |  | [Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-7.5.3-Download)  | Feb 27, 2019
-SeaDAS 7.5 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=1416)  |  | | May 9, 2018
-SeaDAS 7.0 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  | | Apr 22, 2013
-SeaDAS 6.4 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=929)  | |  | Dec 4, 2012
-SeaDAS 6.0 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=906)  | |  | Dec 10, 2009
-SeaDAS 5.4 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=902)  | |  | Jun 2, 2009
-SeaDAS 5.0 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=857)  | |  | Aug 10, 2006
-SeaDAS 4.9 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=845)  | |  | Mar 6, 2006
-SeaDAS 4.5 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=787)  | |  | Mar 12, 2004
+
+SeaDAS 7.5.2 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=1416) |  |  | 
+SeaDAS 7.5.1 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=1416) |  |  | 
+
+SeaDAS 7.5 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=1416) |  |  | May 9, 2018
+
+
+SeaDAS 7.4 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | 
+SeaDAS 7.3.2 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | 
+SeaDAS 7.3.1 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | 
+SeaDAS 7.3 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | 
+SeaDAS 7.2 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | 
+SeaDAS 7.1.1 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | 
+SeaDAS 7.1 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | 
+SeaDAS 7.02 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | 
+SeaDAS 7.01 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | 
+
+
+SeaDAS 7.0 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=934)  |  |  | Apr 22, 2013
+SeaDAS 6.4 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=929)  |  |  | Dec 4, 2012
+SeaDAS 6.0 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=906)  |  |  | Dec 10, 2009
+SeaDAS 5.4 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=902)  |  |  | Jun 2, 2009
+SeaDAS 5.0 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=857)  |  |  | Aug 10, 2006
+SeaDAS 4.9 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=845)  |  |  | Mar 6, 2006
+SeaDAS 4.5 |  [Release Notes](https://forum.earthdata.nasa.gov/viewtopic.php?t=787)  |  |  | Mar 12, 2004
 SeaDAS 3.0B3 | |  | | Aug 1997
 SeaDAS Beta | | |  | Jul 1994
 
