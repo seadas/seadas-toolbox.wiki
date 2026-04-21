@@ -18,7 +18,7 @@ Wiki Pages for the NASA SeaDAS software application
 
 
 * [Save a Custom Region](https://github.com/seadas/seadas-toolbox/wiki/Earthdata-Cloud-Browser-%E2%80%90-Save-a-Custom-User-Region) \
-`Save your own custom user region which will selectable in the 'User Regions' selector of the 'Earthdata Cloud Browser GUI' and available every time you run SeaDAS.`
+`Save your own custom user regions which will selectable in the 'User Regions' selector of the 'Earthdata Cloud Browser GUI' and available every time you run SeaDAS.`
 
 
 * [Tutorial (TBD)](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials) \
