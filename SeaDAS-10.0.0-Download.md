@@ -1,9 +1,12 @@
 
 
+
+
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 10.0.0 `released Nov 19, 2025`
 
 
-
+> [!CAUTION]
+> This is an older SeaDAS version.  For the latest SeaDAS verion see [Download-Latest-Version](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download-Latest-Version)
 
 
 Platform | Download | Download No-JRE
