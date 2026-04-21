@@ -19,5 +19,5 @@ Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0
 
 
 > [!IMPORTANT]
-> * Mac OS (Intel) is no longer supported in later version.  SeaDAS 9.2.0 is the final version to support Intel-based Macs. The science processors (V2025.1) is the final supported version for Intel-based Macs.
+> * Mac OS (Intel) is not supported in later versions.  SeaDAS 9.2.0 is the final version to support Intel-based Macs. The science processors (V2025.1) is the final supported version for Intel-based Macs.
 
