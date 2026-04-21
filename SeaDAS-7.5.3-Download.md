@@ -8,16 +8,15 @@
 
 Platform | Download
 --- | ---
-Mac X64 OS (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_x64_installer.sh)
-Mac X64 OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_x64_installer.dmg)
-Mac Aarch64 OS (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_aarch64_installer.sh)
-Mac Aarch64 OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_aarch64_installer.dmg)   
-Linux | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_linux64_installer.sh) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_linux64_installer_no_bundled_jre.sh)
-Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_windows64_installer.exe) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/10.0.0/seadas_10.0.0_windows64_installer_no_bundled_jre.exe)
+Mac x64 OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/9.2.0/seadas_9.2.0_mac_x64_installer.dmg)   
+Linux 64 | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/7.5.3/seadas_7.5.3_linux64_installer.sh)
+Linux 32 | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/7.5.3/seadas_7.5.3_linux32_installer.sh)
+Windows 64 | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/7.5.3/seadas_7.5.3_win64_installer.exe) 
+Windows 32 | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/7.5.3/seadas_7.5.3_win32_installer.exe) 
 
 
 
 
 > [!IMPORTANT]
-> * Mac OS (Intel) is no longer supported in later version.  SeaDAS 9.2.0 is the final version to support Intel-based Macs. The science processors (V2025.1) is the final supported version for Intel-based Macs.
+> SeaDAS 7.5.3 is the final version of SeaDAS which was based on BEAM. This may not support the science processors however this may contain older deprecated tools which could have some use.
 
