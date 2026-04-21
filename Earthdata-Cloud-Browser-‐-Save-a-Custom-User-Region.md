@@ -2,7 +2,9 @@
 
 
 
-<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to store your own custom user region which will selectable in the '**User Regions**' selector of the **Earthdata Cloud Browser GUI** and available every time you run SeaDAS.
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to create and save your own custom user regions which will selectable in the '**Earthdata Cloud Browser GUI**' every time you run SeaDAS.
+
+
 
 
 
