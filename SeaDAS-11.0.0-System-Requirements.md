@@ -1,5 +1,5 @@
 
-<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 11.0.0 `released April 13, 2026`
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 11.0.0 `released Apr 13, 2026`
 
 SeaDAS 11 is available for Linux, macOS (AArch64), and Windows 11.
 For using the science data processing system (OCSSW) on Windows, please refer to the [SeaDAS-OCSSW Client Server](https://seadas.gsfc.nasa.gov/client_server/) configuration page. The [SeaDAS source code](https://github.com/seadas/) is publicly available.
