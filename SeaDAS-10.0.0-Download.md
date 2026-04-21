@@ -3,7 +3,7 @@
 
 
 > [!CAUTION]
-> This is an older SeaDAS version.  For the latest SeaDAS verion see [Download-Latest-Version](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download-Latest-Version)
+> This is an older SeaDAS version.  For the latest version see [Download-Latest-Version](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download-Latest-Version)
 
 
 Platform | Download | Download No-JRE
