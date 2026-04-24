@@ -15,7 +15,7 @@ Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0
 
 
 
-[Download SeaDAS Toolbox Plugin For SNAP](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_windows64_installer.exe) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/11.0.0/seadas-toolbox-11.0.0-plugin-for-snap-13.0.0.zip)
+[Download SeaDAS Toolbox Plugin For SNAP](https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/11.0.0/seadas-toolbox-11.0.0-plugin-for-snap-13.0.0.zip) 
 
 
 
