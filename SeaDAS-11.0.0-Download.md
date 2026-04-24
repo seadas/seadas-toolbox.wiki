@@ -32,6 +32,10 @@ Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0
 ## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> SeaDAS Toolbox 11.0.0 Plugin for SNAP
 SeaDAS Toolbox can be installed directly into the SNAP software.  This is highly version specific and you must use the version which matches your SNAP version.
 
+
+> [!IMPORTANT]
+> SeaDAS Toolbox Plugin is highly version specific and you must use the version which matches your SNAP version.  With this plug you will get all the SeaDAS processing tools and the SeaDAS Earthdata Cloud Tool.  However the core SNAP visualization tools will need include any of the revisions done in SeaDAS. 
+
 SNAP Version | Download 
 --- | --- 
 SNAP 13.0.0 | [Download](https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/11.0.0/seadas-toolbox-11.0.0-plugin-for-snap-13.0.0.zip) 
