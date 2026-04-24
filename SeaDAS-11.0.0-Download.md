@@ -14,10 +14,6 @@ Linux | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/s
 Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_windows64_installer.exe) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_windows64_installer_no_bundled_jre.exe)
 
 
-SNAP Version | Download 
---- | --- 
-SNAP 13.0.0 | [Download SeaDAS Toolbox Plugin For SNAP](https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/11.0.0/seadas-toolbox-11.0.0-plugin-for-snap-13.0.0.zip) 
-
 
 
 
@@ -28,4 +24,13 @@ SNAP 13.0.0 | [Download SeaDAS Toolbox Plugin For SNAP](https://oceandata.sci.gs
 
 > [!WARNING]
 > * Mac OS (Intel) is no longer supported.  SeaDAS 9.2.0 was the final version to support Intel-based Macs. The science processors (V2025.1) was the final supported version for Intel-based Macs.
+
+
+# SeaDAS Toolbox Plugin for SNAP
+SeaDAS Toolbox can be installed directly into the SNAP software.
+
+SNAP Version | Download 
+--- | --- 
+SNAP 13.0.0 | [Download SeaDAS Toolbox Plugin For SNAP](https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/11.0.0/seadas-toolbox-11.0.0-plugin-for-snap-13.0.0.zip) 
+
 
