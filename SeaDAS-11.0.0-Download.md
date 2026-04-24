@@ -26,7 +26,7 @@ Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0
 > * Mac OS (Intel) is no longer supported.  SeaDAS 9.2.0 was the final version to support Intel-based Macs. The science processors (V2025.1) was the final supported version for Intel-based Macs.
 
 
-# SeaDAS Toolbox Plugin for SNAP
+## SeaDAS Toolbox Plugin for SNAP
 SeaDAS Toolbox can be installed directly into the SNAP software.
 
 SNAP Version | Download 
