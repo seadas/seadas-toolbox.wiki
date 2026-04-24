@@ -15,6 +15,10 @@ Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0
 
 
 
+[Download SeaDAS Toolbox Plugin For SNAP](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_windows64_installer.exe) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/11.0.0/seadas-toolbox-11.0.0-plugin-for-snap-13.0.0.zip)
+
+
+
 
 > [!NOTE]
 > * No-JRE: SeaDAS 11.0.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers.  For detailed setup instructions see [SeaDAS User Guide for Installers Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE)
