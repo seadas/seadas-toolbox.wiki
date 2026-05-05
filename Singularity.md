@@ -1,1 +1,0 @@
-[Singularity](https://www.sylabs.io/) is a tool that allows containers to be run within a shared high-performance computing environment. This enables users to control the OS environment (including software libraries) that their jobs run within.
