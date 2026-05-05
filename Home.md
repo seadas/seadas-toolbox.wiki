@@ -1,7 +1,7 @@
 
 
 <p align="center">
-The SeaDAS Wiki <br>Help and Information for the NASA SeaDAS software application
+The SeaDAS Wiki: Help and Information for the NASA SeaDAS software application
 </p>
 
 
