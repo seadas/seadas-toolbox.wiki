@@ -10,15 +10,14 @@ Wiki Pages for the NASA SeaDAS software application
 
 
 
-<a name="Earthdata_Cloud"></a>
 
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> SeaDAS Conferences Slides.  
+## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Ocean Optics XXVI 2024
 
-* Ocean Optics XXVI 2024 \
 SeaDAS Workshop: Focus on PACE Data \
 Venue: Las Palmas de Gran Canaria, Spain \
 Date: Oct 6, 2024
 
+* Slides:
     * [2024_OceanOptics_Part1.pdf](https://github.com/user-attachments/files/28717968/2024_OceanOptics_Part1.pdf)
     * [2024_OceanOptics_Part2.pdf](https://github.com/user-attachments/files/28718368/2024_OceanOptics_Part2.pdf)
 
