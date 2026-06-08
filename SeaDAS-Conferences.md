@@ -15,7 +15,8 @@ Wiki Pages for the NASA SeaDAS software application
 
 SeaDAS Workshop: Focus on PACE Data \
 Venue: Las Palmas de Gran Canaria, Spain \
-Date: Oct 6, 2024
+Date: Oct 6, 2024 \
+Website: [https://2024.oceanopticsconference.org](https://2024.oceanopticsconference.org/)
 
 * Slides:
     * [2024_OceanOptics_Part1.pdf](https://github.com/user-attachments/files/28717968/2024_OceanOptics_Part1.pdf)
