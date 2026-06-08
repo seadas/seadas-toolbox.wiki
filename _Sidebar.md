@@ -10,7 +10,7 @@
 
 ## SeaDAS Conferences:
 
-[SeaDAS Conferences Home](SeaDAS-Conferences) 
+* [SeaDAS Conferences Home](SeaDAS-Conferences) 
 
 
 
