@@ -10,9 +10,8 @@
 
 ## SeaDAS Conferences:
 
-[SeaDAS Tutorials Home](SeaDAS-Conferences) 
+[SeaDAS Conferences Home](SeaDAS-Conferences) 
 
-* [Earthdata Cloud Tools](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Conferences) 
 
 
 <!--
