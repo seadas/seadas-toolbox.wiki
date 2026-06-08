@@ -21,9 +21,6 @@ Wiki Pages for the NASA SeaDAS software application
 `Save your own custom user regions which will selectable in the 'Earthdata Cloud Browser GUI' every time you run SeaDAS.`
 
 
-* [Tutorial (TBD)](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Tutorials) \
-`This SeaDAS tutorial demonstrates (TBD).`
-
 
 
 <a name="OCSSW_Cookbook"></a>
