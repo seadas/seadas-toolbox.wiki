@@ -12,7 +12,7 @@ Wiki Pages for the NASA SeaDAS software application
 
 
 
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Ocean Optics XXVII 2026
+## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> UPCOMING -- Ocean Optics XXVII 2026
 
 SeaDAS Short Course: An In-Depth Overview with a Focus on PACE Data \
 Venue: Ghent, Belgium \
