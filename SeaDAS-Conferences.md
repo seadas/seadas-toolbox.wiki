@@ -20,7 +20,12 @@ Date: Sept. 13, 2026 \
 Website: [https://oceanopticsconference.org/](https://oceanopticsconference.org/)
 
 * Slides:
-    * TBD
+    * [Processors: Binning Tools](https://oceandata.sci.gsfc.nasa.gov/files/seadas/presentations/SeaDAS_Course_Processors_BinningTools.pdf)
+    * [Processors: Mapping Tools](https://oceandata.sci.gsfc.nasa.gov/files/seadas/presentations/SeaDAS_Course_Processors_MappingTools.pdf)
+    * [Processors: Extract Tools](https://oceandata.sci.gsfc.nasa.gov/files/seadas/presentations/SeaDAS_Course_Processors_ExtractTools.pdf)
+    * [Processors: Installation/Configuration](https://oceandata.sci.gsfc.nasa.gov/files/seadas/presentations/SeaDAS_Course_Processors_InstallConfig.pdf)
+
+
 
 
 
@@ -35,6 +40,8 @@ Website: [https://2024.oceanopticsconference.org](https://2024.oceanopticsconfer
 * Slides:
     * [2024_OceanOptics_Part1.pdf](https://github.com/user-attachments/files/28717968/2024_OceanOptics_Part1.pdf)
     * [2024_OceanOptics_Part2.pdf](https://github.com/user-attachments/files/28718368/2024_OceanOptics_Part2.pdf)
+
+    * [SeaDAS Course Ocean Optics 2024](https://oceandata.sci.gsfc.nasa.gov/files/seadas/presentations/SeaDAS_Course_OceanOptics_2024.pdf)
 
 
 
