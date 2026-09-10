@@ -38,11 +38,11 @@ Date: Oct 6, 2024 \
 Website: [https://2024.oceanopticsconference.org](https://2024.oceanopticsconference.org/)
 
 * Slides:
-<!--    * [2024_OceanOptics_Part1.pdf](https://github.com/user-attachments/files/28717968/2024_OceanOptics_Part1.pdf) -->
-    * [2024_OceanOptics_Part2.pdf](https://github.com/user-attachments/files/28718368/2024_OceanOptics_Part2.pdf) 
     * [SeaDAS Course Ocean Optics 2024](https://oceandata.sci.gsfc.nasa.gov/files/seadas/presentations/SeaDAS_Course_OceanOptics_2024.pdf)
 
 
+    * [2024_OceanOptics_Part1.pdf](https://github.com/user-attachments/files/28717968/2024_OceanOptics_Part1.pdf) 
+    * [2024_OceanOptics_Part2.pdf](https://github.com/user-attachments/files/28718368/2024_OceanOptics_Part2.pdf) 
 
 
 <!-- <a href="https://github.com/user-attachments//files/28574556/2026_OceanOptics_test.pdf" target="_blank" type="application/pdf">TEST</a> -->
