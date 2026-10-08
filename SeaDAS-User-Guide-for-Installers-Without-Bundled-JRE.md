@@ -1,4 +1,4 @@
-This guide explains how to download, install, and run **SeaDAS 10** using platform-specific installers **without a bundled Java Runtime Environment (JRE)**.
+This guide explains how to download, install, and run **SeaDAS** using platform-specific installers **without a bundled Java Runtime Environment (JRE)**.
 
 These installers require **Java 21 (JDK)** to already be installed on your system.
 
