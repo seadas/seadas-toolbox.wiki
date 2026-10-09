@@ -1,27 +1,27 @@
 
 
 
-## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 11.0.0 
+## <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 12.0.0 
 
 
-Release Date: `released Apr 13, 2026`
+Release Date: `released Oct 15, 2026`
 
 Downloads for the SeaDAS application.
 
 
 Platform | Download | Download No-JRE
 --- | --- | ---
-Mac OS (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer.sh) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer_no_bundled_jre.sh)
-Mac OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_mac_aarch64_installer.dmg) | 
-Linux | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_linux64_installer.sh) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_linux64_installer_no_bundled_jre.sh)
-Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_windows64_installer.exe) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/11.0.0/seadas_11.0.0_windows64_installer_no_bundled_jre.exe)
+Mac OS (.sh) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_mac_aarch64_installer.sh) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_mac_aarch64_installer_no_bundled_jre.sh)
+Mac OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_mac_aarch64_installer.dmg) | 
+Linux | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_linux64_installer.sh) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_linux64_installer_no_bundled_jre.sh)
+Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_windows64_installer.exe) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_windows64_installer_no_bundled_jre.exe)
 
 
 
 
 
 > [!NOTE]
-> * No-JRE: SeaDAS 11.0.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers.  For detailed setup instructions see [SeaDAS User Guide for Installers Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE)
+> * No-JRE: SeaDAS is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers.  For detailed setup instructions see [SeaDAS User Guide for Installers Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE)
 
 
 
