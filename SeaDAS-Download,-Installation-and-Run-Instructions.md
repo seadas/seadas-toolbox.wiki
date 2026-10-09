@@ -1,4 +1,3 @@
-# SeaDAS 11 Download, Installation and Run Instructions
 
 Instructions for the download, installation, and run of **SeaDAS 11**.  
 These instructions are platform specific.  
