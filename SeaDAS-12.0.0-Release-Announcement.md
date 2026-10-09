@@ -15,7 +15,7 @@
 
 
 
-- **Improved Image Display** – Fixes display issue where highly zoomed-in images were not precisely aligning the data image of the pixel with the pixel borders.
+- **Image Display** – Fixes display issue where highly zoomed-in images were not precisely aligning the data image of the pixel with the pixel borders.
 
 
 - **Automated OCSSW Docker Management** – SeaDAS now automatically starts the OCSSW Docker container when needed, launches Docker Desktop, downloads the required container image if necessary, and restarts the container if it stops.
