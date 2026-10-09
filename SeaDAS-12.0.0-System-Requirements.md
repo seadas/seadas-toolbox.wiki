@@ -17,7 +17,7 @@ Display | Minimum 1280×1024 resolution (HD or higher recommended)
 
 ## System Requirements:
 
-The core visualization package of SeaDAS is written in Java, and SeaDAS 11 requires Java 21. Installers for Linux, macOS (AArch64), and Windows include a bundled JRE 21, so no separate Java installation is required. Installers without a bundled JRE are also provided for users who prefer to use their own system-installed Java 21.
+The core visualization package of SeaDAS is written in Java, and SeaDAS 12 requires Java 21. Installers for Linux, macOS (AArch64), and Windows include a bundled JRE 21, so no separate Java installation is required. Installers without a bundled JRE are also provided for users who prefer to use their own system-installed Java 21.
 
 **Supported Operating Systems** 
 
@@ -34,7 +34,7 @@ gcc / g++ / gfortran (8 or higher. OCSSW team uses 10)
 
 Program | Version | Notes
 -- | -- | --
-Java | Java 21 (JDK or JRE) | SeaDAS 10 requires Java 21. JRE-bundled installers are provided for all platforms; users may also use the non-JRE installers with their own system Java 21 installation.
+Java | Java 21 (JDK or JRE) | SeaDAS 12 requires Java 21. JRE-bundled installers are provided for all platforms; users may also use the non-JRE installers with their own system Java 21 installation.
 Bash | 4.x | Required only for OCSSW science processing. Bash 3.x may work but is not officially tested.
 Python | 3.8 or above  | Required only for OCSSW science processing. The requests library (2.18+ or newer) must also be installed.
 
