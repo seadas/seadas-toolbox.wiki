@@ -1,4 +1,4 @@
-This guide explains how to download, install, and run **SeaDAS** using platform-specific installers **without a bundled Java Runtime Environment (JRE)**.
+This guide explains how to download, install, and run **SeaDAS 11** using platform-specific installers **without a bundled Java Runtime Environment (JRE)**.
 
 These installers require **Java 21 (JDK)** to already be installed on your system.
 
@@ -23,7 +23,7 @@ Expected output:
 
 Download the installer for your platform from:
 
-➡️ https://oceancolor.gsfc.nasa.gov/fileshare/aynur_abdurazik/
+➡️ https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code
 
 
 <p data-start="1105" data-end="1131">Available installer files:</p>
@@ -48,11 +48,11 @@ Below are platform-specific instructions.
 
 1. Open Terminal and make the installer executable:
 
-     `chmod +x seadas_10.0.0_mac_installer_no_bundled_jre.sh`
+     `chmod +x seadas_11.0.0_mac_installer_no_bundled_jre.sh`
 
 2. Run the installer:
 
-     `./seadas_10.0.0_mac_installer_no_bundled_jre.sh`
+     `./seadas_11.0.0_mac_installer_no_bundled_jre.sh`
 
 3. When the JDK Path panel appears, enter the path to your Java 21 JDK.
 
@@ -72,11 +72,11 @@ Go to:
 
 1. Make the installer executable:
 
-    `chmod +x seadas_10.0.0_linux64_installer_no_bundled_jre.sh`
+    `chmod +x seadas_11.0.0_linux64_installer_no_bundled_jre.sh`
 
 2. Run the installer:
 
-     `./seadas_10.0.0_linux64_installer_no_bundled_jre.sh`
+     `./seadas_11.0.0_linux64_installer_no_bundled_jre.sh`
 
 3. When prompted, enter the Java 21 JDK path.
  
@@ -96,7 +96,7 @@ Instead, it automatically searches for a valid `Java 21 JDK` installation.
 
 1. Double-click the installer:
 
-    `seadas_10.0.0_windows64_installer_no_bundled_jre.exe`
+    `seadas_11.0.0_windows64_installer_no_bundled_jre.exe`
 
 2. The installer will:
 
