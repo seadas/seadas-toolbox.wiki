@@ -19,6 +19,7 @@
 
 
 - **Automated OCSSW Docker Management** – SeaDAS now automatically starts the OCSSW Docker container when needed, launches Docker Desktop, downloads the required container image if necessary, and restarts the container if it stops.
+
 - **Platform and Performance Updates** – Integrated SNAP 14.0.1.  Increased the default maximum JVM heap size to 12 GB.
 
 
