@@ -38,7 +38,7 @@ SeaDAS Toolbox can be installed directly into the SNAP software.  With this plug
 
 SNAP Version | Download 
 --- | --- 
-SNAP 13.0.0 | [Download SeaDAS Toolbox](https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/11.0.0/seadas-toolbox-11.0.0-plugin-for-snap-13.0.0.zip) 
-SNAP 13.0.1 | TBD
+SNAP 14.0.0 | TBD
+SNAP 14.0.1 | [Download SeaDAS Toolbox](https://oceandata.sci.gsfc.nasa.gov/directdataaccess/SeaDAS/installer/12.0.0/seadas-toolbox-12.0.0-plugin-for-snap-14.0.1.zip)
 
 
