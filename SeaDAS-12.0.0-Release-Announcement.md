@@ -11,7 +11,7 @@
 
 
 
-- **File Reader Enhancements** – Implements file reader caching to significantly improves system performance when loading and opening files.  Supports Version-4 of HARP2 and SPEXone level-2 data
+- **File Reader** – Implements file reader caching to significantly improves system performance when loading and opening files.  Supports Version-4 of HARP2 and SPEXone level-2 data
 
 
 
