@@ -1,116 +1,163 @@
-Instructions for the download, installation and run of SeaDAS 9.x or 8.x.  These instructions are platform specific.  For instructions on subsequent installation of the OCSSW science processors click here.  link TBD
+# SeaDAS 11 Download, Installation and Run Instructions
 
-In this documentation the following generic notation is used:
-* `{version}` = the SeaDAS Platform version number.
-  *  For example: `8.1.0`.
-* `{SEADAS_HOME}` = the full directory path where SeaDAS is installed.
-  * For example: `/Users/pierssellers/Applications/seadas-8.1.0`.
- 
-***
+Instructions for the download, installation, and run of **SeaDAS 11**.  
+These instructions are platform specific.  
+For instructions on subsequent installation of the OCSSW science processors click [here.](https://www.earthdata.nasa.gov/data/tools/seadas/build-seadas-science-processing-code)
+
+---
+
+### Generic Notation
+
+* `{version}` = the SeaDAS Platform version number.  
+  * Example: `11.0.0`
+* `{SEADAS_HOME}` = the full directory path where SeaDAS is installed.  
+  * Example: `/Users/jdoe/Applications/seadas-11.0.0`
+
+---
 ### For Windows Users
 
-#### To download SeaDAS:
-1. Download the latest Windows installer file `seadas_{version}_windows_installer.exe` from https://seadas.gsfc.nasa.gov/downloads.  
-    * For example: `seadas_8.1.0_windows_installer.exe`.
+#### To download SeaDAS
+1. Download the latest Windows installer file  
+   `seadas_{version}_windows_installer.exe`  
+   from [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code).  
+   * Example: `seadas_11.0.0_windows_installer.exe`
 
+#### To install SeaDAS
+1. Navigate to the downloaded file location and double-click the installer icon.  
+2. Follow the on-screen instructions to complete installation.  
+3. The installer will create a **desktop icon** for launching the SeaDAS application.
 
-#### To install SeaDAS:
+#### To run SeaDAS
+1. Click the **SeaDAS** desktop icon — or launch from  
+   **Start Menu → SeaDAS**.
 
-1. Navigate to the downloaded file location and double click on the installer icon.
-2. Once the installer window launches, follow the prompted instructions to complete the installation.
-3. The installer will create a desktop icon for launching the SeaDAS application. 
+---
 
-#### To run SeaDAS:
-
-1. Click on the SeaDAS application icon
-
-
-
-***
 ### For Linux Users
 
-#### To download SeaDAS:
-1. Download the latest Linux installer file `seadas_{version}_linux_installer.sh` from https://seadas.gsfc.nasa.gov/downloads.  
-    * For example: `seadas_8.1.0_linux_installer.sh`.
+
+#### To download SeaDAS
+1. Download the latest Linux installer file  
+   `seadas_{version}_linux_installer.sh`  
+   from [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code).  
+   * Example: `seadas_11.0.0_linux_installer.sh`
+
+#### To install SeaDAS
+  1. The Linux installer is a shell script.  
+   You may need to make it executable first:
+  ` $ chmod +x seadas_{version}_linux_installer.sh`
+
+   2. Then run it  in a <span style="color:#007ACC">terminal window</span>:
+
+   `$ sh seadas_{version}_mac_installer.sh`
 
 
-#### To install SeaDAS:
+  * Example: `$ sh seadas_11.0.0_linux_installer.sh`
 
-1. The Linux installer is a shell script. It can be executed in a terminal window with the following command line statement:
-
-        $ sh seadas_{version}_linux_installer.sh 
-    * For example: `$ sh seadas_8.1.0_linux_installer.sh`
-
-2. Once the installer window launches, follow the prompted instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
-
-#### To run SeaDAS from a clickable Desktop browser window:
-1. Click on the file: `{SEADAS_HOME}/bin/seadas.desktop`
-
-#### To run SeaDAS from your Desktop task bar:
-1. Within the file browser window, click and drag the file `{SEADAS_HOME}/bin/seadas.desktop` onto your task bar.  Now the task bar contains a link to your seadas launcher and you can launch seadas directly from the task bar.
-
-#### To run SeaDAS from within a terminal window (at the command line):
-1. Once SeaDAS is installed, you can launch SeaDAS by executing the `seadas` script from within a terminal window:
-
-        $ sh {SEADAS_HOME}/bin/seadas
-* **Shortcut Option 1**: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your login file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
-
-        export PATH={SEADAS_HOME}/bin:$PATH
-  * You can then run seadas with the following command line:
-
-        $ sh seadas
-* **Shortcut Option 2**: Add an alias to `{SEADAS_HOME}/bin` in your system environment.  Add the following line to your login file `~/.bashrc` (replacing `{SEADAS_HOME}` with the actual directory path):
-
-        alias seadas="sh {SEADAS_HOME}/bin/seadas"
-  * You can then run seadas with the following command line:
-
-        $ seadas
+   3. Follow the on-screen instructions and choose your install location ({SEADAS_HOME}).
 
 
+#### To run SeaDAS 
 
-  
-***
-### For Mac Users
+##### 1. from Finder
+   Double-click the application file:  
 
-#### To download SeaDAS:
-1. Download the latest Mac installer file `seadas_{version}_mac_installer.sh` from https://seadas.gsfc.nasa.gov/downloads.  
-    * For example: `seadas_8.1.0_mac_installer.sh`.
+      `{SEADAS_HOME}/bin/seadas.app`
 
+##### 2. from the Dock
 
-#### To install SeaDAS:
-
-1. The Mac installer is a shell script. It can be executed in a terminal window with the following command line statement:
-
-        $ sh seadas_{version}_mac_installer.sh 
-    * For example: `$ sh seadas_8.1.0_mac_installer.sh`
-
-2. Once the installer window launches, follow the instructions to complete the installation. The installer will ask where you wish the SeaDAS application to be installed: `{SEADAS_HOME}`.
-
-#### To run SeaDAS from a clickable Desktop browser window:
-
-1. Click on the file: `{SEADAS_HOME}/bin/seadas.app`
-
-#### To run SeaDAS from your Desktop task bar:
-1. Add the SeaDAS icon launcher to your Mac screen dock:  Once SeaDAS is open, its icon will appear in your Mac screen Dock.  To add SeaDAS to the dock, right click on the icon and select "Keep in Dock".
-
-#### To run SeaDAS from within a terminal window (at the command line):
-
-1. From within a terminal window, execute the following command line:
- 
-         $ {SEADAS_HOME}/bin/seadas
-* **Shortcut Option 1**: Add `{SEADAS_HOME}/bin` to your environment path.  Add the following line to your login file `~/.profile` or `~/.bash_profile` (replacing `{SEADAS_HOME}` with the actual directory path):
-
-        export PATH={SEADAS_HOME}/bin:$PATH
-  * You can then run seadas with the following command line:
-
-        $ seadas
-* **Shortcut Option 2**: Add an alias to `{SEADAS_HOME}/bin` in your system environment.  Add the following line to your login file `~/.profile` or `~/.bash_profile` (replacing `{SEADAS_HOME}` with the actual directory path):
-
-        alias seadas={SEADAS_HOME}/bin/seadas
-  * You can then run seadas with the following command line:
-
-        $ seadas
+   1. Once SeaDAS is open, its icon appears in the Dock.  
+   2. Right-click the icon and select **Keep in Dock** for future access.
 
 
+##### 3. from a terminal
+
+   ###### 1. Launch directly using:
+
+     `$ {SEADAS_HOME}/bin/seadas`
+
+   ###### 2. (Optional) Add SeaDAS to your PATH for easier launching:
+
+      `export PATH={SEADAS_HOME}/bin:$PATH`
+  Then run:
+
+         `$ seadas`
+
+   ###### 3. (Optional) Or create an alias instead:
+
+     `alias seadas="{SEADAS_HOME}/bin/seadas"`
+ Then run:
+
+      `$ seadas`
+
+---
+### For MacOS Users
+Note: The SeaDAS 11 macOS installer is available only for Apple Silicon (ARM / aarch64) systems.
+Intel macOS is not currently supported.
+#### To download SeaDAS
+
+1. Download the latest macOS installer file from [https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code](https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code).  
+   The file may be provided as either:
+   * a shell script (`seadas_{version}_mac_aarch_installer.sh`), or  
+   * a disk image (`seadas_{version}_mac_aarch_installer.dmg`).
+2. Example:  
+   * `seadas_11.0.0_mac_aarch_installer.sh`  
+   * `seadas_11.0.0_mac_aarch_installer.dmg`
+
+#### To install SeaDAS
+
+##### Option A – Using the `.sh` installer
+
+1. The macOS installer script may need execution permission:  
+   ```bash
+   $ chmod +x seadas_{version}_mac_aarch_installer.sh
+2. Run the installer in a terminal window:
+   ```bash
+   $ sh seadas_11.0.0_mac_installer.sh
+3. Follow the on-screen instructions and choose your installation directory ({SEADAS_HOME}).
 
 
+##### Option B – Using the .dmg installer
+
+  1. Double-click the .dmg file to open it.
+
+  2. Drag the SeaDAS.app icon into the Applications folder.
+
+  3. When finished, eject the disk image.
+
+**Note**:
+If macOS shows a security warning (**“unverified developer”**), go to
+**System Settings → Privacy & Security**, then click **Allow Anyway** next to the SeaDAS installer.
+
+#### To run SeaDAS 
+
+##### 1. from Finder
+   Double-click the application file:  
+
+      `{SEADAS_HOME}/bin/seadas.app`
+
+##### 2. from the Dock
+
+   1. Once SeaDAS is open, its icon appears in the Dock.  
+   2. Right-click the icon and select **Keep in Dock** for future access.
+
+
+##### 3. from a terminal
+
+   ###### 1. Launch directly using:
+
+     `$ {SEADAS_HOME}/bin/seadas`
+
+   ###### 2. (Optional) Add SeaDAS to your PATH for easier launching:
+
+      `export PATH={SEADAS_HOME}/bin:$PATH`
+  Then run:
+
+         `$ seadas`
+
+   ###### 3. (Optional) Or create an alias instead:
+
+     `alias seadas="{SEADAS_HOME}/bin/seadas"`
+ Then run:
+
+      `$ seadas`
