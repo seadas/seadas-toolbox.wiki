@@ -1,41 +1,38 @@
-This guide explains how to download, install, and run **SeaDAS 11** using platform-specific installers **without a bundled Java Runtime Environment (JRE)**.
+This guide explains how to download, install, and run **SeaDAS 12** using platform-specific installers **without a bundled Java Runtime Environment (JRE)**.
 
-These installers require **Java 21 (JDK)** to already be installed on your system.
+These installers use a **Java 21 or newer** that is already installed on your system. If you don't have one, use the regular installers, which include Java: see [SeaDAS Download, Installation and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions).
 
 # 1. System Requirements
 **Java Requirement**
 
-SeaDAS installers without the bundled JRE require:
+Platform | Java needed
+-- | --
+macOS (Apple Silicon), Linux (x86_64) | Java 21 or newer **JDK**. A JRE is not enough: the Java folder must contain `bin/javac`.
+Windows (x86_64) | Java 21 or newer, **JDK or JRE**.
 
-* Java 21 JDK (Temurin or OpenJDK recommended)
-
-* JRE is NOT sufficient — SeaDAS requires the full JDK.
+Temurin (https://adoptium.net/) or OpenJDK are recommended.
 
 To verify your Java version:
 
-``java -version``
+```
+java -version
+```
 
-Expected output:
+Expected output (any version 21 or newer):
 
-`openjdk version "21.x.x"`
+```
+openjdk version "21.x.x"
+```
 
 # 2. Downloading the Installers
 
-Download the installer for your platform from:
+Download the installer for your platform from the [SeaDAS 12.0.0 Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Download) page (**Download No-JRE** column).
 
-➡️ https://www.earthdata.nasa.gov/data/tools/seadas/installers-source-code
-
-
-<p data-start="1105" data-end="1131">Available installer files:</p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-
-Platform | Installer Type
+Platform | Installer file
 -- | --
-macOS (Apple Silicon) | .sh installer only
-Linux (x86_64) | .sh installer
-Windows (x86_64) | .exe installer (Inno Setup)
-
-</div></div>
+macOS (Apple Silicon) | `seadas_12.0.0_mac_aarch64_installer_no_bundled_jre.sh` (no .dmg without JRE)
+Linux (x86_64) | `seadas_12.0.0_linux64_installer_no_bundled_jre.sh`
+Windows (x86_64) | `seadas_12.0.0_windows64_installer_no_bundled_jre.exe`
 
 ⚠️ macOS installers are available only for Apple Silicon (arm64).
 
@@ -44,131 +41,144 @@ Windows (x86_64) | .exe installer (Inno Setup)
 Below are platform-specific instructions.
 
 ## 3.1 macOS (Apple Silicon)
-(Only .sh installer is provided)
 
 1. Open Terminal and make the installer executable:
 
-     `chmod +x seadas_11.0.0_mac_installer_no_bundled_jre.sh`
+   ```bash
+   chmod +x seadas_12.0.0_mac_aarch64_installer_no_bundled_jre.sh
+   ```
 
 2. Run the installer:
 
-     `./seadas_11.0.0_mac_installer_no_bundled_jre.sh`
+   ```bash
+   ./seadas_12.0.0_mac_aarch64_installer_no_bundled_jre.sh
+   ```
 
-3. When the JDK Path panel appears, enter the path to your Java 21 JDK.
+3. If the installer finds a Java 21+ JDK, it uses it. Otherwise a **JDK Path** panel asks for the JDK folder.
 
-Typical macOS JDK location:
+   Typical macOS JDK location:
 
-     `/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home`
+   ```
+   /Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home
+   ```
 
 4. Proceed with the installation steps until completion.
 
 **If macOS blocks the installer**
 
-Go to:
+Go to **System Settings → Privacy & Security → Allow Anyway**.
 
-**System Settings → Privacy & Security → “Allow Anyway”**
-
-# 3.2 Linux (x86_64)
+## 3.2 Linux (x86_64)
 
 1. Make the installer executable:
 
-    `chmod +x seadas_11.0.0_linux64_installer_no_bundled_jre.sh`
+   ```bash
+   chmod +x seadas_12.0.0_linux64_installer_no_bundled_jre.sh
+   ```
 
 2. Run the installer:
 
-     `./seadas_11.0.0_linux64_installer_no_bundled_jre.sh`
+   ```bash
+   ./seadas_12.0.0_linux64_installer_no_bundled_jre.sh
+   ```
 
-3. When prompted, enter the Java 21 JDK path.
- 
-    Typical Linux JDK locations:
+3. If the installer finds a Java 21+ JDK, it uses it. Otherwise a **JDK Path** panel asks for the JDK folder.
 
-     `/usr/lib/jvm/temurin-21-jdk`
+   Typical Linux JDK locations:
 
-    `/usr/lib/jvm/java-21-openjdk`
+   ```
+   /usr/lib/jvm/temurin-21-jdk
+   /usr/lib/jvm/java-21-openjdk
+   ```
 
-# 3.3 Windows (x86_64)
-(Windows installer automatically detects Java 21. It was created by the Inno Setup Tool, and this is specific to Windows.)
+4. Proceed with the installation steps until completion.
 
-The Windows .exe installer `does not display a JDK panel`.
-Instead, it automatically searches for a valid `Java 21 JDK` installation.
+## 3.3 Windows (x86_64)
 
-**Installation steps**
+1. Close any running SeaDAS.
 
-1. Double-click the installer:
+2. Double-click the installer:
 
-    `seadas_11.0.0_windows64_installer_no_bundled_jre.exe`
+   `seadas_12.0.0_windows64_installer_no_bundled_jre.exe`
 
-2. The installer will:
+3. After the install folder page, a **Select Java** page asks which Java SeaDAS should use. It is filled in with the first Java 21 or newer found in:
 
-* Scan the system for **Java 21 JDK**
+   * the `JAVA_HOME` environment variable
+   * the registry entries of the Oracle JDK installer
+   * the registry entries of the Eclipse Adoptium (Temurin) JDK or JRE installer
 
-* Verify the version
+   Check the folder, or click **Browse** and select the Java folder (the one that contains `bin\java.exe`). Then click **Next**.
 
-* Continue only if a valid Java 21 JDK is present
+   Typical Windows Java folder:
 
-3. Complete the installation wizard normally.
+   ```
+   C:\Program Files\Eclipse Adoptium\jdk-21.0.8.9-hotspot
+   ```
 
-**If Java 21 JDK is NOT detected**
+4. Complete the installation wizard normally.
 
-You will see an error similar to:
+**If the selected folder is not Java 21 or newer**
 
-**SeaDAS requires Java 21 or higher. Please install a Java 21 JDK and try again.**
+The installer shows:
 
-Install the correct JDK (Temurin or OpenJDK), then rerun the installer.
+**No Java 21 or newer was found in "&lt;folder&gt;". Select the folder that contains bin\java.exe of a Java 21 or newer.**
 
-**Typical Windows JDK path**
-
-`C:\Program Files\Eclipse Adoptium\jdk-21`
+Select a different folder, or install Java 21 (for example Temurin from https://adoptium.net/) and run the installer again.
 
 # 4. Launching SeaDAS
 
- **macOS:**
+**macOS:**
 
-   `$SEADAS_HOME/bin/seadas`
+```bash
+{SEADAS_HOME}/bin/seadas
+```
 
- **Linux:**
+**Linux:**
 
-    `$SEADAS_HOME/bin/seadas`
+```bash
+{SEADAS_HOME}/bin/seadas
+```
 
- **Windows:**
+**Windows:**
 
-* Start Menu → SeaDAS
-* Or:
+* **Start Menu → SeaDAS 12**, or the **SeaDAS 12** desktop icon if you created one
+* Or run `{SEADAS_HOME}\bin\seadas64.exe`
 
-      `$SEADAS_HOME/bin/seadas.exe`
+On Windows, SeaDAS runs the OCSSW science processors in Docker. See the [SeaDAS 12 on Windows – User Guide](https://github.com/seadas/seadas/wiki/SeaDAS-12-on-Windows-%E2%80%93-User-Guide).
 
 # 5. Troubleshooting
 
-### **Installer shows “Enter install path” at top of the JDK panel (macOS/Linux)**
+### Installer stops after entering the JDK path (macOS/Linux)
 
-This is normal for the JDKPanel.
-Continue by supplying a valid Java 21 JDK directory.
-
-### Installer stops after entering JDK path (macOS/Linux)
-
-Most common cause: incorrect JDK path
+Most common cause: the path is not a Java 21+ JDK. It must be the JDK home folder (the one containing `bin/javac`), not its `bin` folder, and not a JRE.
 
 Verify:
 
-`<your-path>/bin/java -version`
+```bash
+<your-path>/bin/java -version
+<your-path>/bin/javac -version
+```
 
 ### macOS blocks the installer
 
-Allow it via:
+Allow it via **System Settings → Privacy & Security → Allow Anyway**.
 
-System Settings → Privacy & Security → Allow Anyway
+### SeaDAS should use a different Java after installation
 
+The Java that SeaDAS uses is set by the `jdkhome` line in `{SEADAS_HOME}/etc/seadas.conf` (and `{SEADAS_HOME}/etc/snap.conf`). Edit it to point at another Java 21+ folder, for example:
+
+```
+jdkhome="/usr/lib/jvm/temurin-21-jdk"
+```
 
 # 6. Summary
 
-* Install **Java 21 JDK** before running the installer.
+* Install **Java 21 or newer** before running the installer: a JDK on macOS/Linux, a JDK or JRE on Windows.
 
-* macOS/Linux installers will prompt for the JDK path.
+* macOS/Linux installers use a Java 21+ JDK they find, and otherwise ask for the JDK path.
 
-* Windows installer automatically checks for Java 21.
+* The Windows installer finds Java 21+ itself and shows it on the **Select Java** page, where you can change it.
 
-* Use chmod +x before running .sh installers.
+* Use `chmod +x` before running `.sh` installers.
 
-* You can update jdkhome later via seadas.conf.
-
- 
+* You can change the Java later via `jdkhome` in `etc/seadas.conf` and `etc/snap.conf`.
