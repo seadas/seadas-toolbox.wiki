@@ -2,7 +2,7 @@ Instructions for the download, installation, and run of **SeaDAS 12**.
 These instructions are platform specific.  
 For instructions on subsequent installation of the OCSSW science processors click [here.](https://www.earthdata.nasa.gov/data/tools/seadas/build-seadas-science-processing-code)
 
-The installers below include Java (a bundled Java 21 JRE), so no separate Java installation is needed. If you prefer to use your own Java, see [SeaDAS Download,Installation Without Bundled JRE and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-Without-Bundled-JRE-and-Run-Instructions).
+The installers below include Java (a bundled Java 21 JRE), so no separate Java installation is needed. If you prefer to use your own Java, see [SeaDAS Download, Installation Without Bundled JRE and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-Without-Bundled-JRE-and-Run-Instructions).
 
 ---
 
