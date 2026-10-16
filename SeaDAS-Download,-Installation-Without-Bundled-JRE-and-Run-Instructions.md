@@ -1,6 +1,6 @@
 This guide explains how to download, install, and run **SeaDAS 12** using platform-specific installers **without a bundled Java Runtime Environment (JRE)**.
 
-These installers use a **Java 21 or newer** that is already installed on your system. If you don't have one, use the regular installers, which include Java: see [SeaDAS Download, Installation and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions).
+These installers use a **Java 21 or newer** that is already installed on your system. If you don't have one, use the regular installers, which include Java: see [SeaDAS-Download,-Installation-Without-Bundled-JRE-and-Run-Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions).
 
 # 1. System Requirements
 **Java Requirement**
