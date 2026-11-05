@@ -106,6 +106,15 @@ num_cache=2000
 
 ***
 
+> [!NOTE]
+> * STEP 1:
+>   * You may alternatively define all parameters and not include the suite. 
+>   * Setting suite=CHL_SB causes the default value of the parameter “l3bprod” to become “chlor_a” and the default value of the parameter “flaguse” to be set for a full set of quality flags.  Any parameters can be modified to override the suite default values by explicitly setting them.
+>   * The parameter “rowgroup” is increased over the smaller default to improve performance when run at high resolution for many files.
+>
+> * STEP 2:
+>   * The parameter “num_cache” is increased over the smaller default to improve performance when run for many files at high resolution.
+>   * The parameter “product” may be left blank, as a blank entry will map all products in the binned file.
 
 
 > [!TIP]
