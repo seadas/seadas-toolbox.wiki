@@ -100,7 +100,7 @@ num_cache=2000
 
 * Run the science processor `l3mapgen`
 
-<img width="1131" height="856" alt="l3mapgen_full_masking" src="https://github.com/user-attachments/assets/44a48d9f-f8e3-44a0-9516-5d0be8a46e40" />
+<img alt="l3mapgen_full_masking" src="https://github.com/user-attachments/assets/44a48d9f-f8e3-44a0-9516-5d0be8a46e40" />
 
 
 
