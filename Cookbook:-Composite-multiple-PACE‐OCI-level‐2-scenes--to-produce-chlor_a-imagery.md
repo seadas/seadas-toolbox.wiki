@@ -35,11 +35,11 @@
 <img width="833" height="432" alt="image" src="https://github.com/user-attachments/assets/192fa7da-008a-44e0-892b-0c7390522601" />
 </p>
 
-## How to run from Command Line
+## To run from the command line
 
 ### Step 1: 
 
-* Run the processor `l2bin` (using `suite=CHL_SB` which applies full quality masking)
+* Run the science processor `l2bin` (using `suite=CHL_SB` which applies full quality masking)
 
 ```
 l2bin par=l2bin_chl_full_masking.par
@@ -65,7 +65,15 @@ PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
 
 
 
-## How to run from GUI
+## To run from the SeaDAS GUI
+
+### Step 1: 
+
+* Run the science processor `l2bin` (using `suite=CHL_SB` which applies full quality masking)
+
+
+<img width="975" height="753" alt="l2bin_full_masking" src="https://github.com/user-attachments/assets/dca849b6-1235-4df1-b048-33bc269f564e" />
+
 
 
 
