@@ -1,7 +1,7 @@
 ***
 
 ## Example 1: Aggregation with masking 
-
+### Goal:
 
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Goal: to create a level-3 binned file and a level-3 mapped file of the “chlor_a” product from one or more source PACE-OCI level-2 files while applying full quality masking.  
 
@@ -34,12 +34,15 @@
 
 
 > [!NOTE]
-> This tutorial is based on `SeaDAS 11.0.0`.  Earlier SeaDAS versions do not support this feature.
+> Input files used: 
+> * PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
+> * PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
 
 
 
 
-## Workflow:
+
+### Workflow:
 
 <p align="center">
 <img width="833" height="432" alt="image" src="https://github.com/user-attachments/assets/192fa7da-008a-44e0-892b-0c7390522601" />
