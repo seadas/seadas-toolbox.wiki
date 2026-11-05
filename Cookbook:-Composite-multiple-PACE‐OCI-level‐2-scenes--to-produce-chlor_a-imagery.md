@@ -3,7 +3,7 @@
 # Example 1: Aggregation with masking 
 ## Overview: 
 
-#### Goal: Create a level-3 binned file and a level-3 mapped file of the “chlor_a” product from one or more source PACE-OCI level-2 files while applying full quality masking.
+### Goal: Create a level-3 binned file and a level-3 mapped file of the “chlor_a” product from one or more source PACE-OCI level-2 files while applying full quality masking.
 
 
 * Source PACE-OCI level-2 OC_BGC files:
@@ -109,6 +109,6 @@ num_cache=2000
 
 
 > [!TIP]
-> After adding your region, verify it by selecting it in the GUI to see whether the fields '**North**', '**South**', '**West**' and '**East**' are correctly populated.  Be aware that these fields get converted to a signed decimal format.  So in example, an entry in the '****~/.seadas/auxdata/regions/user_regions.txt****' whose '**West**' component is '**77°30′00″W**' would appear in the '**West**' field as '**-77.5**'.
+> TBD
 
 
