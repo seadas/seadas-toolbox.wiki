@@ -37,11 +37,13 @@
 
 ## Step 1:
 
-* Run l2bin (using suite=CHL_SB which applies full quality masking)
+* Run `l2bin` (using `suite=CHL_SB` which applies full quality masking)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`l2bin par=l2bin_chl_full_masking.par`
+```
+l2bin par=l2bin_chl_full_masking.par
+```
 
-* Where "l2bin_chl_full_masking.par":
+* Where `l2bin_chl_full_masking.par`:
 ```
 ifile=l2files_BGC.txt	
 ofile=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
@@ -52,14 +54,15 @@ resolution=1
 rowgroup=2000
 ```
 
-
-* l2files_BGC.txt
-
+* Where: `l2files_BGC.txt`:
 
 ```
 PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
 PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
 ```
+
+
+
 
 
 
