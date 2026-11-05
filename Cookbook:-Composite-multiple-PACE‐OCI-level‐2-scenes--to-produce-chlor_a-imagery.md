@@ -93,7 +93,7 @@ num_cache=2000
 * Run the science processor `l2bin` (using `suite=CHL_SB` which applies full quality masking)
 
 
-<img width="975" height="753" alt="l2bin_full_masking" src="https://github.com/user-attachments/assets/dca849b6-1235-4df1-b048-33bc269f564e" />
+<img alt="l2bin_full_masking" src="https://github.com/user-attachments/assets/dca849b6-1235-4df1-b048-33bc269f564e" />
 
 
 ### Step 2: 
