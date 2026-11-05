@@ -1,9 +1,9 @@
 ***
 
 # Example 1: Aggregation with masking 
-## Goal: 
+## Overview: 
 
-Create a level-3 binned file and a level-3 mapped file of the “chlor_a” product from one or more source PACE-OCI level-2 files while applying full quality masking.
+#### Goal: Create a level-3 binned file and a level-3 mapped file of the “chlor_a” product from one or more source PACE-OCI level-2 files while applying full quality masking.
 
 
 * Source PACE-OCI level-2 OC_BGC files:
@@ -14,25 +14,11 @@ Create a level-3 binned file and a level-3 mapped file of the “chlor_a” prod
 </p>
 
 * Output level-3 mapped file (scene1, scene2)
-
-
-
  
 <p align="center">
 <img width="704" height="325" alt="image" src="https://github.com/user-attachments/assets/ecde9308-6bb9-4206-9179-0c8717578447" />
 
 </p>
-
-
-
-
-
-
-
-
-
-
-
 
 > [!NOTE]
 > Input files used: 
@@ -43,15 +29,28 @@ Create a level-3 binned file and a level-3 mapped file of the “chlor_a” prod
 
 
 
-### Workflow:
+## Workflow:
 
 <p align="center">
 <img width="833" height="432" alt="image" src="https://github.com/user-attachments/assets/192fa7da-008a-44e0-892b-0c7390522601" />
-
-
-
-
 </p>
+
+## Step 1:
+Run l2bin (using suite=CHL_SB which applies full quality masking)
+
+`l2bin par=l2bin_chl_full_masking.par`
+
+l2bin_chl_full_masking.par
+`
+ifile=l2files_BGC.txt	
+ofile=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
+suite=CHL_SB
+prodtype=regional
+l3bprod=chlor_a
+resolution=1
+rowgroup=2000
+`
+
 
 
 ***
