@@ -35,15 +35,17 @@
 <img width="833" height="432" alt="image" src="https://github.com/user-attachments/assets/192fa7da-008a-44e0-892b-0c7390522601" />
 </p>
 
-## Step 1:
+## How to run from Command Line
 
-* Run `l2bin` (using `suite=CHL_SB` which applies full quality masking)
+### Step 1: 
+
+* Run the processor `l2bin` (using `suite=CHL_SB` which applies full quality masking)
 
 ```
 l2bin par=l2bin_chl_full_masking.par
 ```
 
-* Where `l2bin_chl_full_masking.par`:
+* With text file `l2bin_chl_full_masking.par`:
 ```
 ifile=l2files_BGC.txt	
 ofile=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
@@ -54,7 +56,7 @@ resolution=1
 rowgroup=2000
 ```
 
-* Where: `l2files_BGC.txt`:
+* And with text file `l2files_BGC.txt`:
 
 ```
 PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
@@ -62,6 +64,8 @@ PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
 ```
 
 
+
+## How to run from GUI
 
 
 
