@@ -135,7 +135,19 @@ Run the science processor `l2bin` (with full quality masking).
 
 ### Step 2: 
 
-* Run the science processor `l3mapgen`
+Run the science processor `l3mapgen` to create a level-3 mapped image of the level-3 binned file.
+
+* Open `l3mapgen GUI` (`Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen`)
+* Specify `ifile` = `PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc`
+* Select/specify the following:
+  * `product` = `chlor_a` (if left blank it will map all the products)
+  * (optional) `projection` = `platecarree` 
+  * (optional) `resolution` = `1km` 
+  * (optional) `num_cache` = `2000`
+* (optional) `ofile` = `PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc`
+* Click `Run`
+
+
 
 <p align="center">
 <img alt="l3mapgen_full_masking" src="https://github.com/user-attachments/assets/44a48d9f-f8e3-44a0-9516-5d0be8a46e40" />
