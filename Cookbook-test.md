@@ -116,15 +116,19 @@ num_cache=2000
 
 * Run the science processor `l2bin` (with full quality masking)
 
+<p align="center">
+<img width="975" height="753" alt="Screenshot 2026-11-06 at 11 58 57 AM" src="https://github.com/user-attachments/assets/29a1116c-988b-4ea0-b8d4-1119d0469f2e" />
+</p>
 
-<img alt="l2bin_full_masking" src="https://github.com/user-attachments/assets/dca849b6-1235-4df1-b048-33bc269f564e" />
 
 
 ### Step 2: 
 
 * Run the science processor `l3mapgen`
 
+<p align="center">
 <img alt="l3mapgen_full_masking" src="https://github.com/user-attachments/assets/44a48d9f-f8e3-44a0-9516-5d0be8a46e40" />
+</p>
 
 
 
