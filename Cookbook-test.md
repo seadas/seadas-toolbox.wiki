@@ -44,12 +44,12 @@ Create a text-based file containing all input level-2 file names.
 Contents of text-based file `l2files_BGC.txt`:
 
 ```
-PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
-PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
 ```
 
-> [!NOTE] 
-> * You should in general always the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.
+> [!CAUTION] 
+> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.
 
 
 
