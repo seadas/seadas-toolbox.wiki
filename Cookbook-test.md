@@ -1,6 +1,6 @@
 ***
 
-# Example 1: Aggregation with full masking 
+# Aggregation with full masking 
 ## Overview: 
 
 **Goal:** Create a level-3 binned file and a level-3 mapped file of the “chlor_a” product from one or more source PACE-OCI level-2 files while applying full quality masking.
@@ -84,7 +84,7 @@ rowgroup=2000
 
 
 > [!NOTE]
-> * If `flaguse` is not specified then then defaults will be used.  The entry shown in this example is the defaults, so its inclusion is optional.
+> * If `flaguse` is not specified then then defaults will be used.  The `flaguse` entry shown in this example is the defaults, so its inclusion is optional.
 
 
 
