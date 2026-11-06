@@ -120,11 +120,11 @@ Run the science processor `l2bin` (with full quality masking).
 * Specify `ifile` = `l2files_BGC.txt`
 * Select/specify the following:
   * `l3bprod` = `chlor_a` (otherwise it will bin all the products)
-  * `resolution` = `1` (this is optional)
-  * `rowgroup` = `2000` (this is optional)
+  * (optional) `resolution` = `1` 
+  * (optional) `rowgroup` = `2000` 
 * `flaguse` gets auto-filled (edit if desired)
 * `prodtype` gets auto-filled as `regional` 
-* Specify (if desired) `ofile`=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
+* (optional) `ofile` = `PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc`
 * Click `Run`
 
 
