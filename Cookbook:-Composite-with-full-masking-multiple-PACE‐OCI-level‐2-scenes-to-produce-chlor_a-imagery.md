@@ -114,7 +114,18 @@ num_cache=2000
 
 ### Step 1: 
 
-* Run the science processor `l2bin` (with full quality masking)
+Run the science processor `l2bin` (with full quality masking).
+
+* Open `l2bin` GUI (`Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
+* Specify `ifile=l2files_BGC.txt`
+* Select/specify the following:
+  * `prodtype=regional`
+  * `l3bprod=chlor_a` (otherwise it will bin all the products)
+  * `resolution=1` (this is optional)
+  * `rowgroup=2000` (this is optional)
+* Specify (if desired) `ofile`=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
+* Click `Run`
+
 
 <p align="center">
 <img alt="Screenshot 2026-11-06 at 11 58 57 AM" src="https://github.com/user-attachments/assets/29a1116c-988b-4ea0-b8d4-1119d0469f2e" />
