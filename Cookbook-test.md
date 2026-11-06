@@ -3,17 +3,17 @@
 # Example 1: Aggregation with full masking 
 ## Overview: 
 
-### Goal: Create a level-3 binned file and a level-3 mapped file of the “chlor_a” product from one or more source PACE-OCI level-2 files while applying full quality masking.
+**Goal:** Create a level-3 binned file and a level-3 mapped file of the “chlor_a” product from one or more source PACE-OCI level-2 files while applying full quality masking.
 
 
-Source PACE-OCI level-2 OC_BGC files:
+**Input:** Two PACE-OCI level-2 OC_BGC files (shown in images).
 <p align="center">
 <img width="256" height="324" alt="image" src="https://github.com/user-attachments/assets/8be56414-8738-4ba3-a506-5b31a827a2a9" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="256" height="325" alt="image" src="https://github.com/user-attachments/assets/50854166-52bf-41d1-9ff0-c62dc2b12bc3" />
 </p>
 
-Output level-3 mapped file (scene1, scene2)
+**Output:** Level-3 binned file and a level-3 mapped file (shown in image):
  
 <p align="center">
 <img width="704" height="325" alt="image" src="https://github.com/user-attachments/assets/ecde9308-6bb9-4206-9179-0c8717578447" />
