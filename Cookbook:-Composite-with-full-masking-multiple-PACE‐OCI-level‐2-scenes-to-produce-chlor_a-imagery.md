@@ -116,7 +116,7 @@ num_cache=2000
 
 Run the science processor `l2bin` (with full quality masking).
 
-* Open `l2bin` GUI (`Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
+* Open `l2bin GUI` (`Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
 * Specify `ifile` = `l2files_BGC.txt`
 * Select/specify the following:
   * `l3bprod` = `chlor_a` (otherwise it will bin all the products)
