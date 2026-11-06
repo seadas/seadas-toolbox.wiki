@@ -29,9 +29,18 @@
 
 ## Workflow:
 
+**Step 1:**
 <p align="center">
-<img width="833" height="432" alt="image" src="https://github.com/user-attachments/assets/192fa7da-008a-44e0-892b-0c7390522601" />
+<img width="597" height="165" alt="Screenshot 2026-11-06 at 11 28 10 AM" src="https://github.com/user-attachments/assets/10ef2f87-144c-40e3-ba68-561a11ffc8bd" />
 </p>
+
+**Step 2:**
+<p align="center">
+<img width="675" height="80" alt="Screenshot 2026-11-06 at 11 28 01 AM" src="https://github.com/user-attachments/assets/58fe110f-3227-4495-9213-9a188c2fe3de" />
+</p>
+
+
+
 
 ## To run from the command line
 
@@ -65,13 +74,16 @@ Contents of text-based file `l2bin_chl_full_masking.par`:
 ```
 ifile=l2files_BGC.txt	
 ofile=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
-suite=CHL
 prodtype=regional
 l3bprod=chlor_a
+flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
 resolution=1
 rowgroup=2000
 ```
 
+
+> [!NOTE]
+> * If `flaguse` is not specified then then defaults will be used.  The entry shown in this example is the defaults, so its inclusion is optional.
 
 
 
