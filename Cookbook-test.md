@@ -54,7 +54,7 @@ Contents of text-based file `l2files_BGC.txt`:
 
 ### Step 1: 
 
-Run the science processor `l2bin` (using `suite=CHL_SB` which applies full quality masking).
+Run the science processor `l2bin` (using `suite=CHL` which applies full quality masking).
 
 Command:
 ```
@@ -65,7 +65,7 @@ Contents of text-based file `l2bin_chl_full_masking.par`:
 ```
 ifile=l2files_BGC.txt	
 ofile=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
-suite=CHL_SB
+suite=CHL
 prodtype=regional
 l3bprod=chlor_a
 resolution=1
@@ -101,7 +101,7 @@ num_cache=2000
 
 ### Step 1: 
 
-* Run the science processor `l2bin` (using `suite=CHL_SB` which applies full quality masking)
+* Run the science processor `l2bin` (using `suite=CHL` which applies full quality masking)
 
 
 <img alt="l2bin_full_masking" src="https://github.com/user-attachments/assets/dca849b6-1235-4df1-b048-33bc269f564e" />
@@ -120,7 +120,7 @@ num_cache=2000
 > [!NOTE]
 > * STEP 1:
 >   * You may alternatively define all parameters and not include the suite. 
->   * Setting suite=CHL_SB causes the default value of the parameter “l3bprod” to become “chlor_a” and the default value of the parameter “flaguse” to be set for a full set of quality flags.  Any parameters can be modified to override the suite default values by explicitly setting them.
+>   * Setting suite=CHL causes the default value of the parameter “l3bprod” to become “chlor_a” and the default value of the parameter “flaguse” to be set for a full set of quality flags.  Any parameters can be modified to override the suite default values by explicitly setting them.
 >   * The parameter “rowgroup” is increased over the smaller default to improve performance when run at high resolution for many files.
 >
 > * STEP 2:
