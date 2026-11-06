@@ -42,7 +42,6 @@
 
 
 
-## To run from the command line
 
 ### Step 0:
 
@@ -60,10 +59,12 @@ Contents of text-based file `l2files_BGC.txt`:
 
 
 
+## Running from the command line:
+
 
 ### Step 1: 
 
-Run the science processor `l2bin` (using `suite=CHL` which applies full quality masking).
+Run the science processor `l2bin` (with full quality masking).
 
 Command:
 ```
@@ -109,11 +110,11 @@ num_cache=2000
 
 
 
-## To run from the SeaDAS GUI
+## Running from the SeaDAS GUI:
 
 ### Step 1: 
 
-* Run the science processor `l2bin` (using `suite=CHL` which applies full quality masking)
+* Run the science processor `l2bin` (with full quality masking)
 
 
 <img alt="l2bin_full_masking" src="https://github.com/user-attachments/assets/dca849b6-1235-4df1-b048-33bc269f564e" />
