@@ -159,8 +159,6 @@ Run the science processor `l3mapgen` to create a level-3 mapped image of the lev
 
 > [!NOTE]
 > * STEP 1:
->   * You may alternatively define all parameters and not include the suite. 
->   * Setting suite=CHL causes the default value of the parameter “l3bprod” to become “chlor_a” and the default value of the parameter “flaguse” to be set for a full set of quality flags.  Any parameters can be modified to override the suite default values by explicitly setting them.
 >   * The parameter “rowgroup” is increased over the smaller default to improve performance when run at high resolution for many files.
 >
 > * STEP 2:
