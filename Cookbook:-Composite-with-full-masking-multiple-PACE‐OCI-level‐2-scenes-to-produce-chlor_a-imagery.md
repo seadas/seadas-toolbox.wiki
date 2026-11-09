@@ -82,7 +82,7 @@ resolution=1
 rowgroup=2000
 ```
 
-<a name="Step1 Notes"></a>
+<a name="Notes_Step1"></a>
 > [!NOTE]
 > * If `l3bprod` is not specified then it will bin all the products found in the input level-2 file(s)
 > * If `flaguse` is not specified then the defaults will be used.  The `flaguse` entry shown in this example is the defaults, but its inclusion is optional.
@@ -111,7 +111,7 @@ interp=area
 num_cache=2000
 ```
 
-<a name="Step2 Notes"></a>
+<a name="Notes_Step2"></a>
 > [!NOTE]
 > * If `product` is not specified then it will map all the products found in the input level-3 binned file(s)
 > * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
