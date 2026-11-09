@@ -12,7 +12,7 @@
 <img width="256" height="325" alt="image" src="https://github.com/user-attachments/assets/50854166-52bf-41d1-9ff0-c62dc2b12bc3" />
 </p>
 
-**Output:** A level-3 binned file and a level-3 mapped file ("chlor_a" product is shown in image):
+**Output:** A level-3 binned file and a level-3 mapped file.  The resultant level-3 mapped file will look like this ("chlor_a" product is shown in image):
  
 <p align="center">
 <img width="750" alt="image" src="https://github.com/user-attachments/assets/ecde9308-6bb9-4206-9179-0c8717578447" />
@@ -24,7 +24,7 @@
 
 
 
-**Alternate Output:** To retain all the level-2 data without doing any quality masking, in [Step 1](#Step1), set the `l2bin` parameter `flaguse=NAVFAIL`.  The resultant level-3 mapped file would look like this:
+**Alternate Output:** To retain all the level-2 data without doing any quality masking, in [Step 1](#Step1), set the `l2bin` parameter `flaguse=NAVFAIL`.  The resultant level-3 mapped file would look like this ("chlor_a" product is shown in image):
 
  
 <p align="center">
