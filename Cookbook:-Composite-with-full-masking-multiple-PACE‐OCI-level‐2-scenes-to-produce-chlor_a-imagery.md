@@ -107,6 +107,7 @@ ofile=PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc
 product=chlor_a
 projection=platecarree
 resolution=1km
+interp=area
 num_cache=2000
 ```
 
