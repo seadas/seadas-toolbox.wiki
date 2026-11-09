@@ -24,7 +24,7 @@
 
 
 
-**Output:** A level-3 binned file and a level-3 mapped file ("chlor_a" product is shown in image):
+**Alternate Output:** To retain all the level-2 data without doing any quality masking, the following level-3 binned file and a level-3 mapped file can be made ("chlor_a" product is shown in image):
  
 <p align="center">
 
