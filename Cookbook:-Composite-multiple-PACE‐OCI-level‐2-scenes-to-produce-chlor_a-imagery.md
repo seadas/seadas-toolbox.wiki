@@ -180,11 +180,5 @@ Run the science processor `l3mapgen` to create a level-3 mapped image of the lev
 
 
 
-***
-
-
-
-> [!TIP]
-> TBD
 
 
