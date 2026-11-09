@@ -170,6 +170,7 @@ Run the science processor `l3mapgen` to create a level-3 mapped image of the lev
 
 
 > [!NOTE]
+> * [See notes](#Notes_Step2)
 >   * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
 >   * The parameter `product` may optionally be left blank (in which case a blank entry will map all products in the binned file).
 
