@@ -24,15 +24,13 @@
 
 
 
-**Alternate Output:** To retain all the level-2 data without doing any quality masking, the following level-3 binned file and a level-3 mapped file can be made ("chlor_a" product is shown in image):
+**Alternate Output:** To retain all the level-2 data without doing any quality masking, in [Step 1](#Step1), set the `l2bin` parameter `flaguse=NAVFAIL`.  The resultant level-3 mapped file would look like this:
+
  
 <p align="center">
 
 <img width="750" alt="PACE_OCI_2025062620250626_L3m_DAY_BGC_limited_masking_chlor_a" src="https://github.com/user-attachments/assets/1500d80b-d73b-4120-939a-8b28b34c36a7" />
-> [!NOTE]
-> * The above limited masking image was produced by the setting the `l2bin` parameter `flaguse=NAVFAIL` in Step 1 of this cookbook entry..
 
-</p>
 
 
 
