@@ -54,7 +54,7 @@ Contents of text-based file `l2files_BGC.txt`:
 ```
 
 > [!CAUTION] 
-> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.
+> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load without inclusion of the full pathname.
 
 
 
@@ -131,6 +131,10 @@ Run the science processor `l2bin` (with full quality masking).
 * (optional) `ofile` = `PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc`
 * Click `Run`
 
+> [!NOTE]
+> * If `flaguse` is not specified then then defaults will be used.  The `flaguse` entry shown in this example is the defaults, so its inclusion is optional.
+> * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
+
 
 <p align="center">
 <img alt="Screenshot 2026-11-06 at 11 58 57 AM" src="https://github.com/user-attachments/assets/29a1116c-988b-4ea0-b8d4-1119d0469f2e" />
@@ -152,7 +156,9 @@ Run the science processor `l3mapgen` to create a level-3 mapped image of the lev
 * (optional) `ofile` = `PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc`
 * Click `Run`
 
-
+> [!NOTE]
+>   * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
+>   * The parameter `product` may optionally be left blank (in which case a blank entry will map all products in the binned file).
 
 <p align="center">
 <img alt="l3mapgen_full_masking" src="https://github.com/user-attachments/assets/44a48d9f-f8e3-44a0-9516-5d0be8a46e40" />
