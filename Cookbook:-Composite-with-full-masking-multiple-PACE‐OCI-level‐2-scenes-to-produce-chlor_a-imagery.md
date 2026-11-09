@@ -84,6 +84,7 @@ rowgroup=2000
 
 > [!NOTE]
 > * If `flaguse` is not specified then then defaults will be used.  The `flaguse` entry shown in this example is the defaults, so its inclusion is optional.
+* The parameter “rowgroup” is increased over the smaller default to improve performance when run at high resolution for many files.
 
 
 
@@ -106,6 +107,10 @@ resolution=1km
 num_cache=2000
 ```
 
+
+> [!NOTE]
+>   * The parameter “num_cache” is increased over the smaller default to improve performance when run for many files at high resolution.
+>   * The parameter “product” may be left blank, as a blank entry will map all products in the binned file.
 
 
 
@@ -158,10 +163,6 @@ Run the science processor `l3mapgen` to create a level-3 mapped image of the lev
 ***
 
 > [!NOTE]
-> * STEP 1:
->   * The parameter “rowgroup” is increased over the smaller default to improve performance when run at high resolution for many files.
->
-> * STEP 2:
 >   * The parameter “num_cache” is increased over the smaller default to improve performance when run for many files at high resolution.
 >   * The parameter “product” may be left blank, as a blank entry will map all products in the binned file.
 
