@@ -60,7 +60,7 @@ Contents of text-based file `l2files_BGC.txt`:
 
 ## Running from the command line:
 
-
+<a name="Step1"></a>
 ### Step 1: 
 
 Run the science processor `l2bin` (with full quality masking).
@@ -82,7 +82,7 @@ resolution=1
 rowgroup=2000
 ```
 
-<a name="Notes_Step1"></a>
+
 > [!NOTE]
 > * If `l3bprod` is not specified then it will bin all the products found in the input level-2 file(s)
 > * If `flaguse` is not specified then the defaults will be used.  The `flaguse` entry shown in this example is the defaults, but its inclusion is optional.
@@ -90,7 +90,7 @@ rowgroup=2000
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
 
-
+<a name="Step1"></a>
 ### Step 2: 
 
 Run the science processor `l3mapgen` to create a level-3 mapped image of the level-3 binned file.
@@ -111,7 +111,6 @@ interp=area
 num_cache=2000
 ```
 
-<a name="Notes_Step2"></a>
 > [!NOTE]
 > * If `product` is not specified then it will map all the products found in the input level-3 binned file(s)
 > * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
@@ -142,8 +141,8 @@ Run the science processor `l2bin` (with full quality masking).
 
 
 > [!NOTE]
-> * If `flaguse` is not specified then then defaults will be used.  The `flaguse` entry shown in this example is the defaults, so its inclusion is optional.
-> * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
+> * [See above notes for Step 1](#Step1)
+
 
 
 
@@ -170,9 +169,7 @@ Run the science processor `l3mapgen` to create a level-3 mapped image of the lev
 
 
 > [!NOTE]
-> * [See notes](#Notes_Step2)
->   * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
->   * The parameter `product` may optionally be left blank (in which case a blank entry will map all products in the binned file).
+> * [See above notes for Step 2](#Step2)
 
 
 
