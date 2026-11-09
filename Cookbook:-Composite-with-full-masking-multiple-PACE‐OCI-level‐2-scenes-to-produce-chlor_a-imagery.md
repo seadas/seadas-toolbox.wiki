@@ -84,7 +84,7 @@ rowgroup=2000
 
 > [!NOTE]
 > * If `flaguse` is not specified then then defaults will be used.  The `flaguse` entry shown in this example is the defaults, so its inclusion is optional.
-* The parameter “rowgroup” is increased over the smaller default to improve performance when run at high resolution for many files.
+> * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
 
 
@@ -109,8 +109,8 @@ num_cache=2000
 
 
 > [!NOTE]
->   * The parameter “num_cache” is increased over the smaller default to improve performance when run for many files at high resolution.
->   * The parameter “product” may be left blank, as a blank entry will map all products in the binned file.
+>   * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
+>   * The parameter `product` may optionally be left blank (in which case a blank entry will map all products in the binned file).
 
 
 
