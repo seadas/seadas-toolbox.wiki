@@ -120,7 +120,7 @@ num_cache=2000
 
 ## Running from the SeaDAS GUI:
 
-### Step 1: 
+### Step 1 (GUI): 
 
 Run the science processor `l2bin` (with full quality masking).
 
@@ -148,7 +148,7 @@ Run the science processor `l2bin` (with full quality masking).
 
 
 
-### Step 2: 
+### Step 2 (GUI): 
 
 Run the science processor `l3mapgen` to create a level-3 mapped image of the level-3 binned file.
 
