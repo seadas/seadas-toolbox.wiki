@@ -97,7 +97,7 @@ rowgroup=2000
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
 
-<a name="Step1"></a>
+<a name="Step2"></a>
 ### Step 2 (Command Line): 
 
 Run the science processor `l3mapgen` to create a level-3 mapped image of the level-3 binned file.
@@ -148,7 +148,7 @@ Run the science processor `l2bin` (with full quality masking).
 
 
 > [!NOTE]
-> * [See above notes for Step 1](#Step1)
+> * [See notes for Step 1](#Step1)
 
 
 
@@ -176,7 +176,7 @@ Run the science processor `l3mapgen` to create a level-3 mapped image of the lev
 
 
 > [!NOTE]
-> * [See for Step 2](#Step2) (above)
+> * [See for Step 2](#Step2)
 
 
 
