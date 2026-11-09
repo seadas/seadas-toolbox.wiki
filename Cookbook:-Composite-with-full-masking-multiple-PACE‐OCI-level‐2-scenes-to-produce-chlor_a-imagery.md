@@ -77,6 +77,7 @@ ofile=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
 prodtype=regional
 l3bprod=chlor_a
 flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
+area_weighting=2
 resolution=1
 rowgroup=2000
 ```
@@ -85,6 +86,7 @@ rowgroup=2000
 > [!NOTE]
 > * If `l3bprod` is not specified then it will bin all the products found in the input level-2 file(s)
 > * If `flaguse` is not specified then the defaults will be used.  The `flaguse` entry shown in this example is the defaults, but its inclusion is optional.
+> * The parameter `area_weighting` is set to `2` (`pixel bounding box`) since the binning resolution is close to or higher than the native resolution of the input level-2 file(s).  
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
 
@@ -110,8 +112,9 @@ num_cache=2000
 
 
 > [!NOTE]
->   * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
->   * The parameter `product` may optionally be left blank (in which case a blank entry will map all products in the binned file).
+> * If `product` is not specified then it will map all the products found in the input level-3 binned file(s)
+> * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
+
 
 
 
