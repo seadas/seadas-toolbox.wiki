@@ -2,7 +2,7 @@
 
 ## Overview: 
 
-**Goal:** Create a level-3 binned file and a level-3 mapped file of the “chlor_a” product from one or more source PACE-OCI level-2 files while applying full quality masking.
+**Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `chlor_a` product from one or more source `PACE-OCI` `level-2` files while applying full quality masking.
 
 
 **Input:** Two PACE-OCI level-2 OC_BGC files ("chlor_a" product is shown in images).
@@ -20,7 +20,7 @@
 </p>
 
 > [!NOTE]
-> * It can be observed in this case, that a lot of data of the Black Sea (that was originally in the level-2 files, has been masked out in the output level-3 binned file, and consequently the level-3 mapped image.  This is due to full science quality masking.  Relaxing the masks used can better retain the original data if that is desired.
+> * It can be observed in this case, that a lot of data of the Black Sea (that was originally in the level-2 files, has been masked out in the output level-3 binned file, and consequently the level-3 mapped image.  This is due to full science quality masking.  Relaxing the masks used can better retain the original data if that is desired (see below for Alternate Output)
 
 
 
