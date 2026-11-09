@@ -176,7 +176,7 @@ Run the science processor `l3mapgen` to create a level-3 mapped image of the lev
 
 
 > [!NOTE]
-> * [See for Step 2 (above)](#Step2)
+> * [See for Step 2](#Step2) (above)
 
 
 
