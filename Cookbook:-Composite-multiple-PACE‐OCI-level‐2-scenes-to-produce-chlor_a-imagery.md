@@ -51,7 +51,7 @@
 
 ### Step 0:
 
-Create a text-based file containing all input level-2 file names.
+Create a text-based file containing all input `level-2` file names.
 
 Contents of text-based file `l2files_BGC.txt`:
 
