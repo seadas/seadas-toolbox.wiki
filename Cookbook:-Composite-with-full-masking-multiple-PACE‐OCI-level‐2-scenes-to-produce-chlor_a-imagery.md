@@ -61,7 +61,7 @@ Contents of text-based file `l2files_BGC.txt`:
 ## Running from the command line:
 
 <a name="Step1"></a>
-### Step 1: 
+### Step 1 (Command Line): 
 
 Run the science processor `l2bin` (with full quality masking).
 
@@ -91,7 +91,7 @@ rowgroup=2000
 
 
 <a name="Step1"></a>
-### Step 2: 
+### Step 2 (Command Line): 
 
 Run the science processor `l3mapgen` to create a level-3 mapped image of the level-3 binned file.
 
