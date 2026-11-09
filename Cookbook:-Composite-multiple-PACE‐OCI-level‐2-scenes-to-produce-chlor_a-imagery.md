@@ -91,16 +91,16 @@ rowgroup=2000
 
 
 > [!NOTE]
-> * If `l3bprod` is not specified then it will bin all the products found in the input level-2 file(s)
+> * If `l3bprod` is not specified then it will bin all the products found in the input `level-2` file(s)
 > * If `flaguse` is not specified then the defaults will be used.  The `flaguse` entry shown in this example is the defaults, but its inclusion is optional.
-> * The parameter `area_weighting` is set to `2` (`pixel bounding box`) since the binning resolution is close to or higher than the native resolution of the input level-2 file(s).  
+> * The parameter `area_weighting` is set to `2` (`pixel bounding box`) since the binning resolution is close to or higher than the native resolution of the input `level-2` file(s).  
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
 
 <a name="Step2"></a>
 ### Step 2 (Command Line): 
 
-Run the science processor `l3mapgen` to create a level-3 mapped image of the level-3 binned file.
+Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `level-3 binned` file.
 
 Command:
 ```
@@ -119,7 +119,7 @@ num_cache=2000
 ```
 
 > [!NOTE]
-> * If `product` is not specified then it will map all the products found in the input level-3 binned file(s)
+> * If `product` is not specified then it will map all the products found in the input `level-3 binned` file(s)
 > * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
 
 
@@ -157,7 +157,7 @@ Run the science processor `l2bin` (with full quality masking).
 
 ### Step 2 (GUI): 
 
-Run the science processor `l3mapgen` to create a level-3 mapped image of the level-3 binned file.
+Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `level-3 binned` file.
 
 * Open `l3mapgen GUI` (`Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen`)
 * Specify `ifile` = `PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc`
