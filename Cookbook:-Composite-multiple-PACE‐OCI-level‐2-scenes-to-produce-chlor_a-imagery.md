@@ -30,9 +30,6 @@
 <img width="750" alt="PACE_OCI_2025062620250626_L3m_DAY_BGC_limited_masking_chlor_a" src="https://github.com/user-attachments/assets/1500d80b-d73b-4120-939a-8b28b34c36a7" />
 
 
-> [!NOTE]
-> * It can be observed in this case, that a lot of data of the Black Sea (that was originally in the `level-2` files, has been masked out in the output `level-3 binned` file, and consequently the `level-3 mapped` image.  This is due to full science quality masking.  Relaxing the masks used can better retain the original data if that is desired (see below for Alternate Output)
-
 
 
 
