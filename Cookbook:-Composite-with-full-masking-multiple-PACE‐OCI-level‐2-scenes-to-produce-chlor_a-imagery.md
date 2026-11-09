@@ -83,7 +83,8 @@ rowgroup=2000
 
 
 > [!NOTE]
-> * If `flaguse` is not specified then then defaults will be used.  The `flaguse` entry shown in this example is the defaults, so its inclusion is optional.
+> * If `l3bprod` is not specified then it will bin all the products found in the input level-2 file(s)
+> * If `flaguse` is not specified then the defaults will be used.  The `flaguse` entry shown in this example is the defaults, but its inclusion is optional.
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
 
@@ -168,9 +169,6 @@ Run the science processor `l3mapgen` to create a level-3 mapped image of the lev
 
 ***
 
-> [!NOTE]
->   * The parameter “num_cache” is increased over the smaller default to improve performance when run for many files at high resolution.
->   * The parameter “product” may be left blank, as a blank entry will map all products in the binned file.
 
 
 > [!TIP]
