@@ -89,8 +89,8 @@ ofile=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
 prodtype=regional
 l3bprod=chlor_a
 flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
-area_weighting=2
 resolution=1
+area_weighting=2
 rowgroup=2000
 ```
 
