@@ -61,7 +61,7 @@ Contents of text-based file `l2files_BGC.txt`:
 ```
 
 > [!CAUTION] 
-> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load without inclusion of the full pathname.
+> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
 
 
 
