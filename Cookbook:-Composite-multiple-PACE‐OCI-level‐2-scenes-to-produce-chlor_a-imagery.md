@@ -122,6 +122,8 @@ num_cache=2000
 > * If `product` is not specified then it will map all the products found in the input `level-3 binned` file(s)
 > * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
 
+> [!TIP]
+> * The `platecarree` projection (the most common and simple projection) is being used here as the purpose of this tutorial is more on the binning.  There are many better projections such as `projection=albersconic` or specific to this scene `projection=+proj=laea +lon_0=40.0 +lat_0=40.0`.
 
 
 
