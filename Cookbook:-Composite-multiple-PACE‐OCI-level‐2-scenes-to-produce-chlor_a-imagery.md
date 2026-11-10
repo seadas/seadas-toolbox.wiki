@@ -188,7 +188,7 @@ Here's the filled out `l3mapgen` GUI:
 </p>
 
 ## Concluding Note: 
-This cookbook entry focuses on producing an aggregated mean of the `chlor_a` product.  The approach to binning and mapping would be similar for many other products, though the selection of which flags to mask (what value of `flaguse` to use for `l2bin`) is product dependent.    Besides producing an aggregated mean, there are also other approaches to binning not addressed here, such as using a binning scheme (with no aggregation) based on a max or min value of a particular product.
+This cookbook entry focuses on producing an aggregated mean of the `chlor_a` product.  The approach to binning and mapping would be similar for many other products, though the selection of which flags to mask (what value of `flaguse` to use for `l2bin`) is product dependent.    Besides producing an aggregated mean, there are also other approaches to binning not addressed here, such as using a binning scheme (with no data aggregation) based on a max or min value of a particular product.
 
 
 
