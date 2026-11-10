@@ -134,7 +134,6 @@ num_cache=2000
 Run the science processor `l2bin` (with full quality masking).
 
 * Open `l2bin GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
-* Specify `ifile` = `l2files_BGC.txt`
 * Select/specify the following:
   * `ifile` = `l2files_BGC.txt`
   * `l3bprod` = `chlor_a`
@@ -163,14 +162,15 @@ Run the science processor `l2bin` (with full quality masking).
 
 Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `level-3 binned` file.
 
-* Open `l3mapgen GUI` (`Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen`)
-* Specify `ifile` = `PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc`
+* Open `l3mapgen GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen`)
 * Select/specify the following:
+* Select/specify the following:
+  * `ifile` = `PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc`
   * `product` = `chlor_a` (if left blank it will map all the products)
-  * (optional) `projection` = `platecarree` 
-  * (optional) `resolution` = `1km` 
-  * (optional) `num_cache` = `2000`
-* (optional) `ofile` = `PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc`
+  * `projection` = `platecarree` 
+  * `resolution` = `1km` 
+  * `num_cache` = `2000`
+  * `ofile` = `PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc`
 * Click `Run`
 
 <p align="center">
