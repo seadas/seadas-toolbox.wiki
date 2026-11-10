@@ -29,6 +29,8 @@
 <img width="750" alt="PACE_OCI_2025062620250626_L3m_DAY_BGC_limited_masking_chlor_a" src="https://github.com/user-attachments/assets/1500d80b-d73b-4120-939a-8b28b34c36a7" />
 
 
+https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
+https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
 
 
 
