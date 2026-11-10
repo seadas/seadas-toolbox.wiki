@@ -145,13 +145,17 @@ Run the science processor `l2bin` (with full quality masking).
   * `prodtype` = `regional` 
 * Click `Run`
 
+
+> [!NOTE]
+> * [See notes for Step 1](#Step1)
+
+Here's the filled out `l2bin` GUI:
+
 <p align="center">
 <img alt="Screenshot 2026-11-06 at 11 58 57 AM" src="https://github.com/user-attachments/assets/29a1116c-988b-4ea0-b8d4-1119d0469f2e" />
 </p>
 
 
-> [!NOTE]
-> * [See notes for Step 1](#Step1)
 
 
 
@@ -173,14 +177,18 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
   * `ofile` = `PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc`
 * Click `Run`
 
+> [!NOTE]
+> * [See for notes for Step 2](#Step2)
+
+
+Here's the filled out `l3mapgen` GUI:
+
 <p align="center">
 <img alt="l3mapgen_full_masking" src="https://github.com/user-attachments/assets/44a48d9f-f8e3-44a0-9516-5d0be8a46e40" />
 </p>
 
 
 
-> [!NOTE]
-> * [See for notes for Step 2](#Step2)
 
 
 
