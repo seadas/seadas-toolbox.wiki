@@ -12,6 +12,7 @@
 <img width="256" height="325" alt="image" src="https://github.com/user-attachments/assets/50854166-52bf-41d1-9ff0-c62dc2b12bc3" />
 </p>
 
+
 **Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (`chlor_a` product is shown in image):
  
 <p align="center">
@@ -30,8 +31,9 @@
 
 
 > [!NOTE]
->* https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
->* https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
+>* Direct links to input level-2 files used in this cookbook (subject to change):
+>    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
+>    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
 
 
 
