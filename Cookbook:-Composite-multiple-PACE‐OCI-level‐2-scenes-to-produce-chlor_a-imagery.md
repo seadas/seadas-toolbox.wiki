@@ -180,7 +180,7 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 
 
 > [!NOTE]
-> * [See for Step 2](#Step2)
+> * [See for notes for Step 2](#Step2)
 
 
 
