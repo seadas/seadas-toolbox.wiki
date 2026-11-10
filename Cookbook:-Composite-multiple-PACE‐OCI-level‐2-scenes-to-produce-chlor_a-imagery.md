@@ -2,7 +2,7 @@
 
 ## Overview: 
 
-**Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `chlor_a` product from one or more source `PACE-OCI` `level-2` files.  The primary example uses full quality masking, but with comments on how to do alternative limited quality masking for full data retention.
+**Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `chlor_a` product from one or more input `PACE-OCI` `level-2` files.  The primary example uses full quality masking, but with comments on how to do alternative limited quality masking for full data retention.
 
 
 
