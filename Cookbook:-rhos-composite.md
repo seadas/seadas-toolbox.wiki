@@ -1,8 +1,11 @@
-
+# UNDER CONSTRUCTION 
 
 ## Overview: 
 
 **Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `chlor_a` product from one or more input `PACE-OCI` `level-2` files.  The primary example uses full science quality masking, but with comments on how to do alternative limited quality masking for full data retention.
+
+
+
 
 
 **Input:** Two `PACE-OCI` `level-2` `OC_BGC` files (`chlor_a` product is shown in images).
@@ -13,10 +16,11 @@
 </p>
 
 
-**Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (`chlor_a` product is shown in image):
+**Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (RGB image of the `rhos` product is shown in image):
  
 <p align="center">
-<img width="750" alt="image" src="https://github.com/user-attachments/assets/ecde9308-6bb9-4206-9179-0c8717578447" />
+<img width="500"  alt="PACE_OCI_2026062120260621_L3m_DAY_rhos_NoMasking_1km_RGB" src="https://github.com/user-attachments/assets/11c22dfc-5348-4958-9d9d-a68877571439" />
+
 
 </p>
 
