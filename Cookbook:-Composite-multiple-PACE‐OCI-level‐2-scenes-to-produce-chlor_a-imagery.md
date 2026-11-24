@@ -28,7 +28,7 @@
 <p align="center">
 
 <img width="750" alt="PACE_OCI_2025062620250626_L3m_DAY_BGC_limited_masking_chlor_a" src="https://github.com/user-attachments/assets/1500d80b-d73b-4120-939a-8b28b34c36a7" />
-
+</p>
 
 > [!NOTE]
 >* Direct links to input level-2 files used in this cookbook (subject to change):
