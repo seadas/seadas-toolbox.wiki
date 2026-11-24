@@ -2,13 +2,17 @@
 
 ## Overview: 
 
-**Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `chlor_a` product from one or more input `PACE-OCI` `level-2` files.  The primary example uses full science quality masking, but with comments on how to do alternative limited quality masking for full data retention.
+**Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `rhos` product (for the purposes of True Color imagery) from one or more input `PACE-OCI` `level-2` files.  This specific example uses 4 input `level-2` files which span two orbits.  Limited quality masking is used for full data retention.
+
+**Challenges:** When creating True Color imagery which span multiple orbits, dynamic components (such as clouds moving between orbits) can present artifacts.  This approach will be a standard aggregation, which makes no attempt at removing those artifacts.  Other cookbook examples will address some alternative approaches.
 
 
 
 
 
-**Input:** Two `PACE-OCI` `level-2` `OC_BGC` files (`chlor_a` product is shown in images).
+
+
+**Input:** Two `PACE-OCI` `level-2` `SFREFL` files (True Color image of `rhos` products is shown in images).
 <p align="center">
 
 <img width="250"  alt="PACE_OCI_20260621T135122_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/9086b76e-7227-4327-8a1d-21f928e703ae" />
