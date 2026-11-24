@@ -30,8 +30,9 @@
 
  
 <p align="center">
+<img width="500"  alt="PACE_OCI_2026062120260621_L3m_DAY_rhos_NoMasking_1km_RGB" src="https://github.com/user-attachments/assets/03540fc0-96ab-4cb6-8293-93df431745a0" />
 
-<img width="750" alt="PACE_OCI_2025062620250626_L3m_DAY_BGC_limited_masking_chlor_a" src="https://github.com/user-attachments/assets/1500d80b-d73b-4120-939a-8b28b34c36a7" />
+</p>
 
 
 > [!NOTE]
