@@ -10,9 +10,19 @@
 
 **Input:** Two `PACE-OCI` `level-2` `OC_BGC` files (`chlor_a` product is shown in images).
 <p align="center">
-<img width="256" height="324" alt="image" src="https://github.com/user-attachments/assets/8be56414-8738-4ba3-a506-5b31a827a2a9" />
+
+<img width="250"  alt="PACE_OCI_20260621T120804_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/c81a2729-1f93-459b-83a9-0ffdf3b3d3e5" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="256" height="325" alt="image" src="https://github.com/user-attachments/assets/50854166-52bf-41d1-9ff0-c62dc2b12bc3" />
+<img width="250" alt="PACE_OCI_20260621T121304_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/646fb47c-7206-484e-bb5a-2c43e7155501" />
+<br>
+
+
+<img width="250" alt="PACE_OCI_20260621T134622_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/50eb880d-fe03-4226-9f01-cc8ccbb48cae" />
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img width="250"  alt="PACE_OCI_20260621T135122_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/9086b76e-7227-4327-8a1d-21f928e703ae" />
+
+
 </p>
 
 
