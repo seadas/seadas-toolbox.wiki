@@ -14,11 +14,9 @@
 <img width="250"  alt="PACE_OCI_20260621T120804_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/c81a2729-1f93-459b-83a9-0ffdf3b3d3e5" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="250" alt="PACE_OCI_20260621T121304_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/646fb47c-7206-484e-bb5a-2c43e7155501" />
+
 <br>
-
-
 <img width="250" alt="PACE_OCI_20260621T134622_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/50eb880d-fe03-4226-9f01-cc8ccbb48cae" />
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="250"  alt="PACE_OCI_20260621T135122_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/9086b76e-7227-4327-8a1d-21f928e703ae" />
 
