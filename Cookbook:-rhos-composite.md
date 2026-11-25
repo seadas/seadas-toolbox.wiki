@@ -150,7 +150,7 @@ num_cache=4000
 > * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
 
 > [!TIP]
-> * The `albersconic` projection (as used here without the added parameters) is dynamically determined based on the geographic bounds on the  level-3 binned file.  In this case it uses: `projection="+proj=aea +ellps=WGS84 +datum=WGS84 +lon_0=-19.730164 +lat_0=63.625000 +lat_1=42.890625 +lat_2=84.359375"`. If a consistent projection is desired, you can specify the full proj string, (for example: `projection="+proj=aea +ellps=WGS84 +datum=WGS84 +lon_0=-19.730164 +lat_0=63.625000 +lat_1=42.890625 +lat_2=84.359375"`)
+> * The `albersconic` projection (as used here without the added parameters) is dynamically determined based on the geographic bounds on the  level-3 binned file.  In this case it uses: `projection="+proj=aea +ellps=WGS84 +datum=WGS84 +lon_0=-19.730164 +lat_0=63.625000 +lat_1=42.890625 +lat_2=84.359375"`. If a consistent projection is desired, you can specify the full proj string, (for example: `projection="+proj=aea +lon_0=-20.0 +lat_0=60.0 +lat_1=50.0 +lat_2=70.0"`).
 
 
 
