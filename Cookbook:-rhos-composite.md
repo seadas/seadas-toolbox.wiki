@@ -34,16 +34,10 @@
 
 
 
-**Alternative:** It can be observed in the above output, that there are image artifacts between the two orbits due to cloud movement between the orbits.  Below is an example of use a binn 
-
-a lot of data of the Black Sea (that was originally in the `level-2` files, has been masked out in the output `level-3 binned` file, and consequently the `level-3 mapped` image.  This is due to applying full science quality masking.  Relaxing the masks used can better retain the original data if that is desired.  To retain all the `level-2` data without doing any quality masking, in [Step 1](#Step1), set the `l2bin` parameter `flaguse=NAVFAIL`.  The resultant `level-3 mapped` file would then look like this (`chlor_a` product is shown in image):
-
+**Alternative:** It can be observed in the above output, that there are image artifacts between the two orbits due to cloud movement between the orbits.  Here are links to alternative approaches which attempt to lessen the impact of cloud movement by using binning schemes:
+* link TBD
  
-<p align="center">
 
-<img width="500" alt="PACE_OCI_2026062120260621_L3m_DAY_scheme_min_rhos_870_4km_RGB" src="https://github.com/user-attachments/assets/c32ff342-706e-4963-91ea-e92e6e15deb3" />
-
-</p>
 
 
 > [!NOTE]
