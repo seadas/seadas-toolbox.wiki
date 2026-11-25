@@ -8,11 +8,7 @@
 
 
 
-
-
-
-
-**Input:** Two `PACE-OCI` `level-2` `SFREFL` files (True Color image of `rhos` products is shown in images).
+**Input:** Four `PACE-OCI` `level-2` `SFREFL` files (True Color image of `rhos` products is shown in images).
 <p align="center">
 
 <img width="250"  alt="PACE_OCI_20260621T135122_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/9086b76e-7227-4327-8a1d-21f928e703ae" />
