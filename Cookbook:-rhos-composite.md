@@ -70,8 +70,10 @@ Create a text-based file containing all input `level-2` file names.
 Contents of text-based file `l2files_BGC.txt`:
 
 ```
-[full_path_to_file]PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
-[full_path_to_file]PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20260621T120804.L2.SFREFL.V3_1.nc
+[full_path_to_file]PACE_OCI.20260621T121304.L2.SFREFL.V3_1.nc
+[full_path_to_file]PACE_OCI.20260621T134622.L2.SFREFL.V3_1.nc
+[full_path_to_file]PACE_OCI.20260621T135122.L2.SFREFL.V3_1.nc
 ```
 
 > [!CAUTION] 
