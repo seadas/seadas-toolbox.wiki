@@ -67,7 +67,7 @@
 
 Create a text-based file containing all input `level-2` file names.
 
-Contents of text-based file `l2files_BGC.txt`:
+Contents of text-based file `l2files_SFREFL.txt`:
 
 ```
 [full_path_to_file]PACE_OCI.20260621T120804.L2.SFREFL.V3_1.nc
