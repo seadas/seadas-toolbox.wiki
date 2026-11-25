@@ -122,26 +122,36 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 
 Command:
 ```
-l3mapgen par=l3mapgen_chl_full_masking.par
+l3mapgen par=ll2bin_rhos_NoMasking.1km.par
 ```
 
-Contents of text-based file `l3mapgen_chl_full_masking.par`:
+Contents of text-based file `l2bin_rhos_NoMasking.1km.par`:
 ```
-ifile=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
+ifile=[full_path_to_file]PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
 ofile=PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc
 product=chlor_a
 projection=platecarree
 resolution=1km
 interp=area
 num_cache=2000
+
+ifile=[full_path_to_file]PACE_OCI.2026062120260621.L3b.DAY.rhos_NoMasking.1km.nc
+ofile=[full_path_to_file]PACE_OCI.2026062120260621.L3m.DAY.rhos_NoMasking.1km.nc
+projection=albersconic
+resolution=1km
+interp=area
+num_cache=4000
+
 ```
 
 > [!NOTE]
 > * If `product` is not specified then it will map all the products found in the input `level-3 binned` file(s)
+> * The parameter `projection` has been set to `albersconic` since this is a northern scene and this will display the scene more clearly and naturally than `platecarree` would.  
 > * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
 
 > [!TIP]
-> * The `platecarree` projection (the most common and simple projection) is being used here as the purpose of this tutorial is more on the binning.  There are many better projections such as `projection=albersconic` or specific to this scene `projection=+proj=laea +lon_0=40.0 +lat_0=40.0`.
+> * The `albersconic` projection (as used here without the added parameters) is dynamically determined based on the geographic bounds on the  level-3 binned file.  In this case it uses: `projection="+proj=aea +ellps=WGS84 +datum=WGS84 +lon_0=-19.730164 +lat_0=63.625000 +lat_1=42.890625 +lat_2=84.359375"`. If a consistent projection is desired, you can specify the full proj string, (for example: `projection="+proj=aea +ellps=WGS84 +datum=WGS84 +lon_0=-19.730164 +lat_0=63.625000 +lat_1=42.890625 +lat_2=84.359375"`)
+
 
 
 
