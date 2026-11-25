@@ -109,6 +109,7 @@ rowgroup=4000
 
 > [!NOTE]
 > * If `l3bprod` is not specified then it will bin all the products found in the input `level-2` file(s)
+> * The product `rhos` is a 3D product which is governed by the wavelengths in `output_wavelengths`.  So this example will limit the binned output to just 465nm, 555nm and 620nm wavelengths (which will serve as the basis for producing the True Color RGB image).  If `output_wavelengths` is not specified then all wavelengths in the `level-2` file will be retained in the `level-3 binned` file.
 > * If `flaguse` is not specified then the defaults will be used.  The `flaguse` entry shown in this example is only NAVFAIL and ATMFAIL, so essentially everything that can be binned gets binned.
 > * The parameter `area_weighting` is set to `2` (`pixel bounding box`) since the binning resolution is close to or higher than the native resolution of the input `level-2` file(s).  
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
