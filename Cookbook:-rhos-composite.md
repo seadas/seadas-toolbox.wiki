@@ -4,9 +4,6 @@
 
 **Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `rhos` product (for the purposes of True Color imagery) from one or more input `PACE-OCI` `level-2` files.  This specific example uses 4 input `level-2` files which span two orbits.  Limited quality masking is used for full data retention.
 
-**Challenges:** When creating True Color imagery which span multiple orbits, dynamic components (such as clouds moving between orbits) can present artifacts.  This approach will be a standard aggregation, which makes no attempt at removing those artifacts.  Other cookbook examples will address some alternative approaches.
-
-
 
 **Input:** Four `PACE-OCI` `level-2` `SFREFL` files (True Color image of `rhos` products is shown in images).  These span two adjacent orbits, and within each orbit are two adjacent files.
 <p align="center">
@@ -32,18 +29,20 @@
 
 </p>
 
+**Challenges:** When creating True Color imagery which span multiple orbits, dynamic components (such as clouds moving between orbits) can present artifacts (as seen in the above image).  The approach in this cookbook entry is a standard aggregation, which makes no attempt at removing those artifacts.  Other cookbook examples which use binning schemes will address some alternative approaches.
 
+* Cookbook alternate approaches:
+  * link
 
-**Alternative:** It can be observed in the above output, that there are image artifacts between the two orbits due to cloud movement between the orbits.  Here are links to alternative approaches which attempt to lessen the impact of cloud movement by using binning schemes:
-* link TBD
- 
 
 
 
 > [!NOTE]
 >* Direct links to input level-2 files used in this cookbook (subject to change):
->    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
->    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
+>    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20260621T120804.L2.SFREFL.V3_1.nc
+>    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20260621T121304.L2.SFREFL.V3_1.nc
+>    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20260621T134622.L2.SFREFL.V3_1.nc
+>    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20260621T135122.L2.SFREFL.V3_1.nc
 
 
 
