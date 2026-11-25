@@ -86,23 +86,24 @@ Contents of text-based file `l2files_SFREFL.txt`:
 <a name="Step1"></a>
 ### Step 1 (Command Line): 
 
-Run the science processor `l2bin` (with full quality masking).
+Run the science processor `l2bin` (with limited quality masking).
 
 Command:
 ```
-l2bin par=l2bin_chl_full_masking.par
+l2bin par=l2bin_rhos_NoMasking.1km.par
 ```
 
-Contents of text-based file `l2bin_chl_full_masking.par`:
+Contents of text-based file `l2bin_rhos_NoMasking.1km.par`:
 ```
-ifile=l2files_BGC.txt	
-ofile=PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
+ifile=[full_path_to_file]l2files_SFREFL.txt
+ofile=[full_path_to_file]PACE_OCI.2026062120260621.L3b.DAY.rhos_NoMasking.1km.nc
 prodtype=regional
-l3bprod=chlor_a
-flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
+l3bprod=rhos
+output_wavelengths=465,555,620
+flaguse=NAVFAIL,ATMFAIL
 resolution=1
 area_weighting=2
-rowgroup=2000
+rowgroup=4000
 ```
 
 
