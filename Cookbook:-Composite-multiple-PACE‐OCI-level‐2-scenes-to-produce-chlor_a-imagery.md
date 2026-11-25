@@ -31,7 +31,7 @@
 </p>
 
 > [!NOTE]
->* Direct links to input level-2 files used in this cookbook (subject to change):
+>* Direct links to input `level-2` files used in this cookbook (subject to change):
 >    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
 >    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
 
