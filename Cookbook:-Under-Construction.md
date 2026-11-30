@@ -2,21 +2,13 @@
 
 ## Overview: 
 
-**Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `rhos` product (for the purposes of True Color imagery) from one or more input `PACE-OCI` `level-2` files.  This specific example uses 4 input `level-2` files which span two orbits.  Limited quality masking is used for full data retention.
+**Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `rhos` product (for the purposes of True Color imagery) from a single input `PACE-OCI` `level-2` file.  Limited quality masking is used for full data retention.
 
 
-**Input:** Four `PACE-OCI` `level-2` `SFREFL` files (True Color image of `rhos` products is shown in images).  These span two adjacent orbits, and within each orbit are two adjacent files.
+**Input:** `PACE-OCI` `level-2` `SFREFL` file (True Color image of `rhos` products is shown in image).  
+
 <p align="center">
-
-<img width="250"  alt="PACE_OCI_20260621T135122_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/9086b76e-7227-4327-8a1d-21f928e703ae" />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="250" alt="PACE_OCI_20260621T121304_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/646fb47c-7206-484e-bb5a-2c43e7155501" />
-
-<br>
-<img width="250" alt="PACE_OCI_20260621T134622_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/50eb880d-fe03-4226-9f01-cc8ccbb48cae" />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img width="250"  alt="PACE_OCI_20260621T120804_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/c81a2729-1f93-459b-83a9-0ffdf3b3d3e5" />
-
+<img width="400" alt="PACE_OCI_20250625T095156_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/119120e9-cca9-4f43-8618-276c9ea2f7ac" />
 
 </p>
 
