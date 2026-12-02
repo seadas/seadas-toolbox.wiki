@@ -143,6 +143,7 @@ Run the science processor `l2bin` (with full quality masking).
   * `ifile` = `l2files_BGC.txt`
   * `l3bprod` = `chlor_a`
   * `resolution` = `1` 
+  * `area_weighting` = `2` 
   * `rowgroup` = `2000` 
   * `ofile` = `PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc`
 * The following gets auto-filled when 'ifile` or `suite` is selected:
@@ -178,6 +179,7 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
   * `product` = `chlor_a` (if left blank it will map all the products)
   * `projection` = `platecarree` 
   * `resolution` = `1km` 
+  * `interp` = `area`
   * `num_cache` = `2000`
   * `ofile` = `PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc`
 * Click `Run`
