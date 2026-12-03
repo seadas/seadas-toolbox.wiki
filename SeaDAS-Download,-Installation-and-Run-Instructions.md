@@ -1,17 +1,17 @@
-Instructions for the download, installation, and run of **SeaDAS 12**.  
+Instructions for the download, installation, and run of **SeaDAS 12.1.0**.  
 These instructions are platform specific.  
 For instructions on subsequent installation of the OCSSW science processors click [here.](https://www.earthdata.nasa.gov/data/tools/seadas/build-seadas-science-processing-code)
 
-The installers below include Java (a bundled Java 21 JRE), so no separate Java installation is needed. If you prefer to use your own Java, see [SeaDAS Download, Installation and Run Instructions Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions-Without-Bundled-JRE).
+The installers below include Java (Java 21.0.13.1), so no separate Java installation is needed. If you prefer to use your own Java, see [SeaDAS Download, Installation and Run Instructions Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions-Without-Bundled-JRE).
 
 ---
 
 ### Generic Notation
 
 * `{version}` = the SeaDAS Platform version number.  
-  * Example: `12.0.0`
-* `{SEADAS_HOME}` = the full directory path where SeaDAS is installed.  
-  * Example: `/Users/jdoe/Applications/seadas-12.0.0`
+  * Example: `12.1.0`
+* `{SEADAS_HOME}` = the full directory path where SeaDAS is installed (Windows and Linux).  
+  * Example: `/home/jdoe/SeaDAS`
 
 ---
 ### For Windows Users
@@ -21,8 +21,8 @@ SeaDAS 12 supports Windows 11 (64-bit).
 #### To download SeaDAS
 1. Download the latest Windows installer file  
    `seadas_{version}_windows64_installer.exe`  
-   from the [SeaDAS 12.0.0 Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Download) page.  
-   * Example: `seadas_12.0.0_windows64_installer.exe`
+   from the [SeaDAS 12.1.0 Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.1.0-Download) page.  
+   * Example: `seadas_12.1.0_windows64_installer.exe`
 
 #### To install SeaDAS
 1. Close any running SeaDAS.
@@ -47,8 +47,8 @@ On Windows, SeaDAS runs the OCSSW science processors in Docker. See the [SeaDAS 
 #### To download SeaDAS
 1. Download the latest Linux installer file  
    `seadas_{version}_linux64_installer.sh`  
-   from the [SeaDAS 12.0.0 Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Download) page.  
-   * Example: `seadas_12.0.0_linux64_installer.sh`
+   from the [SeaDAS 12.1.0 Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.1.0-Download) page.  
+   * Example: `seadas_12.1.0_linux64_installer.sh`
 
 #### To install SeaDAS
 1. The Linux installer is a shell script.  
@@ -60,7 +60,7 @@ On Windows, SeaDAS runs the OCSSW science processors in Docker. See the [SeaDAS 
    ```bash
    $ ./seadas_{version}_linux64_installer.sh
    ```
-   * Example: `$ ./seadas_12.0.0_linux64_installer.sh`
+   * Example: `$ ./seadas_12.1.0_linux64_installer.sh`
 3. Follow the on-screen instructions and choose your install location (`{SEADAS_HOME}`).
 
 #### To run SeaDAS
@@ -89,71 +89,33 @@ On Windows, SeaDAS runs the OCSSW science processors in Docker. See the [SeaDAS 
 ---
 ### For macOS Users
 
-**Note:** The SeaDAS 12 macOS installer is available only for Apple Silicon (ARM / aarch64) systems. Intel macOS is not supported.
+**Note:** SeaDAS for macOS is available only for Apple silicon Macs (M1 or later), running macOS 12 Monterey or later. Intel Macs are not supported.
 
 #### To download SeaDAS
 
-1. Download the latest macOS installer file from the [SeaDAS 12.0.0 Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Download) page.  
-   The file is provided as either:
-   * a shell script (`seadas_{version}_mac_aarch64_installer.sh`), or  
-   * a disk image (`seadas_{version}_mac_aarch64_installer.dmg`).
-2. Example:  
-   * `seadas_12.0.0_mac_aarch64_installer.sh`  
-   * `seadas_12.0.0_mac_aarch64_installer.dmg`
+1. Download the macOS disk image `seadas_{version}_mac_aarch64_installer.dmg` from the [SeaDAS 12.1.0 Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.1.0-Download) page.  
+   * Example: `seadas_12.1.0_mac_aarch64_installer.dmg`
+
+The .dmg is signed by NASA and notarized by Apple, so macOS opens it without security workarounds. The `.sh` installers of earlier versions are no longer provided.
 
 #### To install SeaDAS
 
-##### Option A – Using the `.sh` installer
+1. Double-click the `.dmg` file. A window opens with **Install SeaDAS**.
+2. Double-click **Install SeaDAS**. When macOS asks whether to open an app downloaded from the Internet, click **Open**.
+3. Accept the license, then choose where to install SeaDAS.app:
+   * **For all users**: in `/Applications`. macOS may ask for an administrator password.
+   * **Only for me**: in the `Applications` folder of your home folder. No password needed.
+4. Click **Next**. Copying takes a minute or two. When the last page says SeaDAS is installed, click **Done** and eject the disk image.
 
-1. The macOS installer script may need execution permission:  
-   ```bash
-   $ chmod +x seadas_{version}_mac_aarch64_installer.sh
-   ```
-2. Run the installer in a terminal window:  
-   ```bash
-   $ ./seadas_{version}_mac_aarch64_installer.sh
-   ```
-   * Example: `$ ./seadas_12.0.0_mac_aarch64_installer.sh`
-3. Follow the on-screen instructions and choose your installation directory (`{SEADAS_HOME}`).
-
-##### Option B – Using the `.dmg` installer
-
-1. Double-click the `.dmg` file to open it.
-2. Drag the SeaDAS.app icon into the Applications folder.
-3. When finished, eject the disk image.
-
-**Note:**
-If macOS shows a security warning (**"unverified developer"**), go to
-**System Settings → Privacy & Security**, then click **Allow Anyway** next to the SeaDAS installer.
+An older SeaDAS.app in the same Applications folder is replaced. If you have an older SeaDAS in the `SeaDAS` folder of your home folder, the installer offers to remove its program files; your OCSSW folder and settings are kept.
 
 #### To run SeaDAS
 
-##### 1. From Finder
-Double-click the application file:  
-`{SEADAS_HOME}/bin/seadas.app`
+1. Search for **SeaDAS** in Spotlight, or open **SeaDAS.app** in the Applications folder you installed it in. It can take a few minutes after installing to show up in Spotlight; until then, open it from Finder.
+2. To keep it in the Dock, right-click its Dock icon while it runs and choose **Options → Keep in Dock**.
+3. From a terminal:  
+   ```bash
+   $ open -a SeaDAS
+   ```
 
-##### 2. From the Dock
-1. Once SeaDAS is open, its icon appears in the Dock.  
-2. Right-click the icon and select **Keep in Dock** for future access.
-
-##### 3. From a terminal
-1. Launch directly using:  
-   ```bash
-   $ {SEADAS_HOME}/bin/seadas
-   ```
-2. (Optional) Add SeaDAS to your PATH for easier launching:  
-   ```bash
-   export PATH={SEADAS_HOME}/bin:$PATH
-   ```
-   Then run:  
-   ```bash
-   $ seadas
-   ```
-3. (Optional) Or create an alias instead:  
-   ```bash
-   alias seadas="{SEADAS_HOME}/bin/seadas"
-   ```
-   Then run:  
-   ```bash
-   $ seadas
-   ```
+For details, including the science processors (OCSSW) and Earthdata Login, see [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md).

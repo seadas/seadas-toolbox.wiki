@@ -51,7 +51,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 | Linux x64 | Yes, on AVX-512 VBMI processors | Bundled Java updated to 21.0.13.1+2, which fixes the flaw |
 | Windows x64 | Yes, on AVX-512 VBMI processors | Bundled Java updated to 21.0.13.1+2, which fixes the flaw |
 
-* **Non-JRE installers:** SeaDAS runs on your own Java. Update it to Java 21.0.13.1 or later from your Java vendor. On Windows, the non-JRE installer warns if it finds an older Java 21.
+* **Non-JRE installers:** SeaDAS runs on your own Java. Update it to Java 21.0.13.1 or later from your Java vendor. On Linux and Windows, the non-JRE installer warns if the selected Java 21 is older than 21.0.13.1.
 * **org.json:** updated to 20260814, fixing [CVE-2026-59171](https://github.com/advisories/GHSA-ghc9-756g-vrcv), where a malformed JSON reply could make SeaDAS hang while parsing it.
 
 > **If you can't upgrade yet:** on Linux and Windows, you can protect SeaDAS 12.0.0 by turning off the vulnerable Java feature. Mac users don't need to do anything.
@@ -116,8 +116,9 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 
 * **OCSSW Installer (Mac OS):**
   * When you install the processors (SeaDAS-Toolbox > Install/Update SeaDAS Processors), SeaDAS checks for Python 3 and the requests library that OCSSW needs. On a new Mac it offers to install Apple's Command Line Tools and requests, so you no longer need to set up Python yourself.
-  * On a macOS older than the one OCSSW is built for, SeaDAS warns once before installing or running the processors. You can continue.
+  * If your macOS is older than an installed OCSSW was built for, SeaDAS warns once before running the processors. You can continue.
 * **General:**
+  * The default OCSSW for SeaDAS 12.1.0 is V2026.7. On Mac OS it runs on macOS 11 and later (V2026.5 needed macOS 26).
   * Bug Fix: if OCSSW isn't installed, SeaDAS says so instead of opening an empty processor window.
   * The OCSSW log folder defaults to ~/.seadas/log, with no dialog asking for one.
 
@@ -136,7 +137,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 > Highlights some new or newly identified known issues.
 
 * Science Processors:
-  * **Mac OS (only):** the current OCSSW for Mac is built for macOS 26 Tahoe. It also needs Homebrew's gcc, openssl@3 and zstd packages, and XQuartz. On an older macOS the processors often still work; if they fail, update macOS or run OCSSW in Docker. See [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md).
+  * **Mac OS (only):** OCSSW for Mac needs Homebrew's gcc, openssl@3 and zstd packages, and XQuartz. See [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md).
 
 
 
