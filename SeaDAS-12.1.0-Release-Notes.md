@@ -21,7 +21,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
   * Mac OS (Intel): 
     * not available and no longer supported.  SeaDAS 9.2.0 was the final version to support Intel-based Macs. The science processors (V2025.1) was the final supported version for Intel-based Macs.
 
-> Users installing the non-JRE versions can refer to the detailed setup instructions in the _SeaDAS User Guide for Installers Without Bundled JRE_:
+> Users installing the non-JRE versions can refer to the detailed setup instructions in the _SeaDAS Download, Installation and Run Instructions Without Bundled JRE_:
 > https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions-Without-Bundled-JRE
 
 * Install guides:
