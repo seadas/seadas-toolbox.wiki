@@ -148,7 +148,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 
 
 ## Getting Started with SeaDAS
-To get started see: [SeaDAS Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-Download,-Installation-and-Run-Instructions)
+To get started see: [SeaDAS Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions)
 
 ## SeaDAS General Overview
 SeaDAS 12.1.0 is an open-source comprehensive software package for the processing, display, analysis, and quality control of remote-sensing Earth data. SeaDAS serves as the official distribution point of the NASA OBPG Science Software. The science processing component of SeaDAS applies the OBPG algorithms to satellite data in order to characterize and calibrate the data and generate science quality OBPG products. 
