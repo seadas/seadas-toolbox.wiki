@@ -73,8 +73,8 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 * **(For Mac OS)**: 
   * New disk image installer (`seadas_12.1.0_mac_aarch64_installer.dmg`) that installs SeaDAS.app. It is signed by NASA and notarized by Apple, so macOS opens it without security workarounds. It replaces the old `.sh` installer.
   * Installs for all users in /Applications, or only for yourself in ~/Applications (no administrator password needed).
-  * Replaces any previous SeaDAS.app found in the Applications folder, and removes version specific configuration files which may be present in your `~/.seadas` directory. Your OCSSW installation and configuration is kept.
-  * Start SeaDAS from Launchpad or the Applications folder.
+  * Replaces any previous SeaDAS.app found in the Applications folder, and removes any version specific configuration files which may be present in your `~/.seadas` directory. Any existing OCSSW installation and configuration is kept.
+  * Start SeaDAS from the Apps view or from the Applications folder.
   * Requires an Apple silicon Mac (M1 or later) with macOS 12 or later.
 * **(For Windows)**: 
   * Shortcuts are named "SeaDAS 12" and use the SeaDAS icon; the desktop shortcut is created by default.
