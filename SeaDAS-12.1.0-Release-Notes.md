@@ -73,8 +73,8 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 * **(For Mac OS)**: 
   * New disk image installer (`seadas_12.1.0_mac_aarch64_installer.dmg`) that installs SeaDAS.app. It is signed by NASA and notarized by Apple, so macOS opens it without security workarounds. It replaces the old `.sh` installer.
   * Installs for all users in /Applications, or only for yourself in ~/Applications (no administrator password needed).
-  * Replaces any previous SeaDAS.app found in the Applications folder, and removes any version specific configuration files which may be present in your `~/.seadas` directory. Any existing OCSSW installation and configuration is kept.
-  * Start SeaDAS from the Apps view or from the Applications folder.
+  * Replaces an older SeaDAS.app, and can remove the program files of an older install in ~/SeaDAS. Your OCSSW folder (~/SeaDAS/ocssw) and settings are kept.
+  * Start SeaDAS from Launchpad or the Applications folder.
   * Requires an Apple silicon Mac (M1 or later) with macOS 12 or later.
 * **(For Windows)**: 
   * Shortcuts are named "SeaDAS 12" and use the SeaDAS icon; the desktop shortcut is created by default.
@@ -98,7 +98,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 >Modifications to the file readers.
 
 * **File/Sensor Support:**
-  * Fixes bug where certain level-3 mapped files which have a combination of both 3d wavelength extract and also are not Plate Carrée projection would fail to open.
+  * Bug Fix: SeaDAS now opens level-3 mapped files that use a projection other than Plate Carrée.
 
 
 
@@ -106,7 +106,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 ## General Tools
 >Modifications to the general tools.
 
-  * Bug Fix: closing a file now removes it from the File Manager. Before, a leftover module from SeaDAS 11 could keep it listed after its image windows closed; SeaDAS now turns that module off at startup.
+  * Bug Fix: closing a product now removes it from the Product Explorer. Before, a leftover module from SeaDAS 11 could keep it listed after its image windows closed; SeaDAS now turns that module off at startup.
 
 
 

@@ -9,15 +9,16 @@
 - **Security Update** – Updates the bundled Java to 21.0.13.1 to fix a Java security flaw (CVE-2026-114938) on Linux and Windows computers with recent Intel or AMD processors.  Users of the non-JRE installers should update their own Java to 21.0.13.1 or later.  Also updates the org.json library (CVE-2026-59171).
 
 
-- **New macOS Installer** – SeaDAS for Mac now comes as a disk image (.dmg), signed by NASA and notarized by Apple, so macOS opens it without security workarounds.  It installs SeaDAS.app in /Applications or in your own home Applications folder.
+- **New macOS Installer** – SeaDAS for Mac now comes as a disk image (.dmg), signed by NASA and notarized by Apple, so macOS opens it without security workarounds.  It installs SeaDAS.app in /Applications or in your own Applications folder.
 
 
 - **Easier OCSSW Setup on Mac** – When installing the science processors, SeaDAS checks for the Python tools OCSSW needs and offers to install them.  The default science processors are now OCSSW V2026.7, which runs on macOS 11 and later.
 
-- **File Reader** – Fixes bug where certain level-3 mapped files which have a combination of both 3d wavelength extract and also are not Plate Carrée projection would fail to open.
+
+- **File Reader** – Opens level-3 mapped files that use a projection other than Plate Carrée.
 
 
-- **Bug Fixes** – Closing a file now removes it from the File Manager.  Changes to the OCSSW Docker configuration take effect right away.  Clearer messages when OCSSW is not installed or an Earthdata login is rejected.  Cleaner upgrades from older SeaDAS versions on Linux and Mac.
+- **Bug Fixes** – Closing a product now removes it from the Product Explorer.  Changes to the OCSSW Docker configuration take effect right away.  Clearer messages when OCSSW is not installed or an Earthdata login is rejected.  Cleaner upgrades from older SeaDAS versions on Linux and Mac.
 
 
 
