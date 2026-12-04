@@ -98,7 +98,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 >Modifications to the file readers.
 
 * **File/Sensor Support:**
-  * Bug Fix: SeaDAS now opens level-3 mapped files that use a projection other than Plate Carrée.
+  * Fixes bug where certain level-3 mapped files which have a combination of both 3d wavelength extract and also are not Plate Carrée projection would fail to open.
 
 
 
