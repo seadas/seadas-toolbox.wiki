@@ -106,7 +106,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 ## General Tools
 >Modifications to the general tools.
 
-  * Bug Fix: closing a product now removes it from the Product Explorer. Before, a leftover module from SeaDAS 11 could keep it listed after its image windows closed; SeaDAS now turns that module off at startup.
+  * Bug Fix: closing a file now removes it from the File Manager. Before, a leftover module from SeaDAS 11 could keep it listed after its image windows closed; SeaDAS now turns that module off at startup.
 
 
 
