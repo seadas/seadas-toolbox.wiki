@@ -124,14 +124,14 @@ If you run SeaDAS's launcher script directly in a terminal, Java may print `Open
 
 SeaDAS.app is signed, so the settings file inside it (`SeaDAS.app/Contents/app/etc/seadas.conf`) is read-only. Put your changes in `~/.seadas/etc/seadas.conf` instead: SeaDAS reads it after its own, and a line in it replaces the line of the same name. To change the memory limit (12 GB by default):
 
-1. Quit SeaDAS.
-2. In a terminal, copy the `default_options` line into your settings file (use `~/Applications/SeaDAS.app` if you chose **Only for me**):
+1. Quit SeaDAS with ⌘Q. Closing its window doesn't quit it, and opening it again then just brings back the running SeaDAS with its old settings.
+2. In a terminal, copy the `default_options` line into your settings file (use `~/Applications/SeaDAS.app` if you chose **Only for me**). If the file already has a `default_options` line, skip this step and edit that line.
    ```bash
    $ mkdir -p ~/.seadas/etc
    $ grep '^default_options' /Applications/SeaDAS.app/Contents/app/etc/seadas.conf >> ~/.seadas/etc/seadas.conf
    ```
 3. Open `~/.seadas/etc/seadas.conf` in a text editor and change only `-J-Xmx12G` in that line, for example to `-J-Xmx24G`. Keep the rest of the line: it replaces the whole original line.
-4. Start SeaDAS. **SeaDAS-Toolbox > Software & System Info** shows the memory limit.
+4. Start SeaDAS. In **SeaDAS-Toolbox > Software & System Info**, the **Memory** line shows the limit in use, in MiB (24G is 24576 MiB). (The **VM Configuration** line always names the file inside SeaDAS.app, even when your file is used.)
 
 After you install a new SeaDAS version, delete the `default_options` line and copy it again.
 
