@@ -118,7 +118,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
   * When you install the processors (SeaDAS-Toolbox > Install/Update SeaDAS Processors), SeaDAS checks for Python 3 and the requests library that OCSSW needs. On a new Mac it offers to install Apple's Command Line Tools and requests, so you no longer need to set up Python yourself.
   * If your macOS is older than an installed OCSSW was built for, SeaDAS warns once before running the processors. You can continue.
 * **General:**
-  * The default OCSSW for SeaDAS 12.1.0 is V2026.7. On Mac OS it runs on macOS 11 and later (V2026.5 needed macOS 26).
+  * The default OCSSW for SeaDAS 12.1.0 is V2026.5, the same as SeaDAS 12.0.0. On Mac OS it needs macOS 26 or later.
   * Bug Fix: if OCSSW isn't installed, SeaDAS says so instead of opening an empty processor window.
   * The OCSSW log folder defaults to ~/.seadas/log, with no dialog asking for one.
 
@@ -137,6 +137,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 > Highlights some new or newly identified known issues.
 
 * Science Processors:
+  * **Mac OS (only):** The default OCSSW (V2026.5) for Mac needs macOS 26 or later. On an older macOS, SeaDAS warns before running the processors; set the OCSSW location to Docker instead (SeaDAS-Toolbox > SeaDAS Processor Location).
   * **Mac OS (only):** OCSSW for Mac needs Homebrew's gcc, openssl@3 and zstd packages, and XQuartz. See [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/MACOS_INSTALL_GUIDE.md).
 
 

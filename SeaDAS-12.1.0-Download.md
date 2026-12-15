@@ -20,7 +20,7 @@ Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.1.0
 
 > [!NOTE]
 > * No-JRE: SeaDAS is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java may download the non-JRE installers. Use Java 21.0.13.1 or later: older Java 21 releases have the security flaw above. For detailed setup instructions see [SeaDAS User Guide for Installers Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-User-Guide-for-Installers-Without-Bundled-JRE)
-> * Mac OS: the `.sh` installers are replaced by the signed and notarized `.dmg`, which installs SeaDAS.app. The science processors (OCSSW V2026.7) for Mac need Homebrew packages and XQuartz; see the macOS install guide.
+> * Mac OS: the `.sh` installers are replaced by the signed and notarized `.dmg`, which installs SeaDAS.app. The science processors (OCSSW V2026.5) for Mac need macOS 26 or later, Homebrew packages and XQuartz; see the macOS install guide.
 
 
 

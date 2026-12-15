@@ -23,7 +23,7 @@ The core visualization package of SeaDAS is written in Java, and SeaDAS 12 requi
 
 * Linux: Ubuntu 22.04 LTS or newer
 
-* macOS: 12 Monterey or later, Apple Silicon only
+* macOS: 12 Monterey or later, Apple Silicon only (the science processors, OCSSW V2026.5, need macOS 26 or later)
 
 * Windows: Windows 11 (64-bit)
 

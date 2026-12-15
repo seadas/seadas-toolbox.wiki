@@ -12,7 +12,7 @@
 - **New macOS Installer** – SeaDAS for Mac now comes as a disk image (.dmg), signed by NASA and notarized by Apple, so macOS opens it without security workarounds.  It installs SeaDAS.app in /Applications or in your own home Applications folder.
 
 
-- **Easier OCSSW Setup on Mac** – When installing the science processors, SeaDAS checks for the Python tools OCSSW needs and offers to install them.  The default science processors are now OCSSW V2026.7, which runs on macOS 11 and later.
+- **Easier OCSSW Setup on Mac** – When installing the science processors, SeaDAS checks for the Python tools OCSSW needs and offers to install them.  The default science processors are OCSSW V2026.5, which on Mac needs macOS 26 or later.
 
 - **File Reader** – Fixes bug where certain level-3 mapped files which have a combination of both 3d wavelength extract and also are not Plate Carrée projection would fail to open.
 
