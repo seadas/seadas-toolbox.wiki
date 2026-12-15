@@ -23,5 +23,8 @@
 
   For complete details, see SeaDAS 12.1.0 Release Notes: (https://www.earthdata.nasa.gov/data/tools/seadas/release-notes)
 
+  Download SeaDAS 12.1.0 (installers for Linux, macOS and Windows, and the SeaDAS Toolbox plugin for SNAP):
+  https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.1.0-Download
+
   SeaDAS and all related documentation are available on NASA Earthdata:
   https://www.earthdata.nasa.gov/data/tools/seadas
