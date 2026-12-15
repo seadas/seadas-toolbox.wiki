@@ -10,9 +10,9 @@ SeaDAS 12.1.0 updates SeaDAS 12.0.0. It updates the bundled Java for a security 
 
 Platform | Download | Download No-JRE | Install guide
 --- | --- | --- | ---
-Mac OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.1.0/seadas_12.1.0_mac_aarch64_installer.dmg) | | [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/MACOS_INSTALL_GUIDE.md)
+Mac OS (.dmg) | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.1.0/seadas_12.1.0_mac_aarch64_installer.dmg) | | [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md)
 Linux | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.1.0/seadas_12.1.0_linux64_installer.sh) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.1.0/seadas_12.1.0_linux64_installer_no_bundled_jre.sh) | 
-Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.1.0/seadas_12.1.0_windows64_installer.exe) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.1.0/seadas_12.1.0_windows64_installer_no_bundled_jre.exe) | [SeaDAS on Windows](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/WINDOWS_USER_GUIDE.md)
+Windows | [Download](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.1.0/seadas_12.1.0_windows64_installer.exe) | [Download No-JRE](https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.1.0/seadas_12.1.0_windows64_installer_no_bundled_jre.exe) | [SeaDAS on Windows](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/WINDOWS_USER_GUIDE.md)
 
 
 

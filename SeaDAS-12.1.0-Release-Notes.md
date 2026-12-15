@@ -25,8 +25,8 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 > https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions-Without-Bundled-JRE
 
 * Install guides:
-  * macOS: [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/MACOS_INSTALL_GUIDE.md)
-  * Windows: [SeaDAS on Windows](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/WINDOWS_USER_GUIDE.md)
+  * macOS: [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md)
+  * Windows: [SeaDAS on Windows](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/WINDOWS_USER_GUIDE.md)
 
 * Code Repositories:
   * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-12.1.0 
@@ -138,7 +138,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 
 * Science Processors:
   * **Mac OS (only):** The default OCSSW (V2026.5) for Mac needs macOS 26 or later. On an older macOS, SeaDAS warns before running the processors; set the OCSSW location to Docker instead (SeaDAS-Toolbox > SeaDAS Processor Location).
-  * **Mac OS (only):** OCSSW for Mac needs Homebrew's gcc, openssl@3 and zstd packages, and XQuartz. See [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/MACOS_INSTALL_GUIDE.md).
+  * **Mac OS (only):** OCSSW for Mac needs Homebrew's gcc, openssl@3 and zstd packages, and XQuartz. See [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md).
 
 
 
