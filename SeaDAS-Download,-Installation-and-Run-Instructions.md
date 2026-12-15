@@ -126,4 +126,4 @@ To change the memory limit (12 GB by default), open **SeaDAS > Preferences**, ch
 
 For other settings, for example `jdkhome` to use your own Java, create `~/.seadas/etc/seadas.conf`. SeaDAS reads it after its own settings file, and a setting in it replaces the one of the same name. Don't put a `default_options` line in this file: it would replace the memory setting you make in Preferences.
 
-For details, including the science processors (OCSSW) and Earthdata Login, see [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md).
+For details, including the science processors (OCSSW) and Earthdata Login, see [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/MACOS_INSTALL_GUIDE.md).

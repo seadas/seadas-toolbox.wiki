@@ -1,12 +1,12 @@
 
-<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 12.1.0 `released TBD`
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 12.1.0 `released December 16, 2026`
 
 These release notes describe the changes since SeaDAS 12.0.0.
 
 SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a security vulnerability, fixes several bugs, and adds a signed macOS installer. **All SeaDAS 12 users should upgrade.** You can install it over 12.0.0, and your settings and OCSSW are kept.
 
 ## Versioning
-* SeaDAS 12.1.0 (contains SeaDAS Toolbox 12.1.0), released TBD.
+* SeaDAS 12.1.0 (contains SeaDAS Toolbox 12.1.0), released December 16, 2026.
 
 * SeaDAS 12.1.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers. Use Java 21.0.13.1 or later: older Java 21 releases have the security flaw described below. The following platform-specific installers are available:
   * Windows: 
@@ -25,8 +25,8 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 > https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-Download,-Installation-and-Run-Instructions-Without-Bundled-JRE
 
 * Install guides:
-  * macOS: [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md)
-  * Windows: [SeaDAS on Windows](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/WINDOWS_USER_GUIDE.md)
+  * macOS: [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/MACOS_INSTALL_GUIDE.md)
+  * Windows: [SeaDAS on Windows](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/WINDOWS_USER_GUIDE.md)
 
 * Code Repositories:
   * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-12.1.0 
@@ -137,7 +137,7 @@ SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a sec
 > Highlights some new or newly identified known issues.
 
 * Science Processors:
-  * **Mac OS (only):** OCSSW for Mac needs Homebrew's gcc, openssl@3 and zstd packages, and XQuartz. See [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md).
+  * **Mac OS (only):** OCSSW for Mac needs Homebrew's gcc, openssl@3 and zstd packages, and XQuartz. See [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/MACOS_INSTALL_GUIDE.md).
 
 
 

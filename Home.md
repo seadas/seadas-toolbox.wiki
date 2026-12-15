@@ -58,7 +58,8 @@ The SeaDAS Wiki: Help and Information for the NASA SeaDAS software application
 
 Version | Release Notes | System Requirements | Download |Release Date
 -- | -- | -- | -- | --
-SeaDAS 12.0.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Release-Notes) | [System Requirements](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-System-Requirements) | [Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Download) | Oct 19, 2026
+SeaDAS 12.1.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.1.0-Release-Notes) | [System Requirements](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.1.0-System-Requirements) | [Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.1.0-Download) | December 16, 2026
+SeaDAS 12.0.0 | [Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Release-Notes) | [System Requirements](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-System-Requirements) | [Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Download) | October 19, 2026
 
 
 

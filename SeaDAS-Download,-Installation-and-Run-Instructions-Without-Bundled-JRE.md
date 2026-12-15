@@ -146,7 +146,7 @@ The macOS .dmg includes Java 21.0.13.1. To run SeaDAS.app on another Java 21 or 
 jdkhome="/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home"
 ```
 
-See [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0-SNAP-14.0.1/docs/MACOS_INSTALL_GUIDE.md#use-your-own-java-optional) for details.
+See [Installing SeaDAS on macOS](https://github.com/seadas/seadas-toolbox/blob/SEADAS-12.1.0/docs/MACOS_INSTALL_GUIDE.md#use-your-own-java-optional) for details.
 
 # 6. Summary
 
