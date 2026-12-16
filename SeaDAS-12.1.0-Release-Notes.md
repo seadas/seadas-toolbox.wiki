@@ -1,7 +1,7 @@
 
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 12.1.0 `released December 16, 2026`
 
-These release notes describe the changes since SeaDAS 12.0.0.
+These release notes describe the changes since SeaDAS 12.0.0. For a short overview, see the [SeaDAS 12.1.0 Release Announcement](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.1.0-Release-Announcement).
 
 SeaDAS 12.1.0 is a maintenance release. It updates the bundled Java to fix a security vulnerability, fixes several bugs, and adds a signed macOS installer. **All SeaDAS 12 users should upgrade.** You can install it over 12.0.0, and your settings and OCSSW are kept.
 
